@@ -1,0 +1,90 @@
+20:22:44 environment {"cpu": "Intel(R) Xeon(R) Processor @ 2.60GHz", "cores": 2, "mem_mb": 1982, "os": "Linux-6.1.190+-x86_64-with-glibc2.41", "python": "3.13.18", "cocotb": "2.1.0", "verilator": "Verilator 5.055 devel rev v5.054-669-g5e643a06f (mod)", "yosys": "Yosys 0.72+34 (git sha1 f91aacab1, Release, Clang /usr/bin/clang++ 21.1.8)", "sby": "SBY v0.71-7-gb21f778"}
+20:22:44 seeds [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] reps 3
+20:22:55 closure pulse_pipeline seed 1 baseline=196t/0.3904s cycle_exact=196t/0.3569s previous=26t/0.1192s optimized=26t/0.1031s
+20:23:06 closure pulse_pipeline seed 2 baseline=112t/0.2017s cycle_exact=112t/0.1913s previous=26t/0.1350s optimized=31t/0.1055s
+20:23:16 closure pulse_pipeline seed 3 baseline=194t/0.3586s cycle_exact=194t/0.3705s previous=25t/0.1351s optimized=33t/0.0981s
+20:23:27 closure pulse_pipeline seed 4 baseline=177t/0.3063s cycle_exact=177t/0.3042s previous=22t/0.1005s optimized=30t/0.0884s
+20:23:38 closure pulse_pipeline seed 5 baseline=198t/0.3569s cycle_exact=198t/0.3593s previous=23t/0.1076s optimized=25t/0.0752s
+20:23:49 closure pulse_pipeline seed 6 baseline=198t/0.3716s cycle_exact=198t/0.3604s previous=27t/0.1255s optimized=26t/0.0761s
+20:23:59 closure pulse_pipeline seed 7 baseline=175t/0.3097s cycle_exact=175t/0.3055s previous=23t/0.0968s optimized=30t/0.0914s
+20:24:09 closure pulse_pipeline seed 8 baseline=123t/0.2153s cycle_exact=123t/0.2104s previous=23t/0.1000s optimized=28t/0.0704s
+20:24:19 closure pulse_pipeline seed 9 baseline=126t/0.2283s cycle_exact=126t/0.2197s previous=25t/0.1062s optimized=28t/0.0745s
+20:24:30 closure pulse_pipeline seed 10 baseline=191t/0.3823s cycle_exact=191t/0.3264s previous=25t/0.1257s optimized=26t/0.0696s
+20:24:40 runtime pulse_pipeline done
+20:24:48 closure pulse_fifo seed 1 baseline=8t/0.0187s cycle_exact=8t/0.0169s previous=8t/0.0294s optimized=11t/0.0211s
+20:24:57 closure pulse_fifo seed 2 baseline=10t/0.0226s cycle_exact=10t/0.0257s previous=8t/0.0291s optimized=5t/0.0134s
+20:25:06 closure pulse_fifo seed 3 baseline=9t/0.0234s cycle_exact=9t/0.0193s previous=9t/0.0351s optimized=10t/0.0230s
+20:25:16 closure pulse_fifo seed 4 baseline=12t/0.0260s cycle_exact=12t/0.0270s previous=8t/0.0296s optimized=8t/0.0176s
+20:25:25 closure pulse_fifo seed 5 baseline=10t/0.0247s cycle_exact=10t/0.0218s previous=8t/0.0304s optimized=7t/0.0189s
+20:25:34 closure pulse_fifo seed 6 baseline=12t/0.0273s cycle_exact=12t/0.0274s previous=9t/0.0377s optimized=7t/0.0161s
+20:25:42 closure pulse_fifo seed 7 baseline=20t/0.0448s cycle_exact=20t/0.0409s previous=9t/0.0421s optimized=6t/0.0123s
+20:25:50 closure pulse_fifo seed 8 baseline=8t/0.0172s cycle_exact=8t/0.0182s previous=9t/0.0366s optimized=8t/0.0239s
+20:25:58 closure pulse_fifo seed 9 baseline=8t/0.0186s cycle_exact=8t/0.0167s previous=9t/0.0340s optimized=5t/0.0111s
+20:26:05 closure pulse_fifo seed 10 baseline=10t/0.0220s cycle_exact=10t/0.0208s previous=7t/0.0273s optimized=9t/0.0209s
+20:26:15 runtime pulse_fifo done
+20:26:26 closure pulse_arbiter seed 1 baseline=162t/0.3602s cycle_exact=162t/0.3304s previous=23t/0.1419s optimized=26t/0.0763s
+20:26:37 closure pulse_arbiter seed 2 baseline=41t/0.0827s cycle_exact=41t/0.0818s previous=19t/0.1242s optimized=24t/0.0862s
+20:26:46 closure pulse_arbiter seed 3 baseline=44t/0.0877s cycle_exact=44t/0.0817s previous=21t/0.1365s optimized=27t/0.0763s
+20:26:56 closure pulse_arbiter seed 4 baseline=36t/0.0845s cycle_exact=36t/0.0658s previous=22t/0.1430s optimized=28t/0.0647s
+20:27:05 closure pulse_arbiter seed 5 baseline=45t/0.0929s cycle_exact=45t/0.0820s previous=23t/0.1394s optimized=28t/0.0893s
+20:27:16 closure pulse_arbiter seed 6 baseline=203t/0.4097s cycle_exact=203t/0.3749s previous=21t/0.1378s optimized=29t/0.0799s
+20:27:27 closure pulse_arbiter seed 7 baseline=96t/0.2104s cycle_exact=96t/0.1747s previous=20t/0.1228s optimized=29t/0.0756s
+20:27:36 closure pulse_arbiter seed 8 baseline=74t/0.1804s cycle_exact=74t/0.1379s previous=21t/0.1376s optimized=23t/0.0709s
+20:27:46 closure pulse_arbiter seed 9 baseline=72t/0.1498s cycle_exact=72t/0.1358s previous=23t/0.1500s optimized=30t/0.0874s
+20:27:57 closure pulse_arbiter seed 10 baseline=112t/0.2457s cycle_exact=112t/0.2320s previous=24t/0.1565s optimized=29t/0.0792s
+20:28:06 runtime pulse_arbiter done
+20:28:18 closure pulse_pipeline_jitter seed 1 baseline=196t/0.3831s cycle_exact=196t/0.3677s previous=26t/0.1312s optimized=26t/0.0994s
+20:28:29 closure pulse_pipeline_jitter seed 2 baseline=112t/0.2472s cycle_exact=112t/0.2126s previous=26t/0.1473s optimized=31t/0.1171s
+20:28:40 closure pulse_pipeline_jitter seed 3 baseline=194t/0.3596s cycle_exact=194t/0.3988s previous=25t/0.1349s optimized=33t/0.1059s
+20:28:51 closure pulse_pipeline_jitter seed 4 baseline=177t/0.3541s cycle_exact=177t/0.3356s previous=22t/0.1098s optimized=31t/0.0950s
+20:29:03 closure pulse_pipeline_jitter seed 5 baseline=198t/0.4012s cycle_exact=198t/0.4074s previous=23t/0.1102s optimized=25t/0.0861s
+20:29:14 closure pulse_pipeline_jitter seed 6 baseline=198t/0.3736s cycle_exact=198t/0.3525s previous=27t/0.1316s optimized=26t/0.0824s
+20:29:24 closure pulse_pipeline_jitter seed 7 baseline=175t/0.3445s cycle_exact=175t/0.3161s previous=23t/0.1062s optimized=30t/0.0960s
+20:29:34 closure pulse_pipeline_jitter seed 8 baseline=123t/0.2512s cycle_exact=123t/0.2351s previous=23t/0.1083s optimized=28t/0.0765s
+20:29:44 closure pulse_pipeline_jitter seed 9 baseline=126t/0.2387s cycle_exact=126t/0.2283s previous=25t/0.1226s optimized=28t/0.0819s
+20:29:56 closure pulse_pipeline_jitter seed 10 baseline=191t/0.3831s cycle_exact=191t/0.3490s previous=25t/0.1334s optimized=26t/0.0752s
+20:30:07 runtime pulse_pipeline_jitter done
+20:30:28 closure pulse_fifo64 seed 1 baseline=128t/1.3009s cycle_exact=128t/1.2432s previous=12t/0.2125s optimized=18t/0.1722s
+20:30:46 closure pulse_fifo64 seed 2 baseline=76t/0.7702s cycle_exact=76t/0.7734s previous=14t/0.2463s optimized=12t/0.1387s
+20:31:05 closure pulse_fifo64 seed 3 baseline=82t/0.8860s cycle_exact=82t/0.9484s previous=12t/0.2223s optimized=19t/0.1772s
+20:31:28 closure pulse_fifo64 seed 4 baseline=89t/1.2216s cycle_exact=89t/1.1503s previous=11t/0.2627s optimized=14t/0.1725s
+20:31:49 closure pulse_fifo64 seed 5 baseline=61t/0.8368s cycle_exact=61t/0.7817s previous=13t/0.2684s optimized=18t/0.2280s
+20:32:14 closure pulse_fifo64 seed 6 baseline=139t/1.7450s cycle_exact=139t/1.5520s previous=12t/0.2824s optimized=10t/0.1111s
+20:32:31 closure pulse_fifo64 seed 7 baseline=56t/0.6157s cycle_exact=56t/0.6301s previous=12t/0.2299s optimized=17t/0.2162s
+20:32:53 closure pulse_fifo64 seed 8 baseline=98t/1.0117s cycle_exact=98t/1.0746s previous=12t/0.2839s optimized=14t/0.1729s
+20:33:12 closure pulse_fifo64 seed 9 baseline=82t/0.9510s cycle_exact=82t/0.7940s previous=13t/0.2379s optimized=10t/0.1197s
+20:33:34 closure pulse_fifo64 seed 10 baseline=119t/1.2782s cycle_exact=119t/1.3655s previous=14t/0.2620s optimized=20t/0.2590s
+20:33:56 runtime pulse_fifo64 done
+20:34:18 closure pulse_arbiter16 seed 1 baseline=165t/0.6830s cycle_exact=165t/0.6389s previous=46t/0.7778s optimized=55t/0.5868s
+20:34:43 closure pulse_arbiter16 seed 2 baseline=204t/0.9713s cycle_exact=204t/0.9137s previous=47t/0.9168s optimized=66t/0.6217s
+20:35:08 closure pulse_arbiter16 seed 3 baseline=202t/0.7883s cycle_exact=202t/0.7238s previous=52t/1.3108s optimized=62t/0.4475s
+20:35:33 closure pulse_arbiter16 seed 4 baseline=204t/0.9067s cycle_exact=204t/0.7811s previous=50t/1.3081s optimized=62t/0.7087s
+20:35:56 closure pulse_arbiter16 seed 5 baseline=184t/0.7260s cycle_exact=184t/0.6388s previous=47t/0.7529s optimized=62t/0.6398s
+20:36:16 closure pulse_arbiter16 seed 6 baseline=186t/0.7646s cycle_exact=186t/0.6396s previous=49t/1.0166s optimized=70t/0.6208s
+20:36:36 closure pulse_arbiter16 seed 7 baseline=163t/0.6244s cycle_exact=163t/0.5659s previous=44t/0.5724s optimized=60t/0.7113s
+20:36:54 closure pulse_arbiter16 seed 8 baseline=188t/0.7033s cycle_exact=188t/0.6521s previous=44t/0.6754s optimized=60t/0.5123s
+20:37:14 closure pulse_arbiter16 seed 9 baseline=186t/0.7114s cycle_exact=186t/0.6393s previous=47t/0.7184s optimized=57t/0.5598s
+20:37:35 closure pulse_arbiter16 seed 10 baseline=177t/0.7094s cycle_exact=177t/0.6277s previous=43t/0.7204s optimized=53t/0.4743s
+20:37:49 runtime pulse_arbiter16 done
+20:37:57 closure pulse_fifo_jitter seed 1 baseline=8t/0.0221s cycle_exact=8t/0.0180s previous=8t/0.0302s optimized=11t/0.0223s
+20:38:05 closure pulse_fifo_jitter seed 2 baseline=10t/0.0224s cycle_exact=10t/0.0230s previous=8t/0.0293s optimized=5t/0.0107s
+20:38:13 closure pulse_fifo_jitter seed 3 baseline=9t/0.0205s cycle_exact=9t/0.0196s previous=9t/0.0389s optimized=10t/0.0208s
+20:38:21 closure pulse_fifo_jitter seed 4 baseline=12t/0.0277s cycle_exact=12t/0.0265s previous=8t/0.0296s optimized=8t/0.0163s
+20:38:30 closure pulse_fifo_jitter seed 5 baseline=10t/0.0251s cycle_exact=10t/0.0221s previous=8t/0.0316s optimized=7t/0.0166s
+20:38:38 closure pulse_fifo_jitter seed 6 baseline=12t/0.0308s cycle_exact=12t/0.0273s previous=9t/0.0355s optimized=7t/0.0165s
+20:38:47 closure pulse_fifo_jitter seed 7 baseline=20t/0.0502s cycle_exact=20t/0.0430s previous=9t/0.0362s optimized=6t/0.0134s
+20:38:56 closure pulse_fifo_jitter seed 8 baseline=8t/0.0182s cycle_exact=8t/0.0178s previous=9t/0.0404s optimized=8t/0.0206s
+20:39:04 closure pulse_fifo_jitter seed 9 baseline=8t/0.0188s cycle_exact=8t/0.0173s previous=9t/0.0360s optimized=5t/0.0112s
+20:39:12 closure pulse_fifo_jitter seed 10 baseline=10t/0.0232s cycle_exact=10t/0.0215s previous=7t/0.0249s optimized=9t/0.0214s
+20:39:23 runtime pulse_fifo_jitter done
+20:39:34 closure pulse_arbiter_jitter seed 1 baseline=162t/0.3443s cycle_exact=162t/0.3197s previous=23t/0.1575s optimized=26t/0.0807s
+20:39:44 closure pulse_arbiter_jitter seed 2 baseline=41t/0.0885s cycle_exact=41t/0.0821s previous=19t/0.1164s optimized=24t/0.0833s
+20:39:53 closure pulse_arbiter_jitter seed 3 baseline=44t/0.1007s cycle_exact=44t/0.0899s previous=21t/0.1359s optimized=27t/0.0819s
+20:40:03 closure pulse_arbiter_jitter seed 4 baseline=36t/0.0761s cycle_exact=36t/0.0688s previous=22t/0.1430s optimized=28t/0.0699s
+20:40:13 closure pulse_arbiter_jitter seed 5 baseline=45t/0.0956s cycle_exact=45t/0.0897s previous=23t/0.1469s optimized=28t/0.0864s
+20:40:25 closure pulse_arbiter_jitter seed 6 baseline=203t/0.4659s cycle_exact=203t/0.4206s previous=21t/0.1427s optimized=29t/0.0828s
+20:40:35 closure pulse_arbiter_jitter seed 7 baseline=96t/0.2132s cycle_exact=96t/0.1884s previous=20t/0.1315s optimized=29t/0.0753s
+20:40:45 closure pulse_arbiter_jitter seed 8 baseline=74t/0.1606s cycle_exact=74t/0.1423s previous=21t/0.1368s optimized=23t/0.0707s
+20:40:55 closure pulse_arbiter_jitter seed 9 baseline=72t/0.1516s cycle_exact=72t/0.1425s previous=23t/0.1441s optimized=30t/0.0913s
+20:41:05 closure pulse_arbiter_jitter seed 10 baseline=112t/0.2698s cycle_exact=112t/0.2151s previous=24t/0.1649s optimized=29t/0.0799s
+20:41:17 runtime pulse_arbiter_jitter done

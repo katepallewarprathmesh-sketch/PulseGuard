@@ -4,125 +4,167 @@
     "mode": "bmc",
     "status": "PASS",
     "depth": 30,
-    "seconds": 1.33
+    "seconds": 1.77
   },
   {
     "design": "pulse_pipeline",
     "mode": "prove",
     "status": "PASS",
     "depth": 20,
-    "seconds": 1.11
+    "seconds": 1.66
   },
   {
     "design": "pulse_pipeline",
     "mode": "cover",
     "status": "PASS",
     "depth": 40,
-    "seconds": 0.74
+    "seconds": 0.98
   },
   {
     "design": "pulse_fifo",
     "mode": "bmc",
     "status": "PASS",
     "depth": 30,
-    "seconds": 12.74
+    "seconds": 15.55
   },
   {
     "design": "pulse_fifo",
     "mode": "prove",
     "status": "PASS",
     "depth": 20,
-    "seconds": 4.15
+    "seconds": 4.27
   },
   {
     "design": "pulse_fifo",
     "mode": "cover",
     "status": "PASS",
     "depth": 40,
-    "seconds": 0.78
+    "seconds": 1.13
   },
   {
     "design": "pulse_arbiter",
     "mode": "bmc",
     "status": "PASS",
     "depth": 30,
-    "seconds": 1.75
+    "seconds": 1.92
   },
   {
     "design": "pulse_arbiter",
     "mode": "prove",
     "status": "PASS",
     "depth": 20,
-    "seconds": 1.47
+    "seconds": 1.54
   },
   {
     "design": "pulse_arbiter",
     "mode": "cover",
     "status": "PASS",
     "depth": 40,
-    "seconds": 0.67
+    "seconds": 0.86
   },
   {
     "design": "pulse_pipeline_jitter",
     "mode": "bmc",
     "status": "PASS",
     "depth": 30,
+    "seconds": 1.05
+  },
+  {
+    "design": "pulse_pipeline_jitter",
+    "mode": "prove",
+    "status": "PASS",
+    "depth": 20,
+    "seconds": 1.03
+  },
+  {
+    "design": "pulse_pipeline_jitter",
+    "mode": "cover",
+    "status": "PASS",
+    "depth": 40,
     "seconds": 0.87
-  },
-  {
-    "design": "pulse_pipeline_jitter",
-    "mode": "prove",
-    "status": "PASS",
-    "depth": 20,
-    "seconds": 0.9
-  },
-  {
-    "design": "pulse_pipeline_jitter",
-    "mode": "cover",
-    "status": "PASS",
-    "depth": 40,
-    "seconds": 0.7
   },
   {
     "design": "pulse_fifo64",
     "mode": "bmc",
     "status": "PASS",
     "depth": 5,
-    "seconds": 325.39
+    "seconds": 340.68
   },
   {
     "design": "pulse_fifo64",
     "mode": "prove",
     "status": "PASS",
     "depth": 4,
-    "seconds": 1.0
+    "seconds": 1.23
   },
   {
     "design": "pulse_fifo64",
     "mode": "cover",
     "status": "PASS",
     "depth": 8,
-    "seconds": 0.7
+    "seconds": 0.93
   },
   {
     "design": "pulse_arbiter16",
     "mode": "bmc",
     "status": "PASS",
     "depth": 30,
-    "seconds": 10.11
+    "seconds": 11.6
   },
   {
     "design": "pulse_arbiter16",
     "mode": "prove",
     "status": "PASS",
     "depth": 20,
-    "seconds": 5.21
+    "seconds": 6.26
   },
   {
     "design": "pulse_arbiter16",
     "mode": "cover",
     "status": "PASS",
     "depth": 40,
-    "seconds": 0.67
+    "seconds": 0.83
+  },
+  {
+    "design": "pulse_fifo_jitter",
+    "mode": "bmc",
+    "status": "PASS",
+    "depth": 30,
+    "seconds": 4.56
+  },
+  {
+    "design": "pulse_fifo_jitter",
+    "mode": "prove",
+    "status": "PASS",
+    "depth": 20,
+    "seconds": 1.85
+  },
+  {
+    "design": "pulse_fifo_jitter",
+    "mode": "cover",
+    "status": "PASS",
+    "depth": 40,
+    "seconds": 0.82
+  },
+  {
+    "design": "pulse_arbiter_jitter",
+    "mode": "bmc",
+    "status": "PASS",
+    "depth": 30,
+    "seconds": 1.29
+  },
+  {
+    "design": "pulse_arbiter_jitter",
+    "mode": "prove",
+    "status": "PASS",
+    "depth": 20,
+    "seconds": 1.19
+  },
+  {
+    "design": "pulse_arbiter_jitter",
+    "mode": "cover",
+    "status": "PASS",
+    "depth": 40,
+    "seconds": 1.08
   }
 ]

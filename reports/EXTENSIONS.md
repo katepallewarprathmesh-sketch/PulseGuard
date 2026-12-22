@@ -57,12 +57,12 @@ PulseGuard saved-suite wall time relative to baseline: FIFO (4 entries) 58%, FIF
 ### Formal run time (s)
 | Design | BMC (depth) | k-induction | Cover | All pass |
 |---|---|---|---|---|
-| Pipeline | 1.33 (30) | 1.11 | 0.74 | True |
-| FIFO (4 entries) | 12.74 (30) | 4.15 | 0.78 | True |
-| Arbiter (4-way) | 1.75 (30) | 1.47 | 0.67 | True |
-| Pipeline with jitter | 0.87 (30) | 0.9 | 0.7 | True |
-| FIFO (64 entries) | 325.39 (5) | 1.0 | 0.7 | True |
-| Arbiter (16-way) | 10.11 (30) | 5.21 | 0.67 | True |
+| Pipeline | 1.77 (30) | 1.66 | 0.98 | True |
+| FIFO (4 entries) | 15.55 (30) | 4.27 | 1.13 | True |
+| Arbiter (4-way) | 1.92 (30) | 1.54 | 0.86 | True |
+| Pipeline with jitter | 1.05 (30) | 1.03 | 0.87 | True |
+| FIFO (64 entries) | 340.68 (5) | 1.23 | 0.93 | True |
+| Arbiter (16-way) | 11.6 (30) | 6.26 | 0.83 | True |
 
 ## Notes
 * **Jitter:** each output is delayed 1 to 3 ticks (nominal latency 7, window 6 to 8), chosen by the testbench and hidden from the checkers. A fixed-latency scoreboard rejects the correct design, so C is not applicable there. A cycle-exact model that is *given* the delay could still be used.

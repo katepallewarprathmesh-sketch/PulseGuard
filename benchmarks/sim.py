@@ -31,11 +31,16 @@ if shutil.which("ccache"):
         os.environ.setdefault("CCACHE_RECACHE", "true")     # NO_CACHE also means recompile
 
 
+DEPENDS = {"pulse_pipeline_jitter": ("pulse_pipeline",),
+           "pulse_fifo_jitter": ("pulse_fifo", "pulse_jitter"),
+           "pulse_arbiter_jitter": ("pulse_arbiter", "pulse_jitter")}
+
+
 def sources_of(design, source=None):
     """RTL files of a design. `source` replaces the top file, or is a full list."""
     if isinstance(source, (list, tuple)):
         return list(source)
-    deps = [ROOT / "rtl" / "pulse_pipeline.sv"] if design == "pulse_pipeline_jitter" else []
+    deps = [ROOT / "rtl" / f"{n}.sv" for n in DEPENDS.get(design, ())]
     return [*deps, source or ROOT / "rtl" / f"{design}.sv"]
 
 
@@ -79,6 +84,9 @@ class Sim:
         except SystemExit as e:                  # must not kill a worker process
             raise RuntimeError(f"simulation failed, see {self.last_log}") from e
         wall = time.perf_counter() - t0
+        if os.environ.get("PG_LOGS"):                # keep the simulator log (last run per tag)
+            Path(os.environ["PG_LOGS"]).mkdir(parents=True, exist_ok=True)
+            shutil.copy(self.last_log, Path(os.environ["PG_LOGS"]) / f"{self.design}-{self.tag}.log")
         if not out.exists():
             raise RuntimeError(self.last_log.read_text()[-3000:])
         res = json.loads(out.read_text())

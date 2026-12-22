@@ -12,11 +12,12 @@ from cocotb.triggers import Timer
 
 from debug.trace_capture import capture
 from debug.trace_minimizer import minimize, _atoms
-from generator.scenario_generator import channels, family
+from generator.scenario_generator import JITTERED, channels, family
 from verification.scoreboards import cycle_exact, functional
 from verification.temporal_monitors import pulse_monitor
 
 CHECKERS = {"functional": functional.check, "cycle_exact": cycle_exact.check,
+            "window": cycle_exact.check_window,
             "pulse": pulse_monitor.check}
 
 
@@ -26,12 +27,13 @@ def pins(design, inp):
     if kind == "pipeline":
         i = inp.get("in")
         out = {"in_p": 1 if i else 0, "in_id": i[0] if i else 0, "in_dst": i[1] if i else 0}
-        if design == "pulse_pipeline_jitter":
-            out["jit"] = inp.get("jit", 0)
-        return out
-    if kind == "fifo":
-        return {"push_p": int("push" in inp), "push_data": inp.get("push", 0), "pop_p": int("pop" in inp)}
-    return {"req_p": sum(1 << i for i in inp.get("req", ()))}
+    elif kind == "fifo":
+        out = {"push_p": int("push" in inp), "push_data": inp.get("push", 0), "pop_p": int("pop" in inp)}
+    else:
+        out = {"req_p": sum(1 << i for i in inp.get("req", ()))}
+    if design in JITTERED:
+        out["jit"] = inp.get("jit", 0)
+    return out
 
 
 def sample(design, dut):

@@ -10,7 +10,7 @@ import time
 from benchmarks.baseline import suite as baseline
 from benchmarks.parallel import default_jobs, parse_shard, shard
 from benchmarks.sim import Sim
-from generator.scenario_generator import DESIGNS, EXTENDED, phased_test
+from generator.scenario_generator import ALL_DESIGNS, JITTERED, phased_test
 
 
 def tests_for(design, n):
@@ -25,8 +25,8 @@ def main():
     ap.add_argument("--tests", type=int, default=1000, help="random and phased tests per design")
     a = ap.parse_args()
     failed, total, t0 = False, 0, time.time()
-    for d in DESIGNS + EXTENDED:
-        checkers = ["functional", "pulse"] + ([] if d == "pulse_pipeline_jitter" else ["cycle_exact"])
+    for d in ALL_DESIGNS:
+        checkers = ["functional", "pulse", "window" if d in JITTERED else "cycle_exact"]
         tests = shard(tests_for(d, a.tests), a.shard)
         res = Sim(d).run_sharded(tests, checkers, a.jobs)
         bad = {c: f for c, f in res["first_failure"].items() if f}

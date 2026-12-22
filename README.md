@@ -48,11 +48,26 @@ PulseGuard:               ❌ TIMING_WINDOW   (bug caught!)
 | 📦 | **Scales up:** on a 64-entry FIFO, **88% fewer tests** and **77% faster regression** |
 | 🚦 | On a 16-way arbiter, **76% fewer tests** and **50% faster regression** |
 | 🔍 | **Bug reports shrunk automatically**, typically from 16 input pulses to just 3 |
-| 📐 | **Mathematical proofs pass** on all six designs |
-| ⚡ | **The full experiment suite runs 3× faster** (9× with a warm cache), [measured](docs/performance.md) |
+| 📐 | **Mathematical proofs pass** on all eight designs |
+| ⚡ | **The core experiment suite runs 3× faster** (9× with a warm cache), [measured](docs/performance.md) |
 
 <sub>"Fewer tests" is to reach the same coverage; speed is for the saved, optimised suite, measured on a 2-core virtual machine.
 Details: <a href="reports/REPORT.md">core report</a> · <a href="reports/EXTENSIONS.md">jitter, scaling and baselines</a>.</sub>
+
+## 🥊 Head-to-head on eight designs
+
+PulseGuard against a functional scoreboard and a **cycle-exact scoreboard** (timing-window aware where the design jitters):
+
+| Measure | Result |
+|:--|:--|
+| ⏩ Time to reach the same coverage | **39%** of random testing, across all eight designs |
+| 🎯 Defects caught with an equal simulation budget | **PulseGuard 96.3%** · cycle-exact 95.1% · functional 91.7% |
+| 🧬 Defects injected | **525**, including 148 intermittent and state-dependent interface faults |
+| 🗄️ FIFO coverage closure | **72%** of random testing's time (median), 18% on the 64-entry FIFO |
+| 📄 Raw evidence | [CSV data](reports/data) · [run logs](reports/logs) · seeds for every test |
+
+<sub>"Equal simulation budget" gives each baseline as many clock ticks as PulseGuard's suite uses.
+Every table, including full-length baseline runs, is in the <a href="reports/PRIORITIES.md">side-by-side report</a>.</sub>
 
 ## 📈 Reaches full coverage sooner
 
@@ -84,7 +99,7 @@ flowchart LR
 | ✂️ **Trace minimization** | Cuts a long failing test down to the few pulses that matter |
 | 📐 **Formal verification** | Proves key safety rules mathematically, for every possible input |
 
-## 🔧 Three circuit families, six designs
+## 🔧 Three circuit families, eight designs
 
 | Circuit | Think of it as | What gets checked |
 |---|---|---|
@@ -92,7 +107,7 @@ flowchart LR
 | **Pulse FIFO** | A queue at a counter | First in, first out, with no overflow surprises |
 | **Pulse arbiter** | A traffic signal | One winner at a time, and everyone gets a turn |
 
-Plus three harder versions: a **pipeline with timing jitter**, a **64-entry FIFO** and a **16-way arbiter**.
+Plus five harder versions: **pipeline, FIFO and arbiter with timing jitter**, a **64-entry FIFO** and a **16-way arbiter**.
 
 <sub>The circuits are behavioural (digital) models of pulse logic, written in SystemVerilog.</sub>
 
@@ -118,14 +133,14 @@ export PATH="$PATH:/path/to/oss-cad-suite/bin"
 make test       # run the test suite
 make formal     # run the mathematical proofs
 make regress    # sharded, multi-process regression
-make all        # reproduce everything (about 30 minutes on 2 cores)
+make all        # reproduce everything (about 80 minutes on 2 cores)
 ```
 
 ## 🗂️ Project map
 
 ```text
 PulseGuard/
-├── rtl/            the six designs
+├── rtl/            the eight designs
 ├── models/         how each circuit should behave
 ├── verification/   testbench, checkers, assertions
 ├── formal/         mathematical proofs
@@ -138,7 +153,7 @@ PulseGuard/
 └── docs/           architecture and methodology
 ```
 
-📚 **Go deeper:** [Architecture](docs/architecture.md) · [Methodology](docs/verification_methodology.md) · [Benchmarking](docs/benchmarking.md) · [Performance](docs/performance.md) · [Full report](reports/REPORT.md)
+📚 **Go deeper:** [Architecture](docs/architecture.md) · [Methodology](docs/verification_methodology.md) · [Benchmarking](docs/benchmarking.md) · [Performance](docs/performance.md) · [Full report](reports/REPORT.md) · [Side-by-side](reports/PRIORITIES.md)
 
 ---
 

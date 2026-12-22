@@ -68,7 +68,41 @@ GOLDEN = {
     "pulse_fifo64": lambda s: _fifo(s, 64),
     "pulse_arbiter": lambda s: _arbiter(s, 4),
     "pulse_arbiter16": lambda s: _arbiter(s, 16),
+    "pulse_fifo_jitter": lambda s: _fifo(s, 4),           # core timing; see check_window
+    "pulse_arbiter_jitter": lambda s: _arbiter(s, 4),
 }
+
+# Window-aware variant for jittered designs: {design: {delayed port: (earliest, latest)}},
+# relative to the golden model below. Ports not listed must be on time.
+WINDOWS = {
+    "pulse_pipeline_jitter": {"out": (-1, 1)},            # around the nominal latency of 7
+    "pulse_fifo_jitter": {"out": (1, 3)},
+    "pulse_arbiter_jitter": {"gnt": (1, 3)},
+}
+
+
+def check_window(design, stimulus, trace):
+    """Baseline C under jitter: what a conventional engineer writes when timing varies. Pulses
+    are matched per port in order; the n-th observed must equal the n-th expected and arrive
+    inside its window; the counts must agree; levels are compared every tick."""
+    windows = WINDOWS.get(design, {})
+    expected, seen = {}, {}
+    for t, ((pulses, state), tick) in enumerate(zip(GOLDEN[design](stimulus), trace)):
+        for p in pulses:
+            expected.setdefault(p[0], []).append((t, p))
+        for p in tick["pulses"]:
+            seen.setdefault(p[0], []).append((t, tuple(p)))
+        if state != tick["state"]:
+            return {"kind": "WINDOW_STATE", "t": t}
+    for port in sorted(set(expected) | set(seen)):
+        lo, hi = windows.get(port, (0, 0))
+        e, a = expected.get(port, []), seen.get(port, [])
+        for (te, pe), (ta, pa) in zip(e, a):
+            if pe != pa or not te + lo <= ta <= te + hi:
+                return {"kind": "WINDOW_MISMATCH", "t": ta, "port": port}
+        if len(e) != len(a):
+            return {"kind": "WINDOW_COUNT", "port": port}
+    return None
 
 
 def check(design, stimulus, trace):

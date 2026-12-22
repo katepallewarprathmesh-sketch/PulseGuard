@@ -1,0 +1,18 @@
+[options]
+mode cover
+depth 40
+
+[engines]
+smtbmc yices
+
+[script]
+read_verilog -sv pulse_arbiter.sv
+read_verilog -sv pulse_jitter.sv
+read_verilog -sv -formal -I. pulse_arbiter_jitter.sv
+prep -top pulse_arbiter_jitter
+
+[files]
+../../rtl/pulse_arbiter_jitter.sv
+../../formal/properties/pulse_arbiter_jitter_props.svh
+../../rtl/pulse_arbiter.sv
+../../rtl/pulse_jitter.sv

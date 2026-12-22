@@ -1,10 +1,13 @@
 """Stimulus generation. A test is a list of per-tick input dicts (+ idle drain)."""
+import functools
 import random
 from models.pulse_reference import DRAIN
 
 LENGTH = 40
 DESIGNS = ("pulse_pipeline", "pulse_fifo", "pulse_arbiter")
 EXTENDED = ("pulse_pipeline_jitter", "pulse_fifo64", "pulse_arbiter16")
+ADDED = ("pulse_fifo_jitter", "pulse_arbiter_jitter")
+ALL_DESIGNS = DESIGNS + EXTENDED + ADDED
 LENGTHS = {"pulse_fifo64": 240, "pulse_arbiter16": 80}
 
 
@@ -12,6 +15,10 @@ def channels(design):
     return 16 if design == "pulse_arbiter16" else 4
 
 
+JITTERED = ("pulse_pipeline_jitter", "pulse_fifo_jitter", "pulse_arbiter_jitter")
+
+
+@functools.lru_cache(maxsize=None)
 def family(design):
     return design.split("_")[1].rstrip("0123456789")      # pipeline | fifo | arbiter
 
@@ -36,23 +43,25 @@ def random_test(design, seed, length=None, profile=(0.5, 0.5)):
     length = length or LENGTHS.get(design, LENGTH)
     n = channels(design)
     a, b = profile
+    kind, jittered = family(design), design in JITTERED
     ticks = []
     for _ in range(length):
         inp = {}
-        if family(design) == "pipeline":
+        if kind == "pipeline":
             if r.random() < a:
                 inp["in"] = r.randrange(4)
-            if design == "pulse_pipeline_jitter":
-                inp["jit"] = jit.randrange(3)
-        elif family(design) == "fifo":
+        elif kind == "fifo":
             if r.random() < a:
                 inp["push"] = 0
             if r.random() < b:
                 inp["pop"] = 1
         else:
-            req = [i for i in range(n) if r.random() < a * b * 4 / n]   # default p=1/n
+            p = a * b * 4 / n                                       # default p=1/n
+            req = [i for i in range(n) if r.random() < p]
             if req:
                 inp["req"] = req
+        if jittered:
+            inp["jit"] = jit.randrange(4 if design in ADDED else 3)
         ticks.append(inp)
     return _finish(design, ticks)
 
@@ -76,6 +85,15 @@ def phased_test(design, seed, length=None):
 
 
 def directed_tests(design):
+    tests = _directed(design)
+    if design in JITTERED:                   # fixed pattern over all three delays
+        for test in tests:
+            for i, inp in enumerate(test):
+                inp["jit"] = (i // 3) % 3
+    return tests
+
+
+def _directed(design):
     def t(spec, n=None):
         return _finish(design, [spec(i) for i in range(n or LENGTHS.get(design, LENGTH))])
     if design == "pulse_fifo64":          # both approaches get explicit fill/drain tests
@@ -95,12 +113,8 @@ def directed_tests(design):
                 t(lambda i: {"in": 1} if i % 3 == 0 else {}),           # exact min separation
                 t(lambda i: {"in": 2} if i % 2 == 0 else {}),           # too close
                 t(lambda i: {"in": 3})]                                 # saturation
-        if design == "pulse_pipeline_jitter":       # fixed pattern over all three delays
-            for test in tests:
-                for i, inp in enumerate(test):
-                    inp["jit"] = (i // 3) % 3
         return tests
-    if design == "pulse_fifo":
+    if family(design) == "fifo":           # fifo64 returned above
         return [t(lambda i: {"push": 0} if i < 4 else {"pop": 1} if 8 <= i < 12 else {}),
                 t(lambda i: {"push": 0} if i < 6 else {"pop": 1} if 8 <= i < 14 else {}),  # ovf/unf
                 t(lambda i: {"push": 0, "pop": 1}),                                        # simultaneous

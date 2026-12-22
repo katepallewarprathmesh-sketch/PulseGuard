@@ -77,6 +77,7 @@ class PipelineModel(Model):
 class FifoModel(Model):
     """Contract: DEPTH=4, pop result/flags visible the same tick, no empty bypass."""
     name, DEPTH, state_ports = "pulse_fifo", 4, ("count",)
+    OUT_LAT, OUT_TOL = 0, 0
 
     def __init__(self):
         super().__init__()
@@ -99,7 +100,7 @@ class FifoModel(Model):
         self.prev_op = op
         if pop:
             if self.q:
-                self.sched.schedule("fifo", "out", (self.q.popleft(),), t)
+                self.sched.schedule("fifo", "out", (self.q.popleft(),), t + self.OUT_LAT, self.OUT_TOL)
                 if self.filled and not self.q:
                     self.cov.add("filled_then_drained")
                     self.filled = False
@@ -125,6 +126,7 @@ class FifoModel(Model):
 class ArbiterModel(Model):
     """Contract: round robin, request grantable from the next tick, grant spacing 2."""
     name, N, GAP = "pulse_arbiter", 4, 2
+    OUT_LAT, OUT_TOL = 0, 0
 
     def __init__(self):
         super().__init__()
@@ -141,7 +143,7 @@ class ArbiterModel(Model):
         if self.cool == 0 and self.pending:
             win = next((self.ptr + k) % self.N for k in range(self.N) if (self.ptr + k) % self.N in self.pending)
             self.cov.add(self.arbitrate_bin())
-            self.sched.schedule("arb", "gnt", (win,), t)
+            self.sched.schedule("arb", "gnt", (win,), t + self.OUT_LAT, self.OUT_TOL)
         for i in sorted(req):
             if i in self.pending and i != win:
                 self.cov.add(f"duplicate_request:ch{i}:pending{len(self.pending)}")
@@ -192,7 +194,17 @@ class Arbiter16Model(ArbiterModel):
         return f"arbitrate:waiting{len(self.pending)}:ptr{self.ptr}"
 
 
-MODELS = {m.name: m for m in (PipelineModel, FifoModel, ArbiterModel,
+class JitterFifoModel(FifoModel):
+    """Data output leaves 1..3 ticks after the plain FIFO's, order preserved: window [1, 3]."""
+    name, OUT_LAT, OUT_TOL = "pulse_fifo_jitter", 2, 1
+
+
+class JitterArbiterModel(ArbiterModel):
+    """Grants leave 1..3 ticks after the plain arbiter's, order preserved: window [1, 3]."""
+    name, OUT_LAT, OUT_TOL = "pulse_arbiter_jitter", 2, 1
+
+
+MODELS = {m.name: m for m in (JitterFifoModel, JitterArbiterModel,PipelineModel, FifoModel, ArbiterModel,
                               JitterPipelineModel, Fifo64Model, Arbiter16Model)}
 
 

@@ -36,3 +36,29 @@ Same RTL, driver, sampling, simulator settings and functional contract. A 2×2 a
 * Scaled misses include data-dependent stuck bits that a small suite may not excite (`XF64-011`).
 * The 64-entry FIFO's bounded model check is shallow (depth 5); its unbounded result comes from k-induction.
 * Scaled coverage bins differ from the small designs' bins.
+
+## Side-by-side comparison (`benchmarks/run_priorities.py`)
+
+All eight designs, three methods, one runner. Results: `reports/PRIORITIES.md`.
+
+**Controls**
+* Functional and cycle-exact scoreboards run the identical random tests.
+* The cycle-exact scoreboard shares no code with PulseGuard's models. Under jitter it matches order and value
+  exactly and accepts arrival anywhere in the window.
+* The optimizer's two parameters (`MAX_BATCH`, `PATIENCE`) were chosen on seeds 101-120. Reported seeds start at 1.
+* Closure time includes test generation. Timing runs are serial.
+
+**Limitations**
+* With all their random tests the cycle-exact scoreboard detects more than PulseGuard (97.3% against 96.3%),
+  because PulseGuard stops when coverage stops growing. PulseGuard leads only at an equal simulation budget.
+* The optimized suite misses one hand-written ordering defect (F07) that the earlier guided suite caught.
+* The 16-way arbiter closes at 78% of the baseline time (median), above the 75% target, mostly generation time.
+  Single seeds on small designs can exceed 100% (see the worst-seed column).
+* A few coverage bins the random tests reach are not reached by the optimized suite; the common goal excludes
+  them, and they are counted in the report.
+* The interface faults and jitter-stage defects are not screened for equivalence. They and the optimizer were
+  written by the same author.
+* Millisecond-scale timings come from a shared 2-core virtual machine.
+
+**Reproduce:** `make priorities`, then `python reports/make_priorities.py`. CI splits the defects over six
+machines and checks every verdict and test count against the committed results.

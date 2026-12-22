@@ -8,6 +8,7 @@ from pathlib import Path
 def fingerprint(folder):
     load = lambda name: json.loads((Path(folder) / name).read_text())
     e = load("extensions.json")
+    p = load("priorities.json")
     verdicts = lambda rows: {m["id"]: [m["equivalence"], m["formal_detects"], m["runs"]] for m in rows}
     return {
         "main_experiment": verdicts(load("results.json")["mutants"]),
@@ -15,6 +16,9 @@ def fingerprint(folder):
         "mutants": {m["id"] + m["group"]: [m["equivalence"], m.get("runs")] for m in e["mutants"]},
         "coverage": {d: [[r["goal"], r["baseline_tests"], r["guided_tests"]] for r in rows]
                      for d, rows in e["coverage"].items()},
+        "side_by_side_mutants": {m["group"] + m["id"]: [m["equivalence"], m["runs"]] for m in p["mutants"]},
+        "closure": {f"{r['design']} {r['seed']} {r['method']}": [r["goal_bins"], r["tests"], r["ticks"]]
+                    for r in p["closure"]},
         "suites": {d: {k: [v["tests"], v["ticks"]] for k, v in r.items()} for d, r in e["scaling"].items()},
     }
 

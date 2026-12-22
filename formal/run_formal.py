@@ -7,8 +7,11 @@ from benchmarks.parallel import default_jobs, pmap
 
 ROOT = Path(__file__).resolve().parent.parent
 DESIGNS = ["pulse_pipeline", "pulse_fifo", "pulse_arbiter",
-           "pulse_pipeline_jitter", "pulse_fifo64", "pulse_arbiter16"]
-EXTRA_SOURCES = {"pulse_pipeline_jitter": ["pulse_pipeline.sv"]}
+           "pulse_pipeline_jitter", "pulse_fifo64", "pulse_arbiter16",
+           "pulse_fifo_jitter", "pulse_arbiter_jitter"]
+EXTRA_SOURCES = {"pulse_pipeline_jitter": ["pulse_pipeline.sv"],
+                 "pulse_fifo_jitter": ["pulse_fifo.sv", "pulse_jitter.sv"],
+                 "pulse_arbiter_jitter": ["pulse_arbiter.sv", "pulse_jitter.sv"]}
 DEPTH = {"bmc": 30, "prove": 20, "cover": 40}
 # The 64-entry memory makes deep unrolling expensive. k-induction is unbounded at any depth;
 # only the bounded (bmc) run is correspondingly shallow for this design.

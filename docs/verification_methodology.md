@@ -42,3 +42,14 @@ inconclusive, Yosys `equiv_induct` register matching. Only proven results are us
 ddmin over input pulses, then idle-tick removal, replaying on the mutant each step. The same failure
 class must be preserved, the 16-tick drain is never removed, and every reduced trace is replayed on
 the golden RTL (must pass).
+
+## Window-aware baseline, optimizer and interface faults
+
+* **Window-aware scoreboard** (`cycle_exact.check_window`): n-th observed pulse per port must equal the n-th
+  expected one and arrive inside its window; counts must agree; levels are compared every tick.
+* **Jitter** (`rtl/pulse_jitter.sv`): FIFO data and arbiter grants leave 1-3 ticks after the core, order
+  preserved. The testbench drives the delay; checkers never see it. Proven with the `*_jitter_props.svh` files.
+* **Optimizer** (`generator/optimizer.py`): ranks candidates by new bins per tick, trims each test after its
+  last new bin, keeps useful candidates for later rounds. Scored on the reference model only.
+* **Interface faults** (`mutation/faults.py`): a wrapper corrupts one output (lost, duplicated, late,
+  misrouted, stale or swapped data, lagging or saturating level).

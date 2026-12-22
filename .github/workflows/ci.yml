@@ -47,7 +47,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        design: [pulse_pipeline, pulse_fifo, pulse_arbiter, pulse_pipeline_jitter, pulse_fifo64, pulse_arbiter16]
+        design: [pulse_pipeline, pulse_fifo, pulse_arbiter, pulse_pipeline_jitter, pulse_fifo_jitter, pulse_arbiter_jitter, pulse_fifo64, pulse_arbiter16]
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/setup
@@ -62,18 +62,20 @@ jobs:
 
   measure:                       # timing experiments get a machine to themselves, run serially
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/setup
         with: {cache-name: measure}
       - run: python -m benchmarks.run --part measure
       - run: python -m benchmarks.run_extensions --part measure
+      - run: python -m benchmarks.run_priorities --part measure
       - uses: actions/upload-artifact@v4
         with:
           name: shard-measure
           path: |
             reports/shards
+            reports/logs
             reports/coverage.sqlite
 
   mutants:                       # mutation experiments, sharded across machines
@@ -91,6 +93,12 @@ jobs:
           - {name: extensions-3, cmd: "benchmarks.run_extensions --part mutants --shard 3/5"}
           - {name: extensions-4, cmd: "benchmarks.run_extensions --part mutants --shard 4/5"}
           - {name: extensions-5, cmd: "benchmarks.run_extensions --part mutants --shard 5/5"}
+          - {name: priorities-1, cmd: "benchmarks.run_priorities --part mutants --shard 1/6"}
+          - {name: priorities-2, cmd: "benchmarks.run_priorities --part mutants --shard 2/6"}
+          - {name: priorities-3, cmd: "benchmarks.run_priorities --part mutants --shard 3/6"}
+          - {name: priorities-4, cmd: "benchmarks.run_priorities --part mutants --shard 4/6"}
+          - {name: priorities-5, cmd: "benchmarks.run_priorities --part mutants --shard 5/6"}
+          - {name: priorities-6, cmd: "benchmarks.run_priorities --part mutants --shard 6/6"}
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/setup
@@ -102,6 +110,7 @@ jobs:
           path: |
             reports/shards
             reports/traces
+            reports/logs
 
   report:                        # merge every shard, rebuild reports, check reproduction
     needs: [tests, regression, formal, measure, mutants]
@@ -124,8 +133,10 @@ jobs:
           python -m benchmarks.run --part merge
           python -m benchmarks.run_systematic --merge
           python -m benchmarks.run_extensions --part merge
+          python -m benchmarks.run_priorities --part merge
           python reports/make_report.py
           python reports/make_extensions.py
+          python reports/make_priorities.py
       - name: Reproduction check
         run: |
           set -o pipefail
@@ -134,7 +145,7 @@ jobs:
         if: always()
         run: |
           python -m benchmarks.manifest
-          { cat reports/reproduction.txt; echo; grep -v '!\[' reports/EXTENSIONS.md; } >> "$GITHUB_STEP_SUMMARY" || true
+          { cat reports/reproduction.txt; echo; grep -v '!\[' reports/EXTENSIONS.md; cat reports/PRIORITIES.md; } >> "$GITHUB_STEP_SUMMARY" || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
