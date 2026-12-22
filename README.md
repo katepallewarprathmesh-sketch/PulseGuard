@@ -9,10 +9,10 @@ minimization, compared against a conventional baseline.
 ## Measured results (summary)
 | Target | Result |
 |---|---|
-| Regression wall time ≤70% | **79%: not met** (27% excluding simulator start-up) |
+| Regression wall time ≤70% | **76–79% across two runs: not met** (about 27% excluding simulator start-up) |
 | Mutation detection +20 pp | **+3.1 pp (96.9% → 100%): not met** |
 | Test executions for equal coverage ≤70% | **32%: met** |
-| Coverage closure time ≤75% | **~2800%: not met** (generation costs far more than simulating these tiny designs) |
+| Coverage closure time ≤75% | **about 2600–2800%: not met** (generation costs far more than simulating these tiny designs) |
 | Automated failure reproduction | **met**: 32/32 reduced traces replay |
 | Ordering defects detected 100% | **met** (baseline also 100%, n=3) |
 
@@ -25,7 +25,7 @@ Needs the [OSS CAD Suite](https://github.com/YosysHQ/oss-cad-suite-build/release
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 export PATH="$PATH:/path/to/oss-cad-suite/bin"   # append, so the venv python stays first
-make all            # lint, tests, formal, benchmark (~4 min on 2 cores), report
+make all            # lint, tests, formal, benchmark (~8 min on a 2-core VM), report
 ```
 
 ## Layout
