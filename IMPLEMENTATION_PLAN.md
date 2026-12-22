@@ -6,12 +6,14 @@
 | 2 Pulse-aware | reference model, temporal monitor, ordering/boundary checks | done |
 | 3 Formal | BMC + k-induction + cover on all three DUTs | done |
 | 4 Coverage-guided | SQLite coverage, prioritizer, convergence study | done |
-| 5 Mutation/debug | 35 mutants, equivalence screen, trace minimizer | done |
+| 5 Mutation/debug | 35 hand-written + 85 mechanical mutants, equivalence screen, trace minimizer | done |
 | 6 Benchmarking | measured report, limitations | done |
-| Repository | GitHub remote, first CI run | **open** (needs your GitHub account) |
+| 1 (remainder) | GitHub repository, first CI run | **open**: needs your GitHub account |
+
+## Targets
+5 of 6 met (runtime only with the saved suite). Mutation detection +20 pp: **not met** (+3.1 / +6.0 pp).
 
 ## Next experiments
-1. Pre-register a harder mutant set (rare-trigger, multi-condition) before running it.
-2. Scale the designs (deeper pipeline, 64-entry FIFO, 16-way arbiter) to find the break-even for guided generation.
-3. Add a cycle-exact conventional scoreboard as baseline C.
-4. Model arrival jitter so windows have non-zero width.
+1. Larger designs (deeper pipeline, 64-entry FIFO, 16-way arbiter), with mutant rules fixed in advance.
+2. Add a cycle-exact conventional scoreboard as baseline C.
+3. Model arrival jitter so windows have non-zero width.

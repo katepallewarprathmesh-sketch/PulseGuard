@@ -29,5 +29,5 @@ jitter or process variation.
 
 ## Deviations from the proposed structure
 * `coverage/` is named `covtools/` (the original name clashes with coverage-tool output folders, which are commonly ignored).
-* SVA is written as immediate assertions + `$past`, included from `formal/properties/*.svh`, because open-source Yosys does not support concurrent SVA. `verification/assertions/` is therefore empty; the baseline's basic assertions live in its scoreboard.
+* SVA is written as immediate assertions + `$past`, included from `formal/properties/*.svh`, because open-source Yosys does not support concurrent SVA. Concurrent SVA for simulation is in `verification/assertions/` (Verilator, `tests/test_sva.py`); the baseline's basic assertions live in its scoreboard.
 * `mutation/operators/` is folded into `mutation_engine.py` (operators are one table).

@@ -36,7 +36,7 @@
      ],
      "base_tests": 196,
      "guided_tests": 26,
-     "guided_generation_s": 0.11086814500004039
+     "guided_generation_s": 0.15891580900006375
     },
     {
      "seed": 2,
@@ -51,7 +51,7 @@
      ],
      "base_tests": 112,
      "guided_tests": 27,
-     "guided_generation_s": 0.2321180579999691
+     "guided_generation_s": 0.24263447499970425
     },
     {
      "seed": 3,
@@ -66,7 +66,7 @@
      ],
      "base_tests": 194,
      "guided_tests": 26,
-     "guided_generation_s": 0.16330845100014812
+     "guided_generation_s": 0.16574740199985172
     },
     {
      "seed": 4,
@@ -81,7 +81,7 @@
      ],
      "base_tests": 177,
      "guided_tests": 22,
-     "guided_generation_s": 0.13876719999984743
+     "guided_generation_s": 0.15734292500019365
     },
     {
      "seed": 5,
@@ -97,7 +97,7 @@
      ],
      "base_tests": 198,
      "guided_tests": 23,
-     "guided_generation_s": 0.14354036099985024
+     "guided_generation_s": 0.14091254799996022
     },
     {
      "seed": 6,
@@ -112,7 +112,7 @@
      ],
      "base_tests": 198,
      "guided_tests": 27,
-     "guided_generation_s": 0.14635401099985756
+     "guided_generation_s": 0.14548207500001809
     },
     {
      "seed": 7,
@@ -128,7 +128,7 @@
      ],
      "base_tests": 175,
      "guided_tests": 23,
-     "guided_generation_s": 0.139671098000008
+     "guided_generation_s": 0.13391062399978182
     },
     {
      "seed": 8,
@@ -145,7 +145,7 @@
      ],
      "base_tests": 123,
      "guided_tests": 23,
-     "guided_generation_s": 0.14713364499993986
+     "guided_generation_s": 0.11961154000027818
     },
     {
      "seed": 9,
@@ -160,7 +160,7 @@
      ],
      "base_tests": 126,
      "guided_tests": 25,
-     "guided_generation_s": 0.1429999179999868
+     "guided_generation_s": 0.11910986700013382
     },
     {
      "seed": 10,
@@ -175,7 +175,7 @@
      ],
      "base_tests": 191,
      "guided_tests": 25,
-     "guided_generation_s": 0.1324686999998903
+     "guided_generation_s": 0.12421430099993813
     },
     {
      "seed": 11,
@@ -190,7 +190,7 @@
      ],
      "base_tests": 176,
      "guided_tests": 22,
-     "guided_generation_s": 0.1228718840000056
+     "guided_generation_s": 0.1916885949999596
     },
     {
      "seed": 12,
@@ -205,7 +205,7 @@
      ],
      "base_tests": 179,
      "guided_tests": 22,
-     "guided_generation_s": 0.1709256470001037
+     "guided_generation_s": 0.1529074700001729
     },
     {
      "seed": 13,
@@ -220,7 +220,7 @@
      ],
      "base_tests": 159,
      "guided_tests": 26,
-     "guided_generation_s": 0.17659000599996943
+     "guided_generation_s": 0.1756564580000486
     },
     {
      "seed": 14,
@@ -235,7 +235,7 @@
      ],
      "base_tests": 142,
      "guided_tests": 22,
-     "guided_generation_s": 0.15350342500005354
+     "guided_generation_s": 0.19513383200001044
     },
     {
      "seed": 15,
@@ -251,7 +251,7 @@
      ],
      "base_tests": 167,
      "guided_tests": 26,
-     "guided_generation_s": 0.14000762299997405
+     "guided_generation_s": 0.1484811290001744
     },
     {
      "seed": 16,
@@ -267,7 +267,7 @@
      ],
      "base_tests": 196,
      "guided_tests": 27,
-     "guided_generation_s": 0.15289935999999216
+     "guided_generation_s": 0.19927149999966787
     },
     {
      "seed": 17,
@@ -284,7 +284,7 @@
      ],
      "base_tests": 110,
      "guided_tests": 24,
-     "guided_generation_s": 0.16139708299988342
+     "guided_generation_s": 0.15204196699960448
     },
     {
      "seed": 18,
@@ -298,7 +298,7 @@
      ],
      "base_tests": 189,
      "guided_tests": 24,
-     "guided_generation_s": 0.14099435899993296
+     "guided_generation_s": 0.13768382399985057
     },
     {
      "seed": 19,
@@ -314,7 +314,7 @@
      ],
      "base_tests": 197,
      "guided_tests": 26,
-     "guided_generation_s": 0.1612348399999064
+     "guided_generation_s": 0.1560332379999636
     },
     {
      "seed": 20,
@@ -325,7 +325,7 @@
      "only_guided": [],
      "base_tests": 202,
      "guided_tests": 25,
-     "guided_generation_s": 0.18528937399992174
+     "guided_generation_s": 0.1730919520000498
     }
    ],
    "curve_seed1": {
@@ -577,7 +577,7 @@
      "only_guided": [],
      "base_tests": 8,
      "guided_tests": 8,
-     "guided_generation_s": 0.11629362099984064
+     "guided_generation_s": 0.10855889899994509
     },
     {
      "seed": 2,
@@ -588,7 +588,7 @@
      "only_guided": [],
      "base_tests": 10,
      "guided_tests": 8,
-     "guided_generation_s": 0.1155749670001569
+     "guided_generation_s": 0.10843167600023662
     },
     {
      "seed": 3,
@@ -599,7 +599,7 @@
      "only_guided": [],
      "base_tests": 9,
      "guided_tests": 9,
-     "guided_generation_s": 0.11790349700004299
+     "guided_generation_s": 0.11448671500011187
     },
     {
      "seed": 4,
@@ -610,7 +610,7 @@
      "only_guided": [],
      "base_tests": 12,
      "guided_tests": 8,
-     "guided_generation_s": 0.12406303500006288
+     "guided_generation_s": 0.11207873900002596
     },
     {
      "seed": 5,
@@ -621,7 +621,7 @@
      "only_guided": [],
      "base_tests": 10,
      "guided_tests": 8,
-     "guided_generation_s": 0.13104674399983196
+     "guided_generation_s": 0.12235054399980072
     },
     {
      "seed": 6,
@@ -632,7 +632,7 @@
      "only_guided": [],
      "base_tests": 12,
      "guided_tests": 9,
-     "guided_generation_s": 0.11991246299999148
+     "guided_generation_s": 0.11497233199997936
     },
     {
      "seed": 7,
@@ -643,7 +643,7 @@
      "only_guided": [],
      "base_tests": 20,
      "guided_tests": 9,
-     "guided_generation_s": 0.11993234700003086
+     "guided_generation_s": 0.11710240999991584
     },
     {
      "seed": 8,
@@ -654,7 +654,7 @@
      "only_guided": [],
      "base_tests": 8,
      "guided_tests": 9,
-     "guided_generation_s": 0.12570086000005176
+     "guided_generation_s": 0.0905760000000555
     },
     {
      "seed": 9,
@@ -665,7 +665,7 @@
      "only_guided": [],
      "base_tests": 8,
      "guided_tests": 9,
-     "guided_generation_s": 0.12075302099992768
+     "guided_generation_s": 0.09059655500004737
     },
     {
      "seed": 10,
@@ -676,7 +676,7 @@
      "only_guided": [],
      "base_tests": 10,
      "guided_tests": 7,
-     "guided_generation_s": 0.114336215999856
+     "guided_generation_s": 0.10035458199990899
     },
     {
      "seed": 11,
@@ -687,7 +687,7 @@
      "only_guided": [],
      "base_tests": 8,
      "guided_tests": 8,
-     "guided_generation_s": 0.11215125700005046
+     "guided_generation_s": 0.14435931700018045
     },
     {
      "seed": 12,
@@ -698,7 +698,7 @@
      "only_guided": [],
      "base_tests": 15,
      "guided_tests": 8,
-     "guided_generation_s": 0.11796903799995562
+     "guided_generation_s": 0.11200004599959357
     },
     {
      "seed": 13,
@@ -709,7 +709,7 @@
      "only_guided": [],
      "base_tests": 11,
      "guided_tests": 8,
-     "guided_generation_s": 0.112813603999939
+     "guided_generation_s": 0.10413957800028584
     },
     {
      "seed": 14,
@@ -720,7 +720,7 @@
      "only_guided": [],
      "base_tests": 14,
      "guided_tests": 9,
-     "guided_generation_s": 0.11404436900011206
+     "guided_generation_s": 0.14463466600000174
     },
     {
      "seed": 15,
@@ -731,7 +731,7 @@
      "only_guided": [],
      "base_tests": 14,
      "guided_tests": 8,
-     "guided_generation_s": 0.11091954399989845
+     "guided_generation_s": 0.11791095100033999
     },
     {
      "seed": 16,
@@ -742,7 +742,7 @@
      "only_guided": [],
      "base_tests": 10,
      "guided_tests": 9,
-     "guided_generation_s": 0.11858523399996557
+     "guided_generation_s": 0.09508912199999031
     },
     {
      "seed": 17,
@@ -753,7 +753,7 @@
      "only_guided": [],
      "base_tests": 10,
      "guided_tests": 9,
-     "guided_generation_s": 0.12695679400007975
+     "guided_generation_s": 0.1178388870002891
     },
     {
      "seed": 18,
@@ -764,7 +764,7 @@
      "only_guided": [],
      "base_tests": 17,
      "guided_tests": 9,
-     "guided_generation_s": 0.13493666799990933
+     "guided_generation_s": 0.12044970799979637
     },
     {
      "seed": 19,
@@ -775,7 +775,7 @@
      "only_guided": [],
      "base_tests": 11,
      "guided_tests": 8,
-     "guided_generation_s": 0.114954938999972
+     "guided_generation_s": 0.12270729299962113
     },
     {
      "seed": 20,
@@ -786,7 +786,7 @@
      "only_guided": [],
      "base_tests": 10,
      "guided_tests": 9,
-     "guided_generation_s": 0.11486675800006196
+     "guided_generation_s": 0.09285512700034815
     }
    ],
    "curve_seed1": {
@@ -1020,7 +1020,7 @@
      "only_guided": [],
      "base_tests": 162,
      "guided_tests": 23,
-     "guided_generation_s": 0.22108088599998155
+     "guided_generation_s": 0.25667311999995945
     },
     {
      "seed": 2,
@@ -1031,7 +1031,7 @@
      "only_guided": [],
      "base_tests": 41,
      "guided_tests": 19,
-     "guided_generation_s": 0.1727509149998241
+     "guided_generation_s": 0.21456504000025234
     },
     {
      "seed": 3,
@@ -1042,7 +1042,7 @@
      "only_guided": [],
      "base_tests": 44,
      "guided_tests": 21,
-     "guided_generation_s": 0.22302297199985333
+     "guided_generation_s": 0.20692196200025137
     },
     {
      "seed": 4,
@@ -1053,7 +1053,7 @@
      "only_guided": [],
      "base_tests": 36,
      "guided_tests": 22,
-     "guided_generation_s": 0.24764831400011644
+     "guided_generation_s": 0.2350495390001015
     },
     {
      "seed": 5,
@@ -1064,7 +1064,7 @@
      "only_guided": [],
      "base_tests": 45,
      "guided_tests": 23,
-     "guided_generation_s": 0.21774380500005464
+     "guided_generation_s": 0.27526157900001635
     },
     {
      "seed": 6,
@@ -1075,7 +1075,7 @@
      "only_guided": [],
      "base_tests": 203,
      "guided_tests": 21,
-     "guided_generation_s": 0.23277172100006283
+     "guided_generation_s": 0.21244050399991465
     },
     {
      "seed": 7,
@@ -1086,7 +1086,7 @@
      "only_guided": [],
      "base_tests": 96,
      "guided_tests": 20,
-     "guided_generation_s": 0.19494717799989303
+     "guided_generation_s": 0.24497139699997206
     },
     {
      "seed": 8,
@@ -1097,7 +1097,7 @@
      "only_guided": [],
      "base_tests": 74,
      "guided_tests": 21,
-     "guided_generation_s": 0.19221942099989064
+     "guided_generation_s": 0.21964607800009617
     },
     {
      "seed": 9,
@@ -1108,7 +1108,7 @@
      "only_guided": [],
      "base_tests": 72,
      "guided_tests": 23,
-     "guided_generation_s": 0.23255292599992572
+     "guided_generation_s": 0.24196203900010005
     },
     {
      "seed": 10,
@@ -1119,7 +1119,7 @@
      "only_guided": [],
      "base_tests": 112,
      "guided_tests": 24,
-     "guided_generation_s": 0.21386382599985154
+     "guided_generation_s": 0.25243828900011067
     },
     {
      "seed": 11,
@@ -1130,7 +1130,7 @@
      "only_guided": [],
      "base_tests": 106,
      "guided_tests": 22,
-     "guided_generation_s": 0.1966760279999562
+     "guided_generation_s": 0.22119118399996296
     },
     {
      "seed": 12,
@@ -1141,7 +1141,7 @@
      "only_guided": [],
      "base_tests": 63,
      "guided_tests": 22,
-     "guided_generation_s": 0.2061808139999357
+     "guided_generation_s": 0.1999084099998072
     },
     {
      "seed": 13,
@@ -1152,7 +1152,7 @@
      "only_guided": [],
      "base_tests": 56,
      "guided_tests": 22,
-     "guided_generation_s": 0.2890221749999
+     "guided_generation_s": 0.2353134999998474
     },
     {
      "seed": 14,
@@ -1163,7 +1163,7 @@
      "only_guided": [],
      "base_tests": 41,
      "guided_tests": 22,
-     "guided_generation_s": 0.23911757699988812
+     "guided_generation_s": 0.24226406700017833
     },
     {
      "seed": 15,
@@ -1174,7 +1174,7 @@
      "only_guided": [],
      "base_tests": 68,
      "guided_tests": 23,
-     "guided_generation_s": 0.2287702870000885
+     "guided_generation_s": 0.2356453130000773
     },
     {
      "seed": 16,
@@ -1185,7 +1185,7 @@
      "only_guided": [],
      "base_tests": 60,
      "guided_tests": 21,
-     "guided_generation_s": 0.2201165439998931
+     "guided_generation_s": 0.22933007800020278
     },
     {
      "seed": 17,
@@ -1196,7 +1196,7 @@
      "only_guided": [],
      "base_tests": 81,
      "guided_tests": 22,
-     "guided_generation_s": 0.17483384100000876
+     "guided_generation_s": 0.24742201300023225
     },
     {
      "seed": 18,
@@ -1207,7 +1207,7 @@
      "only_guided": [],
      "base_tests": 67,
      "guided_tests": 22,
-     "guided_generation_s": 0.18891959999996288
+     "guided_generation_s": 0.239291903999856
     },
     {
      "seed": 19,
@@ -1218,7 +1218,7 @@
      "only_guided": [],
      "base_tests": 105,
      "guided_tests": 22,
-     "guided_generation_s": 0.20927099300001828
+     "guided_generation_s": 0.178641749000235
     },
     {
      "seed": 20,
@@ -1229,7 +1229,7 @@
      "only_guided": [],
      "base_tests": 78,
      "guided_tests": 21,
-     "guided_generation_s": 0.2100047409999206
+     "guided_generation_s": 0.21949437300008867
     }
    ],
    "curve_seed1": {
@@ -1472,147 +1472,168 @@
   "pulse_pipeline": [
    {
     "seed": 1,
-    "base_s": 0.0015505320000102074,
-    "guided_sim_s": 0.001262574000065797,
-    "guided_gen_s": 0.04823501399982888
+    "base_s": 0.257693775000007,
+    "guided_sim_s": 0.052843191999727424,
+    "guided_gen_s": 0.04766413100014688
    },
    {
     "seed": 2,
-    "base_s": 0.001260327999943911,
-    "guided_sim_s": 0.0009698659998775838,
-    "guided_gen_s": 0.11816280299990467
+    "base_s": 0.16280771699985053,
+    "guided_sim_s": 0.04198239800007286,
+    "guided_gen_s": 0.13860633700005565
    },
    {
     "seed": 3,
-    "base_s": 0.0016254719998869405,
-    "guided_sim_s": 0.001188844999887806,
-    "guided_gen_s": 0.06880799900000056
+    "base_s": 0.2816023839995978,
+    "guided_sim_s": 0.03644444300016403,
+    "guided_gen_s": 0.06908629499957897
    },
    {
     "seed": 4,
-    "base_s": 0.0016934749999109044,
-    "guided_sim_s": 0.0012309510000250157,
-    "guided_gen_s": 0.034724079999932655
+    "base_s": 0.26242700700004207,
+    "guided_sim_s": 0.03923615999974572,
+    "guided_gen_s": 0.0346983449999243
    },
    {
     "seed": 5,
-    "base_s": 0.0013717870001528354,
-    "guided_sim_s": 0.001085770000145203,
-    "guided_gen_s": 0.03980640500003574
+    "base_s": 0.2696215889995983,
+    "guided_sim_s": 0.031605759000285616,
+    "guided_gen_s": 0.05159129599996959
    }
   ],
   "pulse_fifo": [
    {
     "seed": 1,
-    "base_s": 0.001800679000098171,
-    "guided_sim_s": 0.0014165049999519397,
-    "guided_gen_s": 0.0054674100001648185
+    "base_s": 0.014086538999890763,
+    "guided_sim_s": 0.013232400000106281,
+    "guided_gen_s": 0.0069969989999663085
    },
    {
     "seed": 2,
-    "base_s": 0.0018396529999336053,
-    "guided_sim_s": 0.001424289999931716,
-    "guided_gen_s": 0.005296223999948779
+    "base_s": 0.017099671000323724,
+    "guided_sim_s": 0.013370946999657463,
+    "guided_gen_s": 0.005955005000032543
    },
    {
     "seed": 3,
-    "base_s": 0.0018623429998569918,
-    "guided_sim_s": 0.0014789310000651312,
-    "guided_gen_s": 0.00890234700000292
+    "base_s": 0.016731647000142402,
+    "guided_sim_s": 0.01926040099988313,
+    "guided_gen_s": 0.007049058999655244
    },
    {
     "seed": 4,
-    "base_s": 0.0018486339999981283,
-    "guided_sim_s": 0.0014041659999293188,
-    "guided_gen_s": 0.006701875000089785
+    "base_s": 0.020086494999759452,
+    "guided_sim_s": 0.016822503000184952,
+    "guided_gen_s": 0.0067064100003335625
    },
    {
     "seed": 5,
-    "base_s": 0.0018575789999886183,
-    "guided_sim_s": 0.0014432290001877845,
-    "guided_gen_s": 0.0070680250000805245
+    "base_s": 0.021716381999794976,
+    "guided_sim_s": 0.01379763000022649,
+    "guided_gen_s": 0.00819779199991899
    }
   ],
   "pulse_arbiter": [
    {
     "seed": 1,
-    "base_s": 0.0015829920000669517,
-    "guided_sim_s": 0.001181676999976844,
-    "guided_gen_s": 0.056772875999968164
+    "base_s": 0.28060661400013487,
+    "guided_sim_s": 0.03859727200051566,
+    "guided_gen_s": 0.06778558200039697
    },
    {
     "seed": 2,
-    "base_s": 0.0015215710000120453,
-    "guided_sim_s": 0.0011989639999683277,
-    "guided_gen_s": 0.0502420110001367
+    "base_s": 0.06240255899956537,
+    "guided_sim_s": 0.02818743199986784,
+    "guided_gen_s": 0.05625652700018691
    },
    {
     "seed": 3,
-    "base_s": 0.0016805770001155906,
-    "guided_sim_s": 0.0013715469999624474,
-    "guided_gen_s": 0.08075389500004349
+    "base_s": 0.05176967500028695,
+    "guided_sim_s": 0.026079899000251316,
+    "guided_gen_s": 0.048785592000058386
    },
    {
     "seed": 4,
-    "base_s": 0.0015909979999833013,
-    "guided_sim_s": 0.0012086960000488034,
-    "guided_gen_s": 0.0616315150000446
+    "base_s": 0.05421835600009217,
+    "guided_sim_s": 0.034003822000158834,
+    "guided_gen_s": 0.05550652399961109
    },
    {
     "seed": 5,
-    "base_s": 0.0015815429999292974,
-    "guided_sim_s": 0.0011676970000280562,
-    "guided_gen_s": 0.07661531799999466
+    "base_s": 0.06449308699939138,
+    "guided_sim_s": 0.03014012099993124,
+    "guided_gen_s": 0.061474929999349115
    }
   ]
  },
  "regression": {
   "pulse_pipeline": {
    "baseline": {
-    "wall_s": 0.7152153129998169,
-    "check_and_sim_s": 0.28066947100001016,
+    "wall_s": 0.7564338910001425,
+    "check_and_sim_s": 0.2882876829999077,
     "tests": 205,
     "ticks": 11480,
     "gen_s": 0.0
    },
    "pulseguard": {
-    "wall_s": 0.5853581899998517,
-    "check_and_sim_s": 0.08275155900014397,
+    "wall_s": 0.5345548750005946,
+    "check_and_sim_s": 0.09129327000027843,
     "tests": 26,
     "ticks": 1456,
-    "gen_s": 0.04661138200003734
+    "gen_s": 0.054286891000174364
+   },
+   "pulseguard_frozen": {
+    "wall_s": 0.4681500199999391,
+    "check_and_sim_s": 0.025949185000172292,
+    "tests": 18,
+    "ticks": 1008,
+    "gen_s": 0.0
    }
   },
   "pulse_fifo": {
    "baseline": {
-    "wall_s": 0.7463543329999993,
-    "check_and_sim_s": 0.3209887759999219,
+    "wall_s": 0.7183982789997572,
+    "check_and_sim_s": 0.2897169970001414,
     "tests": 205,
     "ticks": 11480,
     "gen_s": 0.0
    },
    "pulseguard": {
-    "wall_s": 0.51689018199977,
-    "check_and_sim_s": 0.030031215999997585,
+    "wall_s": 0.5011397949997445,
+    "check_and_sim_s": 0.029368627999701857,
     "tests": 8,
     "ticks": 448,
-    "gen_s": 0.015429080999865619
+    "gen_s": 0.014287501000126213
+   },
+   "pulseguard_frozen": {
+    "wall_s": 0.45486060299981546,
+    "check_and_sim_s": 0.01056151900002078,
+    "tests": 6,
+    "ticks": 336,
+    "gen_s": 0.0
    }
   },
   "pulse_arbiter": {
    "baseline": {
-    "wall_s": 0.795014232000085,
-    "check_and_sim_s": 0.2967258659998606,
+    "wall_s": 0.8466436629996679,
+    "check_and_sim_s": 0.31203602200002933,
     "tests": 205,
     "ticks": 11480,
     "gen_s": 0.0
    },
    "pulseguard": {
-    "wall_s": 0.6888710319999518,
-    "check_and_sim_s": 0.13111191599978156,
+    "wall_s": 0.637057836999702,
+    "check_and_sim_s": 0.1203830199992808,
     "tests": 23,
     "ticks": 1288,
-    "gen_s": 0.09156593800003066
+    "gen_s": 0.08243268400019588
+   },
+   "pulseguard_frozen": {
+    "wall_s": 0.5317238280003949,
+    "check_and_sim_s": 0.027313726999636856,
+    "tests": 17,
+    "ticks": 952,
+    "gen_s": 0.0
    }
   }
  },
@@ -1631,35 +1652,40 @@
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -1670,7 +1696,7 @@
     "ticks_after": 19,
     "replays": 44,
     "reproduced": true,
-    "seconds": 0.0358851449998383,
+    "seconds": 0.044414843000140536,
     "stim": [
      {
       "in": [
@@ -1719,35 +1745,40 @@
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -1758,7 +1789,7 @@
     "ticks_after": 20,
     "replays": 42,
     "reproduced": true,
-    "seconds": 0.046327656000130446,
+    "seconds": 0.04425970600004803,
     "stim": [
      {
       "in": [
@@ -1808,35 +1839,40 @@
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": null,
      "pulseguard": 1,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": null,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": null,
      "pulseguard": 1,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": null,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": null,
      "pulseguard": 1,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": null,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": null,
      "pulseguard": 1,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": null,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": null,
      "pulseguard": 1,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -1847,7 +1883,7 @@
     "ticks_after": 17,
     "replays": 39,
     "reproduced": true,
-    "seconds": 0.02928092000001925,
+    "seconds": 0.03575569200029349,
     "stim": [
      {
       "in": [
@@ -1889,35 +1925,40 @@
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -1928,7 +1969,7 @@
     "ticks_after": 20,
     "replays": 42,
     "reproduced": true,
-    "seconds": 0.0477662009998312,
+    "seconds": 0.06038031800017052,
     "stim": [
      {
       "in": [
@@ -1978,35 +2019,40 @@
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -2017,7 +2063,7 @@
     "ticks_after": 20,
     "replays": 42,
     "reproduced": true,
-    "seconds": 0.047591795000016646,
+    "seconds": 0.03877660999978616,
     "stim": [
      {
       "in": [
@@ -2067,35 +2113,40 @@
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -2106,7 +2157,7 @@
     "ticks_after": 21,
     "replays": 45,
     "reproduced": true,
-    "seconds": 0.05435927400003493,
+    "seconds": 0.058372304000386066,
     "stim": [
      {
       "in": [
@@ -2172,35 +2223,40 @@
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -2211,7 +2267,7 @@
     "ticks_after": 17,
     "replays": 39,
     "reproduced": true,
-    "seconds": 0.036697932999913974,
+    "seconds": 0.03133540599992557,
     "stim": [
      {
       "in": [
@@ -2253,35 +2309,40 @@
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 7,
      "baseline_stim+pulse_checker": 7,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 7
+     "baseline_equal_budget": 7,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -2292,7 +2353,7 @@
     "ticks_after": 21,
     "replays": 54,
     "reproduced": true,
-    "seconds": 0.08138726599986512,
+    "seconds": 0.0640490740001951,
     "stim": [
      {
       "in": [
@@ -2353,35 +2414,40 @@
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -2392,7 +2458,7 @@
     "ticks_after": 21,
     "replays": 43,
     "reproduced": true,
-    "seconds": 0.07615891299997202,
+    "seconds": 0.07190541199997824,
     "stim": [
      {
       "in": [
@@ -2443,35 +2509,40 @@
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "2": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "3": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "4": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "5": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     }
    },
    "minimized": null
@@ -2490,35 +2561,40 @@
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -2529,7 +2605,7 @@
     "ticks_after": 21,
     "replays": 47,
     "reproduced": true,
-    "seconds": 0.05765308600007302,
+    "seconds": 0.05888412500007689,
     "stim": [
      {
       "in": [
@@ -2590,35 +2666,40 @@
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -2629,7 +2710,7 @@
     "ticks_after": 20,
     "replays": 42,
     "reproduced": true,
-    "seconds": 0.04880667399993399,
+    "seconds": 0.03728795699998955,
     "stim": [
      {
       "in": [
@@ -2679,35 +2760,40 @@
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -2718,7 +2804,7 @@
     "ticks_after": 23,
     "replays": 42,
     "reproduced": true,
-    "seconds": 0.04951434800000243,
+    "seconds": 0.04064346299992394,
     "stim": [
      {
       "in": [
@@ -2776,35 +2862,40 @@
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -2815,7 +2906,7 @@
     "ticks_after": 20,
     "replays": 46,
     "reproduced": true,
-    "seconds": 0.06122832699998071,
+    "seconds": 0.06930071199985832,
     "stim": [
      {
       "push": 2
@@ -2863,35 +2954,40 @@
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -2902,7 +2998,7 @@
     "ticks_after": 21,
     "replays": 50,
     "reproduced": true,
-    "seconds": 0.0603077849998499,
+    "seconds": 0.07847014700018917,
     "stim": [
      {
       "push": 0
@@ -2954,35 +3050,40 @@
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -2993,7 +3094,7 @@
     "ticks_after": 22,
     "replays": 44,
     "reproduced": true,
-    "seconds": 0.07984711099993547,
+    "seconds": 0.08066806799979531,
     "stim": [
      {
       "push": 0
@@ -3047,35 +3148,40 @@
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -3086,7 +3192,7 @@
     "ticks_after": 25,
     "replays": 89,
     "reproduced": true,
-    "seconds": 0.134315775999994,
+    "seconds": 0.14211759599947982,
     "stim": [
      {
       "push": 0
@@ -3150,35 +3256,40 @@
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -3189,7 +3300,7 @@
     "ticks_after": 17,
     "replays": 43,
     "reproduced": true,
-    "seconds": 0.04018244799999593,
+    "seconds": 0.0889061980005863,
     "stim": [
      {
       "pop": 1
@@ -3228,35 +3339,40 @@
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 1,
      "baseline_stim+pulse_checker": 1,
      "guided_stim+functional_checker": 1,
      "pulseguard": 1,
-     "baseline_equal_budget": 1
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -3267,7 +3383,7 @@
     "ticks_after": 22,
     "replays": 47,
     "reproduced": true,
-    "seconds": 0.05182202400010283,
+    "seconds": 0.07019127500007016,
     "stim": [
      {
       "push": 0
@@ -3321,35 +3437,40 @@
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 2
     },
     "2": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 7,
      "pulseguard": 7,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 2
     },
     "3": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 7,
      "pulseguard": 7,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 2
     },
     "4": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 2
     },
     "5": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 2
     }
    },
    "minimized": {
@@ -3360,7 +3481,7 @@
     "ticks_after": 25,
     "replays": 82,
     "reproduced": true,
-    "seconds": 0.16769465600009426,
+    "seconds": 0.1870269900000494,
     "stim": [
      {
       "push": 0
@@ -3424,35 +3545,40 @@
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 9,
      "baseline_stim+pulse_checker": 9,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -3463,7 +3589,7 @@
     "ticks_after": 21,
     "replays": 79,
     "reproduced": true,
-    "seconds": 0.13993580700002894,
+    "seconds": 0.17502510900067136,
     "stim": [
      {
       "push": 0
@@ -3515,35 +3641,40 @@
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -3554,7 +3685,7 @@
     "ticks_after": 18,
     "replays": 49,
     "reproduced": true,
-    "seconds": 0.06812624000008327,
+    "seconds": 0.06481562499993743,
     "stim": [
      {
       "push": 6,
@@ -3598,35 +3729,40 @@
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 9,
      "baseline_stim+pulse_checker": 9,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 6,
      "baseline_stim+pulse_checker": 6,
      "guided_stim+functional_checker": 6,
      "pulseguard": 6,
-     "baseline_equal_budget": 6
+     "baseline_equal_budget": 6,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -3637,7 +3773,7 @@
     "ticks_after": 19,
     "replays": 56,
     "reproduced": true,
-    "seconds": 0.08989669299990055,
+    "seconds": 0.08545709600002738,
     "stim": [
      {
       "push": 0
@@ -3683,35 +3819,40 @@
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -3722,7 +3863,7 @@
     "ticks_after": 17,
     "replays": 47,
     "reproduced": true,
-    "seconds": 0.06359586600001421,
+    "seconds": 0.07410526200055756,
     "stim": [
      {
       "push": 7,
@@ -3762,35 +3903,40 @@
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -3801,7 +3947,7 @@
     "ticks_after": 18,
     "replays": 48,
     "reproduced": true,
-    "seconds": 0.05713572500008013,
+    "seconds": 0.051269141000375384,
     "stim": [
      {
       "req": [
@@ -3848,35 +3994,40 @@
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -3887,7 +4038,7 @@
     "ticks_after": 17,
     "replays": 44,
     "reproduced": true,
-    "seconds": 0.06241990400008035,
+    "seconds": 0.06091573999947286,
     "stim": [
      {
       "req": [
@@ -3930,35 +4081,40 @@
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 2,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 2,
      "pulseguard": 2,
-     "baseline_equal_budget": 2
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -3969,7 +4125,7 @@
     "ticks_after": 17,
     "replays": 45,
     "reproduced": true,
-    "seconds": 0.12720795999985057,
+    "seconds": 0.07242576999942685,
     "stim": [
      {
       "req": [
@@ -4013,35 +4169,40 @@
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 3,
      "pulseguard": 2,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 3,
      "pulseguard": 2,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 3,
      "pulseguard": 2,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 3,
      "pulseguard": 2,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 2,
      "guided_stim+functional_checker": 3,
      "pulseguard": 2,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -4052,7 +4213,7 @@
     "ticks_after": 17,
     "replays": 42,
     "reproduced": true,
-    "seconds": 0.0697237080000832,
+    "seconds": 0.046798763999504445,
     "stim": [
      {
       "req": [
@@ -4094,35 +4255,40 @@
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 2
     },
     "2": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 2
     },
     "3": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 2
     },
     "4": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 2
     },
     "5": {
      "baseline": 4,
      "baseline_stim+pulse_checker": 4,
      "guided_stim+functional_checker": 4,
      "pulseguard": 4,
-     "baseline_equal_budget": 4
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 2
     }
    },
    "minimized": {
@@ -4133,7 +4299,7 @@
     "ticks_after": 18,
     "replays": 42,
     "reproduced": true,
-    "seconds": 0.043775279000101364,
+    "seconds": 0.056575753999823064,
     "stim": [
      {
       "req": [
@@ -4179,35 +4345,40 @@
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -4218,7 +4389,7 @@
     "ticks_after": 19,
     "replays": 57,
     "reproduced": true,
-    "seconds": 0.10212685599981342,
+    "seconds": 0.07583635399987543,
     "stim": [
      {
       "req": [
@@ -4271,35 +4442,40 @@
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "2": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "3": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "4": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "5": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     }
    },
    "minimized": null
@@ -4318,35 +4494,40 @@
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 3,
      "baseline_stim+pulse_checker": 3,
      "guided_stim+functional_checker": 3,
      "pulseguard": 3,
-     "baseline_equal_budget": 3
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -4357,7 +4538,7 @@
     "ticks_after": 20,
     "replays": 81,
     "reproduced": true,
-    "seconds": 0.13994478199992955,
+    "seconds": 0.1445439710005303,
     "stim": [
      {
       "req": [
@@ -4415,35 +4596,40 @@
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -4454,7 +4640,7 @@
     "ticks_after": 17,
     "replays": 45,
     "reproduced": true,
-    "seconds": 0.04947812199998225,
+    "seconds": 0.05181080500005919,
     "stim": [
      {
       "req": [
@@ -4496,35 +4682,40 @@
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "2": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "3": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "4": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     },
     "5": {
      "baseline": 5,
      "baseline_stim+pulse_checker": 5,
      "guided_stim+functional_checker": 5,
      "pulseguard": 5,
-     "baseline_equal_budget": 5
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
     }
    },
    "minimized": {
@@ -4535,7 +4726,7 @@
     "ticks_after": 21,
     "replays": 47,
     "reproduced": true,
-    "seconds": 0.05933111799981816,
+    "seconds": 0.07532507599989913,
     "stim": [
      {
       "req": [
@@ -4585,39 +4776,44 @@
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "2": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "3": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "4": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     },
     "5": {
      "baseline": null,
      "baseline_stim+pulse_checker": null,
      "guided_stim+functional_checker": null,
      "pulseguard": null,
-     "baseline_equal_budget": null
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
     }
    },
    "minimized": null
   }
  ],
- "total_seconds": 198.06307768821716
+ "total_seconds": 509.1829512119293
 }

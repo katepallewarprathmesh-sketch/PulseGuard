@@ -1,21 +1,24 @@
 # Benchmarking method and limitations
 
-Reproduce with `make bench report`. Numbers: `reports/REPORT.md` (raw: `reports/results.json`).
+Reproduce with `make systematic bench report`. Numbers: `reports/REPORT.md` (raw: `reports/results.json`).
 
 ## Fairness controls
 Same RTL, driver, sampling, simulator settings and functional contract. A 2×2 ablation
 (stimulus × checker) attributes any gain. A control cuts the baseline to the guided suite's test count.
 
 ## Threats to validity
-* **Small designs.** Three blocks of well under 200 lines each. A test simulates in microseconds, so
-  generator overhead dominates closure time. Do not extrapolate either way to large designs.
-* **Easy mutants.** The baseline already detects 31/32, leaving at most 3.1 points of headroom; the
-  +20-point target cannot be reached with this mutant set. Harder, rarer-trigger mutants would be a new
-  experiment and should be fixed before looking at results.
+* **Small designs.** Three blocks of well under 200 lines each. Do not extrapolate to large designs.
+* **Easy mutants.** The baseline detects 94–97% in both mutant sets, so a +20-point gain is impossible
+  with these designs and this baseline. The target is recorded as not met.
 * **Hand-written mutants by the same author as the checkers.** Selection bias is possible.
 * **The checker gain is a timing-check gain.** Any conventional cycle-exact scoreboard would also catch
   the latency mutant (P03). The baseline here is deliberately order-only, as the specification describes.
 * **Ordering defects:** only three mutants, and the baseline catches them too.
+* **Changes made after the first results** (disclose when quoting): timing-harness bug fixed; a saved,
+  set-cover-pruned regression suite (generation seed 1, not tuned) added for the runtime target; the
+  mechanical mutant experiment added. The baseline was not changed. The pruned suite kept the same
+  mutation score, but it was pruned by coverage bins, not by mutant results.
+* **Closure time** is a total dominated by the pipeline; the FIFO alone does not meet 75%.
 * **Wall time** includes a fixed simulator start-up of a fraction of a second, on a shared 2-core VM;
   expect run-to-run noise of several percent. Verilator build time is excluded (identical for both).
 * **Coverage bins are self-defined.**

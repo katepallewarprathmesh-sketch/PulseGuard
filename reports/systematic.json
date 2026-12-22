@@ -1,0 +1,4262 @@
+{
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "mutants": [
+  {
+   "id": "SP001",
+   "op": "and_to_or",
+   "line": 25,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP002",
+   "op": "and_to_or",
+   "line": 37,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP003",
+   "op": "eq_to_ne",
+   "line": 25,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP004",
+   "op": "ne_to_eq",
+   "line": 39,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP005",
+   "op": "drop_not",
+   "line": 37,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP006",
+   "op": "minus_plus",
+   "line": 38,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP007",
+   "op": "minus_plus",
+   "line": 39,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP008",
+   "op": "const_inc",
+   "line": 38,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP009",
+   "op": "param_dec",
+   "line": 38,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP010",
+   "op": "stuck_zero",
+   "line": 37,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP011",
+   "op": "delay_extra",
+   "line": 37,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 4,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 4,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 4,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 4,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 4,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP012",
+   "op": "stuck_zero",
+   "line": 38,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP013",
+   "op": "delay_extra",
+   "line": 38,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 2
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 2
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 2
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 2
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 2
+    }
+   }
+  },
+  {
+   "id": "SP014",
+   "op": "stuck_zero",
+   "line": 39,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP015",
+   "op": "delay_extra",
+   "line": 39,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP016",
+   "op": "stuck_zero",
+   "line": 40,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP017",
+   "op": "delay_extra",
+   "line": 40,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP018",
+   "op": "stuck_zero",
+   "line": 41,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP019",
+   "op": "delay_extra",
+   "line": 41,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP020",
+   "op": "stuck_zero",
+   "line": 42,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP021",
+   "op": "delay_extra",
+   "line": 42,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP022",
+   "op": "stuck_zero",
+   "line": 44,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP023",
+   "op": "delay_extra",
+   "line": 44,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP024",
+   "op": "stuck_zero",
+   "line": 45,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP025",
+   "op": "delay_extra",
+   "line": 45,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP026",
+   "op": "stuck_zero",
+   "line": 46,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SP027",
+   "op": "delay_extra",
+   "line": 46,
+   "design": "pulse_pipeline",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF001",
+   "op": "and_to_or",
+   "line": 22,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF002",
+   "op": "and_to_or",
+   "line": 23,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF003",
+   "op": "and_to_or",
+   "line": 37,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF004",
+   "op": "and_to_or",
+   "line": 38,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF005",
+   "op": "or_to_and",
+   "line": 23,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF006",
+   "op": "ne_to_eq",
+   "line": 22,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF007",
+   "op": "ne_to_eq",
+   "line": 23,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF008",
+   "op": "drop_not",
+   "line": 37,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF009",
+   "op": "drop_not",
+   "line": 38,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF010",
+   "op": "plus_minus",
+   "line": 41,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF011",
+   "op": "plus_minus",
+   "line": 45,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF012",
+   "op": "plus_minus",
+   "line": 47,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF013",
+   "op": "minus_plus",
+   "line": 47,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF014",
+   "op": "stuck_zero",
+   "line": 36,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF015",
+   "op": "delay_extra",
+   "line": 36,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF016",
+   "op": "stuck_zero",
+   "line": 37,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF017",
+   "op": "delay_extra",
+   "line": 37,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 2,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 2,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 2,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 2,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 2,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF018",
+   "op": "stuck_zero",
+   "line": 38,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF019",
+   "op": "delay_extra",
+   "line": 38,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 2,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 2,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 2,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 2,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 2,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF020",
+   "op": "stuck_zero",
+   "line": 40,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF021",
+   "op": "delay_extra",
+   "line": 40,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF022",
+   "op": "stuck_zero",
+   "line": 41,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF023",
+   "op": "delay_extra",
+   "line": 41,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF024",
+   "op": "stuck_zero",
+   "line": 44,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF025",
+   "op": "delay_extra",
+   "line": 44,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF026",
+   "op": "stuck_zero",
+   "line": 45,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF027",
+   "op": "delay_extra",
+   "line": 45,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF028",
+   "op": "stuck_zero",
+   "line": 47,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SF029",
+   "op": "delay_extra",
+   "line": 47,
+   "design": "pulse_fifo",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 1,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA001",
+   "op": "eq_to_ne",
+   "line": 22,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA002",
+   "op": "ne_to_eq",
+   "line": 43,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA003",
+   "op": "ne_to_eq",
+   "line": 46,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA004",
+   "op": "drop_inv",
+   "line": 41,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA005",
+   "op": "drop_inv",
+   "line": 42,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": false,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA006",
+   "op": "plus_minus",
+   "line": 24,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA007",
+   "op": "plus_minus",
+   "line": 25,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA008",
+   "op": "plus_minus",
+   "line": 26,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA009",
+   "op": "plus_minus",
+   "line": 44,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA010",
+   "op": "minus_plus",
+   "line": 45,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA011",
+   "op": "minus_plus",
+   "line": 47,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 1,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 1,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 1,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 1,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 1,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA012",
+   "op": "bitand_or",
+   "line": 41,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA013",
+   "op": "bitand_or",
+   "line": 41,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA014",
+   "op": "bitand_or",
+   "line": 42,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": false,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA015",
+   "op": "bitor_and",
+   "line": 42,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA016",
+   "op": "const_inc",
+   "line": 45,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA017",
+   "op": "param_dec",
+   "line": 45,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA018",
+   "op": "stuck_zero",
+   "line": 40,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA019",
+   "op": "delay_extra",
+   "line": 40,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 1,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 1,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 1,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 1,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 1,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA020",
+   "op": "stuck_zero",
+   "line": 41,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA021",
+   "op": "delay_extra",
+   "line": 41,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 3,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 3,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 3,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 3,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 3,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA022",
+   "op": "stuck_zero",
+   "line": 42,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA023",
+   "op": "delay_extra",
+   "line": 42,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 1,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 1,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 1,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 1,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 1,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA024",
+   "op": "stuck_zero",
+   "line": 44,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA025",
+   "op": "delay_extra",
+   "line": 44,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": false,
+   "runs": {
+    "1": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA026",
+   "op": "stuck_zero",
+   "line": 45,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  },
+  {
+   "id": "SA027",
+   "op": "delay_extra",
+   "line": 45,
+   "design": "pulse_arbiter",
+   "equivalence": "equivalent",
+   "formal_detects": false,
+   "runs": {
+    "1": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
+    },
+    "2": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
+    },
+    "3": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
+    },
+    "4": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
+    },
+    "5": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
+    }
+   }
+  },
+  {
+   "id": "SA028",
+   "op": "stuck_zero",
+   "line": 47,
+   "design": "pulse_arbiter",
+   "equivalence": "equivalent",
+   "formal_detects": false,
+   "runs": {
+    "1": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
+    },
+    "2": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
+    },
+    "3": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
+    },
+    "4": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
+    },
+    "5": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null,
+     "pulseguard_frozen": null
+    }
+   }
+  },
+  {
+   "id": "SA029",
+   "op": "delay_extra",
+   "line": 47,
+   "design": "pulse_arbiter",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3,
+     "pulseguard_frozen": 1
+    }
+   }
+  }
+ ],
+ "seconds": 971.6054646968842
+}

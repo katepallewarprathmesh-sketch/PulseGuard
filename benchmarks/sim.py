@@ -12,12 +12,14 @@ BUILD = ROOT / "build"
 
 
 class Sim:
-    def __init__(self, design, source=None, tag="golden"):
+    def __init__(self, design, source=None, tag="golden", sva=False):
+        """sva=True also compiles verification/assertions (a violation aborts the run)."""
+        extra = [ROOT / "verification" / "assertions" / f"{design}_sva.sv"] if sva else []
         self.design = design
         self.dir = BUILD / "sim" / f"{design}-{tag}"
         self.runner = get_runner("verilator")
-        self.runner.build(sources=[source or ROOT / "rtl" / f"{design}.sv"], hdl_toplevel=design,
-                          build_dir=self.dir, build_args=["-Wno-fatal"], always=True,
+        self.runner.build(sources=[source or ROOT / "rtl" / f"{design}.sv", *extra], hdl_toplevel=design,
+                          build_dir=self.dir, build_args=["-Wno-fatal", *(["--assert"] if sva else [])], always=True,
                           log_file=BUILD / f"build-{design}-{tag}.log")
 
     def run(self, suites, checkers, minimize=None):

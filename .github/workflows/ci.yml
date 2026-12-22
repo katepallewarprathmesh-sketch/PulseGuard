@@ -13,7 +13,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: make lint test formal
-      - run: python -m benchmarks.run --seeds 2 --cov-seeds 5 --reps 3 && python reports/make_report.py
+      - run: python -m benchmarks.run --seeds 2 --cov-seeds 5 --reps 3 && python reports/make_report.py   # systematic.json: committed copy
       - uses: actions/upload-artifact@v4
         with:
           name: reports
