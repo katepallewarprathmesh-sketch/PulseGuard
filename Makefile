@@ -1,8 +1,8 @@
 PY ?= python3
-.PHONY: all lint test formal bench report clean
-all: lint test formal systematic bench report
+.PHONY: all lint test formal bench systematic extensions freeze report clean
+all: lint test formal bench systematic extensions report
 lint:
-	for f in rtl/*.sv; do verilator --lint-only -Wall $$f || exit 1; done
+	for f in rtl/*.sv; do verilator --lint-only -Wall -y rtl $$f || exit 1; done
 test:
 	$(PY) -m pytest -q
 formal:
@@ -11,9 +11,12 @@ bench:
 	$(PY) -m benchmarks.run
 systematic:
 	$(PY) -m benchmarks.run_systematic
+extensions:
+	$(PY) -m benchmarks.run_extensions
 freeze:
 	$(PY) -m generator.freeze
 report:
 	$(PY) reports/make_report.py
+	$(PY) reports/make_extensions.py
 clean:
 	rm -rf build

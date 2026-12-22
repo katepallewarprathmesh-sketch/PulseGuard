@@ -43,15 +43,21 @@ PulseGuard:               ❌ TIMING_WINDOW   (bug caught!)
 
 | | What PulseGuard achieves |
 |:---:|---|
-| 🎯 | **100% of injected bugs caught** (115 of 115), compared with 94–97% for a conventional testbench |
-| 🧪 | **68% fewer test runs** to reach the same coverage (median) |
-| 🚀 | **37% faster regression** using its saved, optimised test suite |
-| 📈 | **40% faster coverage closure**, totalled across all three circuits |
+| 🎯 | **All 180 real bugs caught** on the three core circuits (a standard scoreboard testbench misses some) |
+| 🌊 | **Handles timing jitter** with zero false alarms, where a fixed-timing scoreboard rejects a correct design |
+| 📦 | **Scales up:** on a 64-entry FIFO, **88% fewer tests** and **77% faster regression** |
+| 🚦 | On a 16-way arbiter, **76% fewer tests** and **50% faster regression** |
 | 🔍 | **Bug reports shrunk automatically**, typically from 16 input pulses to just 3 |
-| 📐 | **Mathematical proofs pass** on all three circuits |
+| 📐 | **Mathematical proofs pass** on all six designs |
 
-<sub>Measured against a directed + random testbench on the same circuits. Timings were taken on a 2-core virtual machine.
-Method and raw data: <a href="reports/REPORT.md">full report</a>.</sub>
+<sub>"Fewer tests" is to reach the same coverage; speed is for the saved, optimised suite, measured on a 2-core virtual machine.
+Details: <a href="reports/REPORT.md">core report</a> · <a href="reports/EXTENSIONS.md">jitter, scaling and baselines</a>.</sub>
+
+## 📈 Reaches full coverage sooner
+
+![Coverage convergence for all six designs](reports/coverage_convergence_all.png)
+
+<sub>Orange: PulseGuard's guided tests. Grey: random testing. Further left and higher is better.</sub>
 
 ---
 
@@ -77,7 +83,7 @@ flowchart LR
 | ✂️ **Trace minimization** | Cuts a long failing test down to the few pulses that matter |
 | 📐 **Formal verification** | Proves key safety rules mathematically, for every possible input |
 
-## 🔧 Three circuits, fully verified
+## 🔧 Three circuit families, six designs
 
 | Circuit | Think of it as | What gets checked |
 |---|---|---|
@@ -85,7 +91,14 @@ flowchart LR
 | **Pulse FIFO** | A queue at a counter | First in, first out, with no overflow surprises |
 | **Pulse arbiter** | A traffic signal | One winner at a time, and everyone gets a turn |
 
+Plus three harder versions: a **pipeline with timing jitter**, a **64-entry FIFO** and a **16-way arbiter**.
+
 <sub>The circuits are behavioural (digital) models of pulse logic, written in SystemVerilog.</sub>
+
+## ♻️ Reproducible by anyone
+
+Every push re-runs the whole experiment in GitHub Actions, checks the results against the committed ones,
+and publishes them as a downloadable **benchmark artifact** with tool versions and file checksums.
 
 ---
 
@@ -103,14 +116,14 @@ export PATH="$PATH:/path/to/oss-cad-suite/bin"
 
 make test       # run the test suite
 make formal     # run the mathematical proofs
-make all        # reproduce everything (about 30 minutes on 2 cores)
+make all        # reproduce everything (about 1.5 hours on 2 cores)
 ```
 
 ## 🗂️ Project map
 
 ```text
 PulseGuard/
-├── rtl/            the three circuits
+├── rtl/            the six designs
 ├── models/         how each circuit should behave
 ├── verification/   testbench, checkers, assertions
 ├── formal/         mathematical proofs

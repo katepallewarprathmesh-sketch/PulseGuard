@@ -1,20 +1,58 @@
 name: verify
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
 jobs:
-  verify:
+  verify:            # fast gate: lint, unit and RTL tests, formal proofs
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: YosysHQ/setup-oss-cad-suite@v3
         with:
+          version: "2026-12-21"
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/setup-python@v5    # after the suite, so this python is first on PATH
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: make lint test formal
-      - run: python -m benchmarks.run --seeds 2 --cov-seeds 5 --reps 3 && python reports/make_report.py   # systematic.json: committed copy
       - uses: actions/upload-artifact@v4
         with:
-          name: reports
+          name: formal-results
+          path: reports/formal_results.json
+
+  benchmark:         # regenerates every result from scratch and checks it matches the repository
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: YosysHQ/setup-oss-cad-suite@v3
+        with:
+          version: "2026-12-21"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Keep the committed results for comparison
+        run: cp -r reports "$RUNNER_TEMP/committed"
+      - run: make formal bench systematic extensions report
+      - name: Reproduction check
+        run: |
+          set -o pipefail
+          python -m benchmarks.verify_reproduction "$RUNNER_TEMP/committed" reports | tee reports/reproduction.txt
+      - name: Manifest and run summary
+        if: always()
+        run: |
+          python -m benchmarks.manifest
+          { cat reports/reproduction.txt; echo; grep -v '!\[' reports/EXTENSIONS.md; } >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: benchmark-results-${{ github.sha }}
           path: reports/
+          retention-days: 90

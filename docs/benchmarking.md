@@ -1,6 +1,6 @@
 # Benchmarking method and limitations
 
-Reproduce with `make systematic bench report`. Numbers: `reports/REPORT.md` (raw: `reports/results.json`).
+Reproduce with `make bench systematic extensions report`. Extensions: `reports/EXTENSIONS.md`. Numbers: `reports/REPORT.md` (raw: `reports/results.json`).
 
 ## Fairness controls
 Same RTL, driver, sampling, simulator settings and functional contract. A 2×2 ablation
@@ -24,3 +24,15 @@ Same RTL, driver, sampling, simulator settings and functional contract. A 2×2 a
 * **Coverage bins are self-defined.**
 * **No physical accuracy:** nothing here establishes Josephson-junction behaviour, process correctness,
   cryogenic performance, timing closure or tape-out readiness.
+
+## Extensions: what they show and what they do not
+* **Cycle-exact baseline C ties PulseGuard on the core circuits** (100% on all three mutant sets) and is
+  slightly ahead on the scaled designs (96.1% vs 95.8%). PulseGuard's detection advantage is over an
+  order-only scoreboard, not over a cycle-exact one.
+* **Jitter** is where windows matter: a fixed-latency scoreboard cannot accept the correct design. A
+  scoreboard that is told the delay, or written with windows, could.
+* Scaled and jitter-stage mutants are not screened for equivalence. `XJ007` appears equivalent
+  (`wait_q` is zero whenever it is loaded, see `i_spacing`) but is counted as a miss.
+* Scaled misses include data-dependent stuck bits that a small suite may not excite (`XF64-011`).
+* The 64-entry FIFO's bounded model check is shallow (depth 5); its unbounded result comes from k-induction.
+* Scaled coverage bins differ from the small designs' bins.

@@ -13,7 +13,17 @@
 ## Targets
 5 of 6 met (runtime only with the saved suite). Mutation detection +20 pp: **not met** (+3.1 / +6.0 pp).
 
+## Improvements (second round)
+| Item | Status |
+|---|---|
+| Non-zero timing jitter | done: `rtl/pulse_pipeline_jitter.sv`, arrival window 6 to 8 ticks, proved |
+| 64-entry FIFO, 16-way arbiter | done, proved and benchmarked |
+| Independent cycle-exact baseline | done: `verification/scoreboards/cycle_exact.py` |
+| Expanded mutation operators | done: `generate_extra` in `mutation/systematic.py` |
+| Coverage convergence graphs | done: `reports/coverage_convergence_all.png` |
+| CI benchmark artifacts | done: `benchmark` job with reproduction check and manifest |
+
 ## Next experiments
-1. Larger designs (deeper pipeline, 64-entry FIFO, 16-way arbiter), with mutant rules fixed in advance.
-2. Add a cycle-exact conventional scoreboard as baseline C.
-3. Model arrival jitter so windows have non-zero width.
+1. Jitter on FIFO and arbiter outputs.
+2. A window-aware conventional scoreboard as baseline D.
+3. Independent authorship of mutants and checkers.
