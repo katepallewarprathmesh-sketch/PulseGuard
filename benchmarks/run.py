@@ -73,10 +73,11 @@ def closure_time(design, sim, study, seeds):
         gen = g[r["guided_tests"] - 1]["selected_at"]    # time spent until the goal test was chosen
         suites = {"base": baseline.build(design, s)[:r["base_tests"]], "guided": g[:r["guided_tests"]]}
         times = {k: [] for k in suites}
-        for _ in range(5):
-            res = sim.run(suites, [])
-            for k in suites:
-                times[k].append(res["suites"][k]["seconds"])
+        for _ in range(3):
+            for k, checker in (("base", baseline.CHECKER), ("guided", pulseguard.CHECKER)):
+                su = sim.run({k: suites[k]}, [checker])["suites"][k]
+                assert su["executed"] == len(suites[k]), "timing run stopped early"
+                times[k].append(su["seconds"])
         rows.append({"seed": s, "base_s": st.median(times["base"]),
                      "guided_sim_s": st.median(times["guided"]), "guided_gen_s": gen})
     return rows
@@ -84,8 +85,12 @@ def closure_time(design, sim, study, seeds):
 
 def regression_runtime(design, sim, seed, reps):
     """Golden-RTL regression: full suite + its own checker. Simulator already built."""
-    rows = {"baseline": [], "pulseguard": []}
+    rows = {"baseline": [], "pulseguard": [], "pulseguard_frozen": []}
     for _ in range(reps):
+        res = sim.run({"s": pulseguard.load_frozen(design)}, [pulseguard.CHECKER])
+        su = res["suites"]["s"]
+        rows["pulseguard_frozen"].append({"wall_s": res["wall"], "check_and_sim_s": su["seconds"],
+                                          "tests": su["executed"], "ticks": su["ticks"], "gen_s": 0.0})
         res = sim.run({"s": baseline.build(design, seed)}, [baseline.CHECKER])
         su = res["suites"]["s"]
         rows["baseline"].append({"wall_s": res["wall"], "check_and_sim_s": su["seconds"],
@@ -98,7 +103,7 @@ def regression_runtime(design, sim, seed, reps):
     return {k: {f: st.median(r[f] for r in v) for f in v[0]} for k, v in rows.items()}
 
 
-def mutation_study(design, seeds):
+def build_suites(design, seeds):
     suites = {}
     for s in seeds:
         suites[f"base{s}"] = baseline.build(design, s)
@@ -106,25 +111,37 @@ def mutation_study(design, seeds):
         suites[f"guided{s}"] = g
         # equal-budget control: baseline cut to as many tests as the guided suite
         suites[f"basecut{s}"] = suites[f"base{s}"][:len(g)]
+    suites["frozen"] = pulseguard.load_frozen(design)
+    return suites
+
+
+def evaluate(design, rtl, mid, suites, seeds, minimize=None):
+    """Equivalence screen, formal properties and all simulation configurations for one mutant."""
+    eq = equivalence.screen(design, ROOT / "rtl" / f"{design}.sv", rtl, BUILD / "equiv" / mid)
+    formal = catches(design, rtl, BUILD / "formal_mut" / mid)
+    res = Sim(design, rtl, mid).run(suites, ["functional", "pulse"], minimize)
+    runs = {}
+    for s in seeds:
+        f = lambda n, c: (res["suites"][n]["first_failure"][c] or {}).get("test")
+        runs[s] = {name: f(f"{stim}{s}", chk) for name, (stim, chk) in CONFIGS.items()}
+        runs[s]["baseline_equal_budget"] = f(f"basecut{s}", "functional")
+        runs[s]["pulseguard_frozen"] = f("frozen", "pulse")
+    return {"equivalence": eq, "formal_detects": formal, "runs": runs, "minimized": res["minimized"]}
+
+
+def mutation_study(design, seeds):
+    suites = build_suites(design, seeds)
     rows = []
     for mid, klass, old, new in MUTANTS[design]:
         rtl = apply(design, mid, BUILD / "mutants")
-        eq = equivalence.screen(design, ROOT / "rtl" / f"{design}.sv", rtl, BUILD / "equiv" / mid)
-        formal = catches(design, rtl, BUILD / "formal_mut" / mid)
-        sim = Sim(design, rtl, mid)
         trace = REPORTS / "traces" / f"{mid}.json"
         trace.unlink(missing_ok=True)
-        res = sim.run(suites, ["functional", "pulse"],
-                      {"suite": f"guided{seeds[0]}", "path": str(trace), "mutant": mid})
         row = {"id": mid, "class": klass, "design": design, "original": old, "mutated": new,
-               "equivalence": eq, "formal_detects": formal, "runs": {}, "minimized": res["minimized"]}
-        for s in seeds:
-            f = lambda n, c: (res["suites"][n]["first_failure"][c] or {}).get("test")
-            row["runs"][s] = {name: f(f"{stim}{s}", chk) for name, (stim, chk) in CONFIGS.items()}
-            row["runs"][s]["baseline_equal_budget"] = f(f"basecut{s}", "functional")
+               **evaluate(design, rtl, mid, suites, seeds,
+                          {"suite": f"guided{seeds[0]}", "path": str(trace), "mutant": mid})}
         rows.append(row)
         hit = {k: sum(row["runs"][s][k] is not None for s in seeds) for k in row["runs"][seeds[0]]}
-        print(f"{mid} {klass:16} {eq:15} formal={formal!s:5} detected/seeds={list(hit.values())}", flush=True)
+        print(f"{mid} {klass:16} {row['equivalence']:15} formal={row['formal_detects']!s:5} detected/seeds={list(hit.values())}", flush=True)
     return rows
 
 

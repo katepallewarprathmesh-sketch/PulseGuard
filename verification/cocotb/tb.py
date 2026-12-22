@@ -102,7 +102,7 @@ async def run_job(dut):
                         first[c] = {"test": idx + 1, "seed": test["seed"], **v}
                         if c == "pulse" and fail_case is None:
                             fail_case = (test, v)
-            if all(first.values()):
+            if first and all(first.values()):   # no checkers = run everything
                 break
         out["suites"][name] = {"first_failure": first, "executed": executed, "ticks": ticks,
                                "seconds": time.perf_counter() - t0}
