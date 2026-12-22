@@ -1,6 +1,9 @@
 """Run SymbiYosys (BMC, k-induction, cover) on every benchmark and record results."""
-import json, shutil, subprocess, sys, time
+import argparse, json, os, shutil, subprocess, sys, time
 from pathlib import Path
+
+from benchmarks.cache import cached, tool_version
+from benchmarks.parallel import default_jobs, pmap
 
 ROOT = Path(__file__).resolve().parent.parent
 DESIGNS = ["pulse_pipeline", "pulse_fifo", "pulse_arbiter",
@@ -36,11 +39,18 @@ prep -top {design}
 
 def run(design, mode, rtl=None):
     rtl = rtl or ROOT / "rtl" / f"{design}.sv"
-    work = ROOT / "build" / "formal"
+    work = ROOT / "build" / "formal" / str(os.getpid())
     work.mkdir(parents=True, exist_ok=True)
     cfg = work / f"{design}_{mode}.sby"
     cfg.write_text(sby_config(design, mode, rtl))
-    out = work / f"{design}_{mode}"
+    text = cfg.read_text()
+    files = [Path(f) for f in text.split("[files]\n")[1].split()]
+    key = [text.split("[files]")[0], *[f.name for f in files], *[f.read_bytes() for f in files],
+           tool_version("yosys", "-V"), tool_version("sby", "--version")]
+    return cached("formal", key, lambda: _execute(design, mode, cfg, work / f"{design}_{mode}"))
+
+
+def _execute(design, mode, cfg, out):
     t0 = time.time()
     p = subprocess.run(["sby", "-f", "-d", str(out), str(cfg)], capture_output=True, text=True)
     status = "PASS" if p.returncode == 0 else ("FAIL" if "DONE (FAIL" in p.stdout else "UNKNOWN")
@@ -50,20 +60,38 @@ def run(design, mode, rtl=None):
             "seconds": round(time.time() - t0, 2), "log": p.stdout}
 
 
+def _job(item):
+    return run(*item)
+
+
 def main():
-    results = []
-    for d in DESIGNS:
-        for m in DEPTH:
-            r = run(d, m)
+    """All proofs run in parallel. --design X proves one design (CI matrix); --merge combines."""
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--design", choices=DESIGNS)
+    ap.add_argument("--merge", action="store_true")
+    ap.add_argument("--jobs", type=int, default=default_jobs())
+    a = ap.parse_args()
+    shards = ROOT / "reports" / "shards"
+    if a.merge:
+        results = [r for d in DESIGNS for r in json.loads((shards / f"formal-{d}.json").read_text())]
+    else:
+        items = [(d, m) for d in ([a.design] if a.design else DESIGNS) for m in DEPTH]
+        results = []
+        for r in pmap(_job, items, a.jobs):
             log = r.pop("log")
-            print(f"{d:16} {m:6} {r['status']:8} depth={r['depth']} {r['seconds']}s", flush=True)
+            print(f"{r['design']:22} {r['mode']:6} {r['status']:8} depth={r['depth']} {r['seconds']}s", flush=True)
             if r["status"] != "PASS":
                 print(log[-3000:])
             results.append(r)
+    shards.mkdir(parents=True, exist_ok=True)
+    if a.design:
+        (shards / f"formal-{a.design}.json").write_text(json.dumps(results, indent=2))
+    else:
+        for r in results:
+            d, m = r["design"], r["mode"]
             (ROOT / "formal" / "configs" / f"{d}_{m}.sby").write_text(
                 sby_config(d, m, f"../../rtl/{d}.sv").replace(str(ROOT), "../.."))
-    (ROOT / "reports").mkdir(exist_ok=True)
-    (ROOT / "reports" / "formal_results.json").write_text(json.dumps(results, indent=2))
+        (ROOT / "reports" / "formal_results.json").write_text(json.dumps(results, indent=2))
     sys.exit(any(r["status"] != "PASS" for r in results))
 
 

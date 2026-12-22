@@ -2,45 +2,130 @@ name: verify
 on:
   push:
   pull_request:
+  schedule:
+    - cron: "0 2 * * 0"          # weekly: everything from scratch, no cache
   workflow_dispatch:
+    inputs:
+      no_cache:
+        description: Ignore cached builds and proofs
+        type: boolean
+        default: false
+
+concurrency:                     # a newer push cancels the older run
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NO_CACHE: ${{ (github.event_name == 'schedule' || inputs.no_cache) && '1' || '0' }}
 
 jobs:
-  verify:            # fast gate: lint, unit and RTL tests, formal proofs
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with: {cache-name: tests}
+      - run: make lint test
+
+  regression:                    # the golden regression, split over four machines
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with: {cache-name: "regress-${{ matrix.shard }}"}
+      - run: python -m benchmarks.regress --shard ${{ matrix.shard }}/4 --tests 4000
+
+  formal:                        # one machine per design
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        design: [pulse_pipeline, pulse_fifo, pulse_arbiter, pulse_pipeline_jitter, pulse_fifo64, pulse_arbiter16]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with: {cache-name: "formal-${{ matrix.design }}"}
+      - run: python -m formal.run_formal --design ${{ matrix.design }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-formal-${{ matrix.design }}
+          path: |
+            reports/shards
+            reports/traces
+
+  measure:                       # timing experiments get a machine to themselves, run serially
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-      - uses: YosysHQ/setup-oss-cad-suite@v3
-        with:
-          version: "2026-12-21"
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/setup-python@v5    # after the suite, so this python is first on PATH
-        with:
-          python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - run: make lint test formal
+      - uses: ./.github/actions/setup
+        with: {cache-name: measure}
+      - run: python -m benchmarks.run --part measure
+      - run: python -m benchmarks.run_extensions --part measure
       - uses: actions/upload-artifact@v4
         with:
-          name: formal-results
-          path: reports/formal_results.json
+          name: shard-measure
+          path: |
+            reports/shards
+            reports/coverage.sqlite
 
-  benchmark:         # regenerates every result from scratch and checks it matches the repository
-    needs: verify
+  mutants:                       # mutation experiments, sharded across machines
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {name: main-1, cmd: "benchmarks.run --part mutants --shard 1/1"}
+          - {name: systematic-1, cmd: "benchmarks.run_systematic --shard 1/2"}
+          - {name: systematic-2, cmd: "benchmarks.run_systematic --shard 2/2"}
+          - {name: extensions-1, cmd: "benchmarks.run_extensions --part mutants --shard 1/5"}
+          - {name: extensions-2, cmd: "benchmarks.run_extensions --part mutants --shard 2/5"}
+          - {name: extensions-3, cmd: "benchmarks.run_extensions --part mutants --shard 3/5"}
+          - {name: extensions-4, cmd: "benchmarks.run_extensions --part mutants --shard 4/5"}
+          - {name: extensions-5, cmd: "benchmarks.run_extensions --part mutants --shard 5/5"}
     steps:
       - uses: actions/checkout@v4
-      - uses: YosysHQ/setup-oss-cad-suite@v3
+      - uses: ./.github/actions/setup
+        with: {cache-name: "mutants-${{ matrix.name }}"}
+      - run: python -m ${{ matrix.cmd }}
+      - uses: actions/upload-artifact@v4
         with:
-          version: "2026-12-21"
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install -r requirements.txt
+          name: shard-mutants-${{ matrix.name }}
+          path: |
+            reports/shards
+            reports/traces
+
+  report:                        # merge every shard, rebuild reports, check reproduction
+    needs: [tests, regression, formal, measure, mutants]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with: {cache-name: report}
       - name: Keep the committed results for comparison
         run: cp -r reports "$RUNNER_TEMP/committed"
-      - run: make formal bench systematic extensions report
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: reports
+          merge-multiple: true
+      - name: Merge shards
+        run: |
+          python -m formal.run_formal --merge
+          python -m benchmarks.run --part merge
+          python -m benchmarks.run_systematic --merge
+          python -m benchmarks.run_extensions --part merge
+          python reports/make_report.py
+          python reports/make_extensions.py
       - name: Reproduction check
         run: |
           set -o pipefail

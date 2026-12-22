@@ -1,10 +1,12 @@
 PY ?= python3
-.PHONY: all lint test formal bench systematic extensions freeze report clean
+.PHONY: all lint test regress formal bench systematic extensions freeze report clean
 all: lint test formal bench systematic extensions report
 lint:
 	for f in rtl/*.sv; do verilator --lint-only -Wall -y rtl $$f || exit 1; done
 test:
-	$(PY) -m pytest -q
+	$(PY) -m pytest -q -n auto
+regress:
+	$(PY) -m benchmarks.regress
 formal:
 	$(PY) -m formal.run_formal
 bench:

@@ -4,11 +4,13 @@
   3. mutation     three checkers, incl. the independent cycle-exact baseline C
 """
 import argparse
+import functools
 import json
 import statistics as st
 import time
 
 from benchmarks.baseline import suite as baseline
+from benchmarks.parallel import default_jobs, parse_shard, pmap, read_shards, shard, write_shard
 from benchmarks.run import BUILD, REPORTS, ROOT, environment
 from benchmarks.sim import Sim, sources_of
 from covtools.coverage_engine import curve, tests_to_reach
@@ -47,18 +49,22 @@ def scaling(reps):
     return out
 
 
-def coverage(seeds):
-    out = {}
-    for d in ALL:
-        rows = []
-        for s in seeds:
-            b, g = baseline.build(d, s), guided_suite(d, s, patience=50)[0]
-            (bc, bb), (gc, gb) = curve(d, b), curve(d, g)
-            goal = bb & gb
-            rows.append({"seed": s, "baseline": bc, "guided": gc, "goal": len(goal),
-                         "baseline_tests": tests_to_reach(d, b, goal), "guided_tests": tests_to_reach(d, g, goal)})
-        out[d] = rows
-        print("coverage", d, flush=True)
+def _coverage_row(item):
+    d, s = item
+    b, g = baseline.build(d, s), guided_suite(d, s, patience=50)[0]
+    (bc, bb), (gc, gb) = curve(d, b), curve(d, g)
+    goal = bb & gb
+    return {"seed": s, "baseline": bc, "guided": gc, "goal": len(goal),
+            "baseline_tests": tests_to_reach(d, b, goal), "guided_tests": tests_to_reach(d, g, goal)}
+
+
+def coverage(seeds, jobs):
+    """Model only, no timing involved, so safe to run in parallel."""
+    items = [(d, s) for d in ALL for s in seeds]
+    out = {d: [] for d in ALL}
+    for (d, s), row in zip(items, pmap(_coverage_row, items, jobs)):
+        out[d].append(row)
+    print("coverage done", flush=True)
     return out
 
 
@@ -69,7 +75,7 @@ def known_equivalence():
 
 
 def mutant_plan():
-    """(group, design, id, operator, RTL source list, equivalence or None=screen/unscreened)."""
+    """(group, design, id, operator, RTL source list, known equivalence | "screen" | "unscreened")."""
     known = known_equivalence()
 
     def written(design, mid, text):
@@ -98,28 +104,45 @@ def mutant_plan():
         yield "jitter", d, m["id"], m["op"], src, "unscreened"
 
 
-def mutation(seeds, save):
-    rows, suites, current = [], {}, None
-    for group, d, mid, op, sources, eq in mutant_plan():
-        if d != current:
-            current, suites = d, {}
-            for s in seeds:
-                suites[f"base{s}"] = baseline.build(d, s)
-                suites[f"guided{s}"] = guided(d, s)
-        if eq == "screen":
-            eq = equivalence.screen(d, ROOT / "rtl" / f"{d}.sv", sources[-1], BUILD / "equiv" / mid)
-        checkers = ["functional", "pulse"] + ([] if d == "pulse_pipeline_jitter" else ["cycle_exact"])
-        row = {"group": group, "design": d, "id": mid, "op": op, "equivalence": eq}
-        if eq != "equivalent":
-            res = Sim(d, sources, mid.replace("+", "_")).run(suites, checkers)["suites"]
-            hit = lambda suite, c: res[suite]["first_failure"].get(c)
-            row["runs"] = {s: {"A_functional": bool(hit(f"base{s}", "functional")),
-                               "C_cycle_exact": bool(hit(f"base{s}", "cycle_exact")) if "cycle_exact" in checkers else None,
-                               "B_pulseguard": bool(hit(f"guided{s}", "pulse"))} for s in seeds}
+@functools.lru_cache(maxsize=1)
+def _suites(design, seeds):
+    suites = {}
+    for s in seeds:
+        suites[f"base{s}"] = baseline.build(design, s)
+        suites[f"guided{s}"] = guided(design, s)
+    return suites
+
+
+def _job(item):
+    (group, d, mid, op, sources, eq), seeds = item
+    if eq == "screen":
+        eq = equivalence.screen(d, ROOT / "rtl" / f"{d}.sv", sources[-1], BUILD / "equiv" / mid)
+    checkers = ["functional", "pulse"] + ([] if d == "pulse_pipeline_jitter" else ["cycle_exact"])
+    row = {"group": group, "design": d, "id": mid, "op": op, "equivalence": eq}
+    if eq != "equivalent":
+        res = Sim(d, sources, mid.replace("+", "_")).run(_suites(d, seeds), checkers)["suites"]
+        hit = lambda suite, c: res[suite]["first_failure"].get(c)
+        row["runs"] = {str(s): {"A_functional": bool(hit(f"base{s}", "functional")),
+                                "C_cycle_exact": bool(hit(f"base{s}", "cycle_exact")) if "cycle_exact" in checkers else None,
+                                "B_pulseguard": bool(hit(f"guided{s}", "pulse"))} for s in seeds}
+    return row
+
+
+def mutation(items, seeds, jobs):
+    rows = []
+    for row in pmap(_job, [(i, tuple(seeds)) for i in items], jobs):
+        print(row["group"], row["id"], row["op"], row["equivalence"],
+              list(row.get("runs", {}).get(str(seeds[0]), {}).values()), flush=True)
         rows.append(row)
-        print(group, mid, op, eq, list(row.get("runs", {}).get(seeds[0], {}).values()), flush=True)
-        save(rows)
     return rows
+
+
+def measure(a):
+    """Scaling timings (serial, unloaded machine) and the model-only coverage study."""
+    res = {"environment": environment(), "seeds": list(range(1, a.seeds + 1)), "coverage_seeds": a.cov_seeds}
+    res["scaling"] = scaling(a.reps)
+    res["coverage"] = coverage(range(1, a.cov_seeds + 1), a.jobs)
+    return res
 
 
 def main():
@@ -127,22 +150,28 @@ def main():
     ap.add_argument("--seeds", type=int, default=3)
     ap.add_argument("--cov-seeds", type=int, default=20)
     ap.add_argument("--reps", type=int, default=5)
+    ap.add_argument("--part", choices=["all", "measure", "mutants", "merge"], default="all")
+    ap.add_argument("--shard", type=parse_shard, default=(1, 1))
+    ap.add_argument("--jobs", type=int, default=default_jobs())
     a = ap.parse_args()
-    t0 = time.time()
-    res = {"environment": environment(), "seeds": list(range(1, a.seeds + 1)),
-           "coverage_seeds": a.cov_seeds}
-
-    def save(rows=None):
-        if rows is not None:
-            res["mutants"] = rows
-        res["seconds"] = time.time() - t0
-        (REPORTS / "extensions.json").write_text(json.dumps(res, separators=(",", ":")))
-
-    res["scaling"] = scaling(a.reps)
-    res["coverage"] = coverage(range(1, a.cov_seeds + 1))
-    save()
-    mutation(res["seeds"], save)
-    save()
+    t0, shards = time.time(), REPORTS / "shards"
+    seeds = list(range(1, a.seeds + 1))
+    if a.part == "mutants":
+        write_shard(shards, "extensions", a.shard,
+                    mutation(shard(list(mutant_plan()), a.shard), seeds, a.jobs))
+        return
+    if a.part == "merge":
+        res = json.loads((shards / "extensions-measure.json").read_text())
+        res["mutants"] = read_shards(shards, "extensions", [p[2] for p in mutant_plan()])
+    else:
+        res = measure(a)
+        if a.part == "measure":
+            shards.mkdir(parents=True, exist_ok=True)
+            (shards / "extensions-measure.json").write_text(json.dumps(res))
+            return
+        res["mutants"] = mutation(list(mutant_plan()), seeds, a.jobs)
+    res["seconds"] = time.time() - t0
+    (REPORTS / "extensions.json").write_text(json.dumps(res, separators=(",", ":")))
     print("done", round(res["seconds"]), "s")
 
 

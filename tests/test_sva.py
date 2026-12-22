@@ -19,7 +19,7 @@ def test_sva_fires_on_mutant(tmp_path):
     sim = Sim("pulse_pipeline", rtl, "sva-mutant", sva=True)
     with pytest.raises(BaseException):
         sim.run({"a": baseline.build("pulse_pipeline", 7)}, [])
-    assert "a_latency" in (sim.dir / "test.log").read_text()
+    assert "a_latency" in sim.last_log.read_text()
 
 
 def test_timing_runs_execute_every_test():

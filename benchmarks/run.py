@@ -1,5 +1,6 @@
 """Run the full baseline-vs-PulseGuard experiment and write reports/results.json."""
 import argparse
+import functools
 import json
 import platform
 import statistics as st
@@ -8,6 +9,7 @@ import time
 from pathlib import Path
 
 from benchmarks.baseline import suite as baseline
+from benchmarks.parallel import default_jobs, parse_shard, pmap, read_shards, shard, write_shard
 from benchmarks.pulseguard import suite as pulseguard
 from benchmarks.sim import BUILD, ROOT, Sim
 from covtools.coverage_database import CoverageDB
@@ -129,19 +131,35 @@ def evaluate(design, rtl, mid, suites, seeds, minimize=None):
     return {"equivalence": eq, "formal_detects": formal, "runs": runs, "minimized": res["minimized"]}
 
 
-def mutation_study(design, seeds):
-    suites = build_suites(design, seeds)
+@functools.lru_cache(maxsize=1)
+def _suites(design, seeds):
+    return build_suites(design, seeds)          # deterministic, so each worker builds its own
+
+
+def _mutant_job(item):
+    design, mid, seeds = item
+    _, klass, old, new = next(m for m in MUTANTS[design] if m[0] == mid)
+    rtl = apply(design, mid, BUILD / "mutants")
+    trace = REPORTS / "traces" / f"{mid}.json"
+    trace.unlink(missing_ok=True)
+    return {"id": mid, "class": klass, "design": design, "original": old, "mutated": new,
+            **evaluate(design, rtl, mid, _suites(design, seeds), seeds,
+                       {"suite": f"guided{seeds[0]}", "path": str(trace), "mutant": mid})}
+
+
+def mutation_plan(seeds):
+    return [(d, m[0], tuple(seeds)) for d in DESIGNS for m in MUTANTS[d]]
+
+
+def mutation_study(items, jobs):
     rows = []
-    for mid, klass, old, new in MUTANTS[design]:
-        rtl = apply(design, mid, BUILD / "mutants")
-        trace = REPORTS / "traces" / f"{mid}.json"
-        trace.unlink(missing_ok=True)
-        row = {"id": mid, "class": klass, "design": design, "original": old, "mutated": new,
-               **evaluate(design, rtl, mid, suites, seeds,
-                          {"suite": f"guided{seeds[0]}", "path": str(trace), "mutant": mid})}
-        rows.append(row)
+    for row in pmap(_mutant_job, items, jobs):
+        row["runs"] = {int(k): v for k, v in row["runs"].items()}
+        seeds = list(row["runs"])
         hit = {k: sum(row["runs"][s][k] is not None for s in seeds) for k in row["runs"][seeds[0]]}
-        print(f"{mid} {klass:16} {row['equivalence']:15} formal={row['formal_detects']!s:5} detected/seeds={list(hit.values())}", flush=True)
+        print(f"{row['id']} {row['class']:16} {row['equivalence']:15} formal={row['formal_detects']!s:5} "
+              f"detected/seeds={list(hit.values())}", flush=True)
+        rows.append(row)
     return rows
 
 
@@ -156,27 +174,47 @@ def replay_minimized(mutants):
                 m["minimized"]["passes_on_golden"] = res["suites"][m["id"]]["first_failure"]["pulse"] is None
 
 
+def measure(a, seeds):
+    """Coverage and timing. Always serial: parallel load would distort the measurements."""
+    REPORTS.mkdir(exist_ok=True)
+    (REPORTS / "coverage.sqlite").unlink(missing_ok=True)
+    res = {"environment": environment(), "seeds": seeds, "coverage_seeds": a.cov_seeds,
+           "reps": a.reps, "random_tests": baseline.N_RANDOM}
+    res["coverage"] = coverage_study(range(1, a.cov_seeds + 1), CoverageDB(REPORTS / "coverage.sqlite"))
+    res["closure"], res["regression"] = {}, {}
+    for d in DESIGNS:
+        sim = Sim(d)
+        res["closure"][d] = closure_time(d, sim, res["coverage"], seeds)
+        res["regression"][d] = regression_runtime(d, sim, seeds[0], a.reps)
+    return res
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seeds", type=int, default=5, help="seeds for simulation experiments")
     ap.add_argument("--cov-seeds", type=int, default=20)
     ap.add_argument("--reps", type=int, default=7)
+    ap.add_argument("--part", choices=["all", "measure", "mutants", "merge"], default="all")
+    ap.add_argument("--shard", type=parse_shard, default=(1, 1))
+    ap.add_argument("--jobs", type=int, default=default_jobs())
     a = ap.parse_args()
     seeds = list(range(1, a.seeds + 1))
-    REPORTS.mkdir(exist_ok=True)
-    (REPORTS / "coverage.sqlite").unlink(missing_ok=True)
-    t0 = time.time()
-    res = {"environment": environment(), "seeds": seeds, "coverage_seeds": a.cov_seeds,
-           "reps": a.reps, "random_tests": baseline.N_RANDOM}
-    res["coverage"] = coverage_study(range(1, a.cov_seeds + 1), CoverageDB(REPORTS / "coverage.sqlite"))
-    res["closure"], res["regression"], res["mutants"] = {}, {}, []
-    for d in DESIGNS:
-        sim = Sim(d)
-        res["closure"][d] = closure_time(d, sim, res["coverage"], seeds)
-        res["regression"][d] = regression_runtime(d, sim, seeds[0], a.reps)
-        res["mutants"] += mutation_study(d, seeds)
+    shards, plan, t0 = REPORTS / "shards", mutation_plan(seeds), time.time()
+    if a.part == "mutants":
+        write_shard(shards, "main", a.shard, mutation_study(shard(plan, a.shard), a.jobs))
+        return
+    if a.part in ("all", "measure"):
+        res = measure(a, seeds)
+        if a.part == "measure":
+            shards.mkdir(parents=True, exist_ok=True)
+            (shards / "measure.json").write_text(json.dumps({**res, "measure_seconds": time.time() - t0}))
+            return
+        res["mutants"] = mutation_study(plan, a.jobs)
+    else:
+        res = json.loads((shards / "measure.json").read_text())
+        res["mutants"] = read_shards(shards, "main", [p[1] for p in plan])
     replay_minimized(res["mutants"])
-    res["total_seconds"] = time.time() - t0
+    res["total_seconds"] = time.time() - t0 + res.pop("measure_seconds", 0)
     (REPORTS / "results.json").write_text(json.dumps(res, indent=1))
     print("done", round(res["total_seconds"]), "s")
 

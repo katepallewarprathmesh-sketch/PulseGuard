@@ -1,0 +1,30 @@
+name: PulseGuard tool setup
+description: OSS CAD Suite, Python packages and the compile/proof caches
+inputs:
+  cache-name:
+    description: distinct per job or shard, so parallel jobs do not overwrite each other
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: YosysHQ/setup-oss-cad-suite@v3
+      with:
+        version: "2026-12-21"
+        github-token: ${{ github.token }}
+    - uses: actions/setup-python@v5        # after the suite, so this python is first on PATH
+      with:
+        python-version: "3.12"
+        cache: pip
+    - shell: bash
+      run: |
+        sudo apt-get install -y -qq ccache > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ccache > /dev/null)
+        echo "CCACHE_DIR=$HOME/.ccache" >> "$GITHUB_ENV"
+        echo "CCACHE_MAXSIZE=400M" >> "$GITHUB_ENV"
+        pip install -q -r requirements.txt
+    - uses: actions/cache@v4
+      with:
+        path: |
+          build/cache
+          ~/.ccache
+        key: pg-${{ inputs.cache-name }}-${{ hashFiles('rtl/**', 'formal/**', 'mutation/**', 'verification/assertions/**', 'requirements.txt') }}
+        restore-keys: pg-${{ inputs.cache-name }}-

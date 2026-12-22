@@ -49,6 +49,7 @@ PulseGuard:               ❌ TIMING_WINDOW   (bug caught!)
 | 🚦 | On a 16-way arbiter, **76% fewer tests** and **50% faster regression** |
 | 🔍 | **Bug reports shrunk automatically**, typically from 16 input pulses to just 3 |
 | 📐 | **Mathematical proofs pass** on all six designs |
+| ⚡ | **The full experiment suite runs 3× faster** (9× with a warm cache), [measured](docs/performance.md) |
 
 <sub>"Fewer tests" is to reach the same coverage; speed is for the saved, optimised suite, measured on a 2-core virtual machine.
 Details: <a href="reports/REPORT.md">core report</a> · <a href="reports/EXTENSIONS.md">jitter, scaling and baselines</a>.</sub>
@@ -116,7 +117,8 @@ export PATH="$PATH:/path/to/oss-cad-suite/bin"
 
 make test       # run the test suite
 make formal     # run the mathematical proofs
-make all        # reproduce everything (about 1.5 hours on 2 cores)
+make regress    # sharded, multi-process regression
+make all        # reproduce everything (about 30 minutes on 2 cores)
 ```
 
 ## 🗂️ Project map
@@ -136,7 +138,7 @@ PulseGuard/
 └── docs/           architecture and methodology
 ```
 
-📚 **Go deeper:** [Architecture](docs/architecture.md) · [Methodology](docs/verification_methodology.md) · [Benchmarking](docs/benchmarking.md) · [Full report](reports/REPORT.md)
+📚 **Go deeper:** [Architecture](docs/architecture.md) · [Methodology](docs/verification_methodology.md) · [Benchmarking](docs/benchmarking.md) · [Performance](docs/performance.md) · [Full report](reports/REPORT.md)
 
 ---
 

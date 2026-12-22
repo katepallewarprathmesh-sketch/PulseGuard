@@ -8,6 +8,8 @@ import re
 import subprocess
 from pathlib import Path
 
+from benchmarks.cache import cached, tool_version
+
 PORTS = {
     "pulse_pipeline": ([("in_p", 1), ("in_id", 4), ("in_dst", 2)],
                        [("out_p", 1, None), ("out_id", 4, "out_p"), ("out_dst", 2, "out_p"), ("rej_p", 1, None)]),
@@ -41,6 +43,13 @@ endmodule
 
 
 def screen(design, golden, mutant, work, depth=30):
+    """Cached verdict: same sources, miter, engines and tools give the same answer."""
+    key = [design, Path(golden).read_bytes(), Path(mutant).read_bytes(), miter(design), depth,
+           Path(__file__).read_bytes(), tool_version("yosys", "-V"), tool_version("sby", "--version")]
+    return cached("equivalence", key, lambda: _screen(design, golden, mutant, work, depth))
+
+
+def _screen(design, golden, mutant, work, depth):
     work = Path(work).resolve()
     work.mkdir(parents=True, exist_ok=True)
     for name, path in (("golden", golden), ("mutant", mutant)):
