@@ -4,62 +4,125 @@
     "mode": "bmc",
     "status": "PASS",
     "depth": 30,
-    "seconds": 1.3
+    "seconds": 1.33
   },
   {
     "design": "pulse_pipeline",
     "mode": "prove",
     "status": "PASS",
     "depth": 20,
-    "seconds": 0.96
+    "seconds": 1.11
   },
   {
     "design": "pulse_pipeline",
     "mode": "cover",
     "status": "PASS",
     "depth": 40,
-    "seconds": 0.61
+    "seconds": 0.74
   },
   {
     "design": "pulse_fifo",
     "mode": "bmc",
     "status": "PASS",
     "depth": 30,
-    "seconds": 13.18
+    "seconds": 12.74
   },
   {
     "design": "pulse_fifo",
     "mode": "prove",
     "status": "PASS",
     "depth": 20,
-    "seconds": 4.39
+    "seconds": 4.15
   },
   {
     "design": "pulse_fifo",
     "mode": "cover",
     "status": "PASS",
     "depth": 40,
-    "seconds": 0.84
+    "seconds": 0.78
   },
   {
     "design": "pulse_arbiter",
     "mode": "bmc",
     "status": "PASS",
     "depth": 30,
-    "seconds": 1.89
+    "seconds": 1.75
   },
   {
     "design": "pulse_arbiter",
     "mode": "prove",
     "status": "PASS",
     "depth": 20,
-    "seconds": 1.46
+    "seconds": 1.47
   },
   {
     "design": "pulse_arbiter",
     "mode": "cover",
     "status": "PASS",
     "depth": 40,
-    "seconds": 0.73
+    "seconds": 0.67
+  },
+  {
+    "design": "pulse_pipeline_jitter",
+    "mode": "bmc",
+    "status": "PASS",
+    "depth": 30,
+    "seconds": 0.87
+  },
+  {
+    "design": "pulse_pipeline_jitter",
+    "mode": "prove",
+    "status": "PASS",
+    "depth": 20,
+    "seconds": 0.9
+  },
+  {
+    "design": "pulse_pipeline_jitter",
+    "mode": "cover",
+    "status": "PASS",
+    "depth": 40,
+    "seconds": 0.7
+  },
+  {
+    "design": "pulse_fifo64",
+    "mode": "bmc",
+    "status": "PASS",
+    "depth": 5,
+    "seconds": 325.39
+  },
+  {
+    "design": "pulse_fifo64",
+    "mode": "prove",
+    "status": "PASS",
+    "depth": 4,
+    "seconds": 1.0
+  },
+  {
+    "design": "pulse_fifo64",
+    "mode": "cover",
+    "status": "PASS",
+    "depth": 8,
+    "seconds": 0.7
+  },
+  {
+    "design": "pulse_arbiter16",
+    "mode": "bmc",
+    "status": "PASS",
+    "depth": 30,
+    "seconds": 10.11
+  },
+  {
+    "design": "pulse_arbiter16",
+    "mode": "prove",
+    "status": "PASS",
+    "depth": 20,
+    "seconds": 5.21
+  },
+  {
+    "design": "pulse_arbiter16",
+    "mode": "cover",
+    "status": "PASS",
+    "depth": 40,
+    "seconds": 0.67
   }
 ]

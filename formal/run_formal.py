@@ -3,27 +3,35 @@ import json, shutil, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DESIGNS = ["pulse_pipeline", "pulse_fifo", "pulse_arbiter"]
+DESIGNS = ["pulse_pipeline", "pulse_fifo", "pulse_arbiter",
+           "pulse_pipeline_jitter", "pulse_fifo64", "pulse_arbiter16"]
+EXTRA_SOURCES = {"pulse_pipeline_jitter": ["pulse_pipeline.sv"]}
 DEPTH = {"bmc": 30, "prove": 20, "cover": 40}
+# The 64-entry memory makes deep unrolling expensive. k-induction is unbounded at any depth;
+# only the bounded (bmc) run is correspondingly shallow for this design.
+DEPTH_OVERRIDE = {"pulse_fifo64": {"bmc": 5, "prove": 4, "cover": 8}}
 
 
 def sby_config(design, mode, rtl, props=None):
     props = props or f"{ROOT}/formal/properties/{design}_props.svh"
+    deps = "".join(f"read_verilog -sv {n}\n" for n in EXTRA_SOURCES.get(design, []))
+    extra = "".join(f"{Path(rtl).parent if str(rtl).startswith('..') else ROOT / 'rtl'}/{n}\n"
+                    for n in EXTRA_SOURCES.get(design, []))
     return f"""[options]
 mode {mode}
-depth {DEPTH[mode]}
+depth {DEPTH_OVERRIDE.get(design, DEPTH)[mode]}
 
 [engines]
 smtbmc {'yices' if shutil.which('yices-smt2') else 'z3'}
 
 [script]
-read_verilog -sv -formal -I. {design}.sv
+{deps}read_verilog -sv -formal -I. {design}.sv
 prep -top {design}
 
 [files]
 {rtl}
 {props}
-"""
+{extra}"""
 
 
 def run(design, mode, rtl=None):
@@ -38,7 +46,7 @@ def run(design, mode, rtl=None):
     status = "PASS" if p.returncode == 0 else ("FAIL" if "DONE (FAIL" in p.stdout else "UNKNOWN")
     if status != "PASS" and "DONE (FAIL" not in p.stdout and "DONE (UNKNOWN" not in p.stdout:
         status = "ERROR"
-    return {"design": design, "mode": mode, "status": status, "depth": DEPTH[mode],
+    return {"design": design, "mode": mode, "status": status, "depth": DEPTH_OVERRIDE.get(design, DEPTH)[mode],
             "seconds": round(time.time() - t0, 2), "log": p.stdout}
 
 

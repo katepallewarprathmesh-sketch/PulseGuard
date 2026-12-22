@@ -12,36 +12,38 @@ from cocotb.triggers import Timer
 
 from debug.trace_capture import capture
 from debug.trace_minimizer import minimize, _atoms
-from verification.scoreboards import functional
+from generator.scenario_generator import channels, family
+from verification.scoreboards import cycle_exact, functional
 from verification.temporal_monitors import pulse_monitor
 
-CHECKERS = {"functional": functional.check, "pulse": pulse_monitor.check}
-
-PINS = {
-    "pulse_pipeline": ["in_p", "in_id", "in_dst"],
-    "pulse_fifo": ["push_p", "push_data", "pop_p"],
-    "pulse_arbiter": ["req_p"],
-}
+CHECKERS = {"functional": functional.check, "cycle_exact": cycle_exact.check,
+            "pulse": pulse_monitor.check}
 
 
 def pins(design, inp):
-    if design == "pulse_pipeline":
+    """{input port name: value} for one tick."""
+    kind = family(design)
+    if kind == "pipeline":
         i = inp.get("in")
-        return (1, *i) if i else (0, 0, 0)
-    if design == "pulse_fifo":
-        return (int("push" in inp), inp.get("push", 0), int("pop" in inp))
-    return (sum(1 << i for i in inp.get("req", ())),)
+        out = {"in_p": 1 if i else 0, "in_id": i[0] if i else 0, "in_dst": i[1] if i else 0}
+        if design == "pulse_pipeline_jitter":
+            out["jit"] = inp.get("jit", 0)
+        return out
+    if kind == "fifo":
+        return {"push_p": int("push" in inp), "push_data": inp.get("push", 0), "pop_p": int("pop" in inp)}
+    return {"req_p": sum(1 << i for i in inp.get("req", ()))}
 
 
 def sample(design, dut):
     u = lambda s: int(s.value)
     p, state = [], {}
-    if design == "pulse_pipeline":
+    kind = family(design)
+    if kind == "pipeline":
         if u(dut.out_p):
             p.append(["out", u(dut.out_id), u(dut.out_dst)])
         if u(dut.rej_p):
             p.append(["rej"])
-    elif design == "pulse_fifo":
+    elif kind == "fifo":
         if u(dut.out_p):
             p.append(["out", u(dut.out_data)])
         if u(dut.ovf_p):
@@ -51,8 +53,8 @@ def sample(design, dut):
         state = {"count": u(dut.count)}
     else:
         g, d = u(dut.gnt_p), u(dut.drop_p)
-        p += [["gnt", i] for i in range(4) if g >> i & 1]
-        p += [["drop", i] for i in range(4) if d >> i & 1]
+        p += [["gnt", i] for i in range(channels(design)) if g >> i & 1]
+        p += [["drop", i] for i in range(channels(design)) if d >> i & 1]
     return {"pulses": p, "state": state}
 
 
@@ -64,15 +66,14 @@ async def cycle(dut):
 
 
 async def execute(design, dut, stim):
-    names = PINS[design]
-    for n in names:
+    for n in pins(design, {}):
         getattr(dut, n).value = 0
     dut.rst.value = 1
     await cycle(dut)
     dut.rst.value = 0
     trace = []
     for inp in stim:
-        for n, v in zip(names, pins(design, inp)):
+        for n, v in pins(design, inp).items():
             getattr(dut, n).value = v
         await cycle(dut)
         trace.append(sample(design, dut))

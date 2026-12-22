@@ -4,69 +4,102 @@ from models.pulse_reference import DRAIN
 
 LENGTH = 40
 DESIGNS = ("pulse_pipeline", "pulse_fifo", "pulse_arbiter")
+EXTENDED = ("pulse_pipeline_jitter", "pulse_fifo64", "pulse_arbiter16")
+LENGTHS = {"pulse_fifo64": 240, "pulse_arbiter16": 80}
+
+
+def channels(design):
+    return 16 if design == "pulse_arbiter16" else 4
+
+
+def family(design):
+    return design.split("_")[1].rstrip("0123456789")      # pipeline | fifo | arbiter
 
 
 def _finish(design, ticks):
     """Assign rolling payload ids so ordering errors are observable, then add drain."""
     n = 0
     for inp in ticks:
-        if design == "pulse_pipeline" and "in" in inp:
+        if family(design) == "pipeline" and "in" in inp:
             inp["in"] = [n % 16, inp["in"]]
             n += 1
-        if design == "pulse_fifo" and "push" in inp:
-            inp["push"] = n % 16
+        if family(design) == "fifo" and "push" in inp:
+            inp["push"] = n % (256 if design == "pulse_fifo64" else 16)
             n += 1
     return ticks + [{} for _ in range(DRAIN)]
 
 
-def random_test(design, seed, length=LENGTH, profile=(0.5, 0.5)):
+def random_test(design, seed, length=None, profile=(0.5, 0.5)):
     """profile = (input density a, density b). The baseline always uses its default."""
     r = random.Random(seed)
+    jit = random.Random(seed ^ 0x5A17)          # separate stream: other inputs stay unchanged
+    length = length or LENGTHS.get(design, LENGTH)
+    n = channels(design)
     a, b = profile
     ticks = []
     for _ in range(length):
         inp = {}
-        if design == "pulse_pipeline":
+        if family(design) == "pipeline":
             if r.random() < a:
                 inp["in"] = r.randrange(4)
-        elif design == "pulse_fifo":
+            if design == "pulse_pipeline_jitter":
+                inp["jit"] = jit.randrange(3)
+        elif family(design) == "fifo":
             if r.random() < a:
                 inp["push"] = 0
             if r.random() < b:
                 inp["pop"] = 1
         else:
-            req = [i for i in range(4) if r.random() < a * b]      # default p=0.25
+            req = [i for i in range(n) if r.random() < a * b * 4 / n]   # default p=1/n
             if req:
                 inp["req"] = req
         ticks.append(inp)
     return _finish(design, ticks)
 
 
-def phased_test(design, seed, length=LENGTH):
+def phased_test(design, seed, length=None):
     """Scenario used by PulseGuard: piecewise-constant densities (bursts, gaps, fill, drain)."""
     r = random.Random(seed)
+    length = length or LENGTHS.get(design, LENGTH)
+    scale = max(1, length // LENGTH)            # longer tests use longer phases
     ticks, i = [], 0
     while len(ticks) < length:
-        seg = r.randint(3, 12)
+        seg = r.randint(3, 12) * scale
         prof = (r.choice([0.05, 0.3, 0.6, 1.0]), r.choice([0.05, 0.3, 0.6, 1.0]))
         ticks += random_test(design, seed * 31 + i, seg, prof)[:seg]
         i += 1
     ticks = [dict(x) for x in ticks[:length]]
     for inp in ticks:                       # strip ids, _finish reassigns them
-        if design == "pulse_pipeline" and "in" in inp:
+        if family(design) == "pipeline" and "in" in inp:
             inp["in"] = inp["in"][1]
     return _finish(design, ticks)
 
 
 def directed_tests(design):
-    def t(spec, n=LENGTH):
-        return _finish(design, [spec(i) for i in range(n)])
-    if design == "pulse_pipeline":
-        return [t(lambda i: {"in": i % 4} if i == 0 else {}),           # single pulse
+    def t(spec, n=None):
+        return _finish(design, [spec(i) for i in range(n or LENGTHS.get(design, LENGTH))])
+    if design == "pulse_fifo64":          # both approaches get explicit fill/drain tests
+        return [t(lambda i: {"push": 0} if i < 70 else {"pop": 1} if 80 <= i < 150 else {}),
+                t(lambda i: {"push": 0} if i < 64 else {"push": 0, "pop": 1} if i < 150 else {"pop": 1}),
+                t(lambda i: {"push": 0, "pop": 1}),
+                t(lambda i: {"push": 0} if i % 2 == 0 else {"pop": 1})]
+    if design == "pulse_arbiter16":
+        every = list(range(16))
+        return [t(lambda i: {"req": [i // 3]} if i % 3 == 0 and i < 48 else {}),
+                t(lambda i: {"req": every} if i == 0 else {}),
+                t(lambda i: {"req": every}),
+                t(lambda i: {"req": [15]} if i < 8 else {"req": [0, 15]} if i < 16 else {})]
+    if family(design) == "pipeline":
+        tests = [t(lambda i: {"in": i % 4} if i == 0 else {}),           # single pulse
                 t(lambda i: {"in": i % 4} if i % 6 == 0 else {}),       # sparse stream
                 t(lambda i: {"in": 1} if i % 3 == 0 else {}),           # exact min separation
                 t(lambda i: {"in": 2} if i % 2 == 0 else {}),           # too close
                 t(lambda i: {"in": 3})]                                 # saturation
+        if design == "pulse_pipeline_jitter":       # fixed pattern over all three delays
+            for test in tests:
+                for i, inp in enumerate(test):
+                    inp["jit"] = (i // 3) % 3
+        return tests
     if design == "pulse_fifo":
         return [t(lambda i: {"push": 0} if i < 4 else {"pop": 1} if 8 <= i < 12 else {}),
                 t(lambda i: {"push": 0} if i < 6 else {"pop": 1} if 8 <= i < 14 else {}),  # ovf/unf

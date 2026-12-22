@@ -11,6 +11,14 @@ ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "build"
 
 
+def sources_of(design, source=None):
+    """RTL files of a design. `source` replaces the top file, or is a full list."""
+    if isinstance(source, (list, tuple)):
+        return list(source)
+    deps = [ROOT / "rtl" / "pulse_pipeline.sv"] if design == "pulse_pipeline_jitter" else []
+    return [*deps, source or ROOT / "rtl" / f"{design}.sv"]
+
+
 class Sim:
     def __init__(self, design, source=None, tag="golden", sva=False):
         """sva=True also compiles verification/assertions (a violation aborts the run)."""
@@ -18,7 +26,7 @@ class Sim:
         self.design = design
         self.dir = BUILD / "sim" / f"{design}-{tag}"
         self.runner = get_runner("verilator")
-        self.runner.build(sources=[source or ROOT / "rtl" / f"{design}.sv", *extra], hdl_toplevel=design,
+        self.runner.build(sources=[*sources_of(design, source), *extra], hdl_toplevel=design,
                           build_dir=self.dir, build_args=["-Wno-fatal", *(["--assert"] if sva else [])], always=True,
                           log_file=BUILD / f"build-{design}-{tag}.log")
 

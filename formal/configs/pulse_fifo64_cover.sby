@@ -1,0 +1,14 @@
+[options]
+mode cover
+depth 8
+
+[engines]
+smtbmc yices
+
+[script]
+read_verilog -sv -formal -I. pulse_fifo64.sv
+prep -top pulse_fifo64
+
+[files]
+../../rtl/pulse_fifo64.sv
+../../formal/properties/pulse_fifo64_props.svh

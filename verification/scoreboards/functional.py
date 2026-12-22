@@ -20,7 +20,7 @@ def check(design, stimulus, trace):
         # basic assertions
         if gnts > 1:
             return {"kind": "ASSERT_GRANT_ONEHOT"}
-        if tick["state"].get("count", 0) > 4:
+        if tick["state"].get("count", 0) > getattr(model, "DEPTH", 4):
             return {"kind": "ASSERT_COUNT_BOUND"}
     for port in sorted(set(exp) | set(got)):
         if exp.get(port, []) != got.get(port, []):

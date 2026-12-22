@@ -28,7 +28,7 @@ def body_span(src):
     return start, src.index("`ifdef FORMAL")
 
 
-def generate(design):
+def generate(design, operators=None, prefix="S"):
     src = (ROOT / "rtl" / f"{design}.sv").read_text()
     lo, hi = body_span(src)
     masked = re.sub(r"//[^\n]*", lambda m: " " * len(m.group()), src)
@@ -36,10 +36,13 @@ def generate(design):
     loops = [m.span() for m in re.finditer(r"for \([^)]*\)", masked)]
     skip = lambda i: any(a <= i < b for a, b in reset + loops)
     out = []
+    tag = design.split("_", 1)[1]
+    short = {"pipeline": "P", "fifo": "F", "arbiter": "A",
+             "pipeline_jitter": "J", "fifo64": "F64-", "arbiter16": "A16-"}[tag]
 
     def add(op, a, b, new):
         line = src.count("\n", 0, a) + 1
-        out.append({"id": f"S{design[6].upper()}{len(out)+1:03d}", "op": op, "line": line,
+        out.append({"id": f"{prefix}{short}{len(out)+1:03d}", "op": op, "line": line,
                     "src": src[:a] + new + src[b:]})
 
     for name, rx, rep in OPERATORS:
@@ -53,7 +56,7 @@ def generate(design):
         rhs = src[m.start(3):m.end(3)]
         add("stuck_zero", m.start(3), m.end(3), "'0")
         # one extra register on this assignment: a pure one-tick timing defect
-        out.append({"id": f"S{design[6].upper()}{len(out)+1:03d}", "op": "delay_extra",
+        out.append({"id": f"{prefix}{short}{len(out)+1:03d}", "op": "delay_extra",
                     "line": src.count("\n", 0, m.start()) + 1, "src": _delayed(src, masked, m, lhs, rhs)})
     return out
 
@@ -72,3 +75,50 @@ def _delayed(src, masked, m, lhs, rhs):
     # helpers go just before the first always block, after all signal declarations
     at = re.search(r"\n\s*always", body[port_end:]).start() + port_end
     return body[:at] + helper + body[at:]
+
+
+# ---------------------------------------------------------------------------------------------
+# Second operator family (added later, fixed before its first run). Separate so that the ids and
+# results of the first family stay unchanged.
+def generate_extra(design):
+    src = (ROOT / "rtl" / f"{design}.sv").read_text()
+    lo, hi = body_span(src)
+    masked = re.sub(r"//[^\n]*", lambda m: " " * len(m.group()), src)
+    reset = [m.span() for m in re.finditer(r"if \(rst\) begin.*?end else begin", masked, re.S)]
+    loops = [m.span() for m in re.finditer(r"for \([^)]*\)", masked)]
+    live = lambda i: lo <= i < hi and not any(a <= i < b for a, b in reset + loops)
+    out = []
+    short = {"pipeline": "P", "fifo": "F", "arbiter": "A", "pipeline_jitter": "J",
+             "fifo64": "F64-", "arbiter16": "A16-"}[design.split("_", 1)[1]]
+
+    def add(op, a, b, new):
+        out.append({"id": f"X{short}{len(out)+1:03d}", "op": op,
+                    "line": src.count("\n", 0, a) + 1, "src": src[:a] + new + src[b:]})
+
+    for m in re.finditer(r"(?<![\w\]])(\w+)(\[\w+\])?\s*<=\s*([^;]+);", masked):
+        if not live(m.start()):
+            continue
+        lhs, rhs = m.group(1) + (m.group(2) or ""), src[m.start(3):m.end(3)]
+        add("duplicate_hold", m.start(3), m.end(3), f"({rhs}) | {lhs}")     # pulse/bit sticks
+        add("invert", m.start(3), m.end(3), f"~({rhs})")
+    for m in re.finditer(r"\bif \(", masked):                               # negate a condition
+        depth, i = 1, m.end()
+        while depth:
+            depth += {"(": 1, ")": -1}.get(masked[i], 0)
+            i += 1
+        cond = src[m.end():i - 1]
+        if live(m.start()) and cond != "rst":
+            add("negate_condition", m.end(), i - 1, f"!({cond})")
+    for m in re.finditer(r"(\w+) && ", masked):                              # drop a conjunct
+        if live(m.start()):
+            add("drop_conjunct", m.start(), m.end(), "")
+    for m in re.finditer(r"\[([rw]ptr)\]", masked):                          # address off by one
+        if live(m.start()):
+            add("index_off_by_one", m.start(1), m.end(1), f"{m.group(1)} + 1'b1")
+    for m in re.finditer(r"(?:==|!=) (\d)'d(\d)", masked):                    # boundary constant
+        if live(m.start()):
+            add("boundary_const", m.start(2), m.end(2), str(int(m.group(2)) + 1))
+    for m in re.finditer(r"(?:==|!=) (CW'\(DEPTH\))", masked):
+        if live(m.start()):
+            add("boundary_const", m.start(1), m.end(1), "CW'(DEPTH - 1)")
+    return out

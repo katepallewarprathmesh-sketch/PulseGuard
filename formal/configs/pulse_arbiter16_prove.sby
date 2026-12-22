@@ -1,0 +1,14 @@
+[options]
+mode prove
+depth 20
+
+[engines]
+smtbmc yices
+
+[script]
+read_verilog -sv -formal -I. pulse_arbiter16.sv
+prep -top pulse_arbiter16
+
+[files]
+../../rtl/pulse_arbiter16.sv
+../../formal/properties/pulse_arbiter16_props.svh

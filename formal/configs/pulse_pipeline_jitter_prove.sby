@@ -1,0 +1,16 @@
+[options]
+mode prove
+depth 20
+
+[engines]
+smtbmc yices
+
+[script]
+read_verilog -sv pulse_pipeline.sv
+read_verilog -sv -formal -I. pulse_pipeline_jitter.sv
+prep -top pulse_pipeline_jitter
+
+[files]
+../../rtl/pulse_pipeline_jitter.sv
+../../formal/properties/pulse_pipeline_jitter_props.svh
+../../rtl/pulse_pipeline.sv

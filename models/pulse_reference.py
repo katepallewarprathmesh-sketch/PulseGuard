@@ -31,7 +31,7 @@ class Model:
 
 class PipelineModel(Model):
     """Contract: accepted pulse appears 5 ticks later; MIN_SEP=3; rejects flagged same tick."""
-    name, LATENCY, MIN_SEP = "pulse_pipeline", 5, 3
+    name, LATENCY, TOL, MIN_SEP = "pulse_pipeline", 5, 0, 3
 
     def __init__(self):
         super().__init__()
@@ -67,7 +67,7 @@ class PipelineModel(Model):
             if self.prev_dst is not None:
                 self.cov.add(f"order_dst:{self.prev_dst}>{dst}")
             self.prev_dst = dst
-            self.sched.schedule("in", "out", (ident, dst), t + self.LATENCY)
+            self.sched.schedule("in", "out", (ident, dst), t + self.LATENCY, self.TOL)
         else:
             self.rejects += 1
             self.cov.add(f"collision:since{since}:inflight{len(self.inflight)}")
@@ -108,12 +108,15 @@ class FifoModel(Model):
         if push:
             if len(self.q) < self.DEPTH:
                 self.q.append(inp["push"])
-                self.cov.add(f"write_slot:{self.pushes % self.DEPTH}@{len(self.q)}")
+                self.cov.add(self.write_bin(len(self.q)))
                 self.pushes += 1
                 if len(self.q) == self.DEPTH:
                     self.filled = True
             else:
                 self.sched.schedule("fifo", "ovf", (), t)
+
+    def write_bin(self, occupancy):
+        return f"write_slot:{self.pushes % self.DEPTH}@{occupancy}"
 
     def snapshot(self):
         return {"count": len(self.q)}
@@ -121,7 +124,7 @@ class FifoModel(Model):
 
 class ArbiterModel(Model):
     """Contract: round robin, request grantable from the next tick, grant spacing 2."""
-    name, GAP = "pulse_arbiter", 2
+    name, N, GAP = "pulse_arbiter", 4, 2
 
     def __init__(self):
         super().__init__()
@@ -133,15 +136,11 @@ class ArbiterModel(Model):
 
     def step(self, t, inp):
         req = set(inp.get("req", ()))
-        mask = sum(1 << i for i in req)
-        self.cov.add(f"req_mask:{mask}")
-        if req:
-            self.cov.add(f"mask_after_winner:{mask}/{self.last}")
+        self.cov.update(self.request_bins(req))
         win = None
         if self.cool == 0 and self.pending:
-            win = next((self.ptr + k) % 4 for k in range(4) if (self.ptr + k) % 4 in self.pending)
-            pm = sum(1 << i for i in self.pending)
-            self.cov.add(f"arbitrate:pending{pm}:ptr{self.ptr}")
+            win = next((self.ptr + k) % self.N for k in range(self.N) if (self.ptr + k) % self.N in self.pending)
+            self.cov.add(self.arbitrate_bin())
             self.sched.schedule("arb", "gnt", (win,), t)
         for i in sorted(req):
             if i in self.pending and i != win:
@@ -155,13 +154,46 @@ class ArbiterModel(Model):
             if win in self.dropped:
                 self.cov.add(f"recovery_after_drop:ch{win}")
                 self.dropped.discard(win)
-            self.ptr, self.cool, self.last = (win + 1) % 4, self.GAP - 1, win
+            self.ptr, self.cool, self.last = (win + 1) % self.N, self.GAP - 1, win
         elif self.cool:
             self.cool -= 1
         self.pending |= req
 
+    def request_bins(self, req):
+        mask = sum(1 << i for i in req)
+        return [f"req_mask:{mask}"] + ([f"mask_after_winner:{mask}/{self.last}"] if req else [])
 
-MODELS = {m.name: m for m in (PipelineModel, FifoModel, ArbiterModel)}
+    def arbitrate_bin(self):
+        return f"arbitrate:pending{sum(1 << i for i in self.pending)}:ptr{self.ptr}"
+
+
+class JitterPipelineModel(PipelineModel):
+    """Output arrives 1..3 ticks after the plain pipeline's: window [6, 8] ticks."""
+    name, LATENCY, TOL = "pulse_pipeline_jitter", 7, 1
+
+
+class Fifo64Model(FifoModel):
+    """Same contract, 64 entries. Slot bins are not crossed with occupancy (would be 4096)."""
+    name, DEPTH = "pulse_fifo64", 64
+
+    def write_bin(self, occupancy):
+        return f"write_slot:{self.pushes % self.DEPTH}"
+
+
+class Arbiter16Model(ArbiterModel):
+    """Same contract, 16 requesters. Masks are summarised: 65536 raw masks are not a useful goal."""
+    name, N = "pulse_arbiter16", 16
+
+    def request_bins(self, req):
+        out = [f"req_count:{len(req)}"]
+        return out + [f"request_after_winner:ch{i}/{self.last}" for i in req]
+
+    def arbitrate_bin(self):
+        return f"arbitrate:waiting{len(self.pending)}:ptr{self.ptr}"
+
+
+MODELS = {m.name: m for m in (PipelineModel, FifoModel, ArbiterModel,
+                              JitterPipelineModel, Fifo64Model, Arbiter16Model)}
 
 
 def simulate(design, stimulus):
