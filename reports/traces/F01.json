@@ -1,0 +1,45 @@
+{
+ "design": "pulse_fifo",
+ "seed": null,
+ "violation": {
+  "kind": "MISSING",
+  "t": 3,
+  "port": "out"
+ },
+ "failing_interval": [
+  0,
+  3
+ ],
+ "input_events": [
+  [
+   0,
+   "push",
+   2
+  ],
+  [
+   1,
+   "push",
+   3
+  ],
+  [
+   2,
+   "pop",
+   1
+  ],
+  [
+   3,
+   "pop",
+   1
+  ]
+ ],
+ "length": 20,
+ "observed": [
+  [
+   2,
+   "out",
+   2
+  ]
+ ],
+ "mutant": "F01",
+ "original_length": 56
+}

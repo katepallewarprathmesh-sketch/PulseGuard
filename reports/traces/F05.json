@@ -1,0 +1,93 @@
+{
+ "design": "pulse_fifo",
+ "seed": null,
+ "violation": {
+  "kind": "DUPLICATE",
+  "t": 1,
+  "port": "unf"
+ },
+ "failing_interval": [
+  0,
+  1
+ ],
+ "input_events": [
+  [
+   0,
+   "pop",
+   1
+  ]
+ ],
+ "length": 17,
+ "observed": [
+  [
+   0,
+   "unf"
+  ],
+  [
+   1,
+   "unf"
+  ],
+  [
+   2,
+   "unf"
+  ],
+  [
+   3,
+   "unf"
+  ],
+  [
+   4,
+   "unf"
+  ],
+  [
+   5,
+   "unf"
+  ],
+  [
+   6,
+   "unf"
+  ],
+  [
+   7,
+   "unf"
+  ],
+  [
+   8,
+   "unf"
+  ],
+  [
+   9,
+   "unf"
+  ],
+  [
+   10,
+   "unf"
+  ],
+  [
+   11,
+   "unf"
+  ],
+  [
+   12,
+   "unf"
+  ],
+  [
+   13,
+   "unf"
+  ],
+  [
+   14,
+   "unf"
+  ],
+  [
+   15,
+   "unf"
+  ],
+  [
+   16,
+   "unf"
+  ]
+ ],
+ "mutant": "F05",
+ "original_length": 56
+}

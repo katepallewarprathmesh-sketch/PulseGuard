@@ -1,0 +1,4623 @@
+{
+ "environment": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.60GHz",
+  "cores": 2,
+  "mem_mb": 1982,
+  "os": "Linux-6.1.190+-x86_64-with-glibc2.41",
+  "python": "3.13.18",
+  "cocotb": "2.1.0",
+  "verilator": "Verilator 5.055 devel rev v5.054-669-g5e643a06f (mod)",
+  "yosys": "Yosys 0.72+34 (git sha1 f91aacab1, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "sby": "SBY v0.71-7-gb21f778"
+ },
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "coverage_seeds": 20,
+ "reps": 7,
+ "random_tests": 200,
+ "coverage": {
+  "pulse_pipeline": {
+   "per_seed": [
+    {
+     "seed": 1,
+     "goal_bins": 86,
+     "base_bins": 86,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:4>7",
+      "gap_pair:6>7",
+      "gap_pair:7>7"
+     ],
+     "base_tests": 196,
+     "guided_tests": 26,
+     "guided_generation_s": 0.11086814500004039
+    },
+    {
+     "seed": 2,
+     "goal_bins": 86,
+     "base_bins": 86,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:7>5",
+      "gap_pair:7>6",
+      "gap_pair:7>7"
+     ],
+     "base_tests": 112,
+     "guided_tests": 27,
+     "guided_generation_s": 0.2321180579999691
+    },
+    {
+     "seed": 3,
+     "goal_bins": 86,
+     "base_bins": 86,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:5>7",
+      "gap_pair:7>5",
+      "gap_pair:7>6"
+     ],
+     "base_tests": 194,
+     "guided_tests": 26,
+     "guided_generation_s": 0.16330845100014812
+    },
+    {
+     "seed": 4,
+     "goal_bins": 86,
+     "base_bins": 86,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:7>5",
+      "gap_pair:7>6",
+      "gap_pair:7>7"
+     ],
+     "base_tests": 177,
+     "guided_tests": 22,
+     "guided_generation_s": 0.13876719999984743
+    },
+    {
+     "seed": 5,
+     "goal_bins": 85,
+     "base_bins": 85,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:6>5",
+      "gap_pair:6>7",
+      "gap_pair:7>5",
+      "gap_pair:7>6"
+     ],
+     "base_tests": 198,
+     "guided_tests": 23,
+     "guided_generation_s": 0.14354036099985024
+    },
+    {
+     "seed": 6,
+     "goal_bins": 86,
+     "base_bins": 86,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:5>6",
+      "gap_pair:6>5",
+      "gap_pair:7>5"
+     ],
+     "base_tests": 198,
+     "guided_tests": 27,
+     "guided_generation_s": 0.14635401099985756
+    },
+    {
+     "seed": 7,
+     "goal_bins": 85,
+     "base_bins": 85,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:4>6",
+      "gap_pair:7>5",
+      "gap_pair:7>6",
+      "gap_pair:7>7"
+     ],
+     "base_tests": 175,
+     "guided_tests": 23,
+     "guided_generation_s": 0.139671098000008
+    },
+    {
+     "seed": 8,
+     "goal_bins": 84,
+     "base_bins": 84,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:5>6",
+      "gap_pair:6>4",
+      "gap_pair:6>5",
+      "gap_pair:7>6",
+      "gap_pair:7>7"
+     ],
+     "base_tests": 123,
+     "guided_tests": 23,
+     "guided_generation_s": 0.14713364499993986
+    },
+    {
+     "seed": 9,
+     "goal_bins": 86,
+     "base_bins": 86,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:5>6",
+      "gap_pair:5>7",
+      "gap_pair:7>7"
+     ],
+     "base_tests": 126,
+     "guided_tests": 25,
+     "guided_generation_s": 0.1429999179999868
+    },
+    {
+     "seed": 10,
+     "goal_bins": 86,
+     "base_bins": 86,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:5>7",
+      "gap_pair:6>7",
+      "gap_pair:7>6"
+     ],
+     "base_tests": 191,
+     "guided_tests": 25,
+     "guided_generation_s": 0.1324686999998903
+    },
+    {
+     "seed": 11,
+     "goal_bins": 86,
+     "base_bins": 86,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:5>7",
+      "gap_pair:6>7",
+      "gap_pair:7>6"
+     ],
+     "base_tests": 176,
+     "guided_tests": 22,
+     "guided_generation_s": 0.1228718840000056
+    },
+    {
+     "seed": 12,
+     "goal_bins": 86,
+     "base_bins": 86,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:5>5",
+      "gap_pair:5>6",
+      "gap_pair:7>5"
+     ],
+     "base_tests": 179,
+     "guided_tests": 22,
+     "guided_generation_s": 0.1709256470001037
+    },
+    {
+     "seed": 13,
+     "goal_bins": 86,
+     "base_bins": 86,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:6>7",
+      "gap_pair:7>5",
+      "gap_pair:7>7"
+     ],
+     "base_tests": 159,
+     "guided_tests": 26,
+     "guided_generation_s": 0.17659000599996943
+    },
+    {
+     "seed": 14,
+     "goal_bins": 86,
+     "base_bins": 86,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:4>5",
+      "gap_pair:6>7",
+      "gap_pair:7>7"
+     ],
+     "base_tests": 142,
+     "guided_tests": 22,
+     "guided_generation_s": 0.15350342500005354
+    },
+    {
+     "seed": 15,
+     "goal_bins": 85,
+     "base_bins": 85,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:5>6",
+      "gap_pair:5>7",
+      "gap_pair:6>5",
+      "gap_pair:6>7"
+     ],
+     "base_tests": 167,
+     "guided_tests": 26,
+     "guided_generation_s": 0.14000762299997405
+    },
+    {
+     "seed": 16,
+     "goal_bins": 85,
+     "base_bins": 85,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:5>5",
+      "gap_pair:6>7",
+      "gap_pair:7>6",
+      "gap_pair:7>7"
+     ],
+     "base_tests": 196,
+     "guided_tests": 27,
+     "guided_generation_s": 0.15289935999999216
+    },
+    {
+     "seed": 17,
+     "goal_bins": 84,
+     "base_bins": 84,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:5>6",
+      "gap_pair:5>7",
+      "gap_pair:6>5",
+      "gap_pair:6>7",
+      "gap_pair:7>5"
+     ],
+     "base_tests": 110,
+     "guided_tests": 24,
+     "guided_generation_s": 0.16139708299988342
+    },
+    {
+     "seed": 18,
+     "goal_bins": 87,
+     "base_bins": 87,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:7>5",
+      "gap_pair:first>7"
+     ],
+     "base_tests": 189,
+     "guided_tests": 24,
+     "guided_generation_s": 0.14099435899993296
+    },
+    {
+     "seed": 19,
+     "goal_bins": 85,
+     "base_bins": 85,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [
+      "gap_pair:5>6",
+      "gap_pair:6>7",
+      "gap_pair:7>6",
+      "gap_pair:7>7"
+     ],
+     "base_tests": 197,
+     "guided_tests": 26,
+     "guided_generation_s": 0.1612348399999064
+    },
+    {
+     "seed": 20,
+     "goal_bins": 89,
+     "base_bins": 89,
+     "guided_bins": 89,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 202,
+     "guided_tests": 25,
+     "guided_generation_s": 0.18528937399992174
+    }
+   ],
+   "curve_seed1": {
+    "baseline": [
+     3,
+     8,
+     13,
+     19,
+     27,
+     38,
+     47,
+     51,
+     54,
+     55,
+     56,
+     59,
+     62,
+     64,
+     65,
+     67,
+     67,
+     68,
+     68,
+     68,
+     70,
+     70,
+     70,
+     71,
+     71,
+     72,
+     72,
+     72,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     74,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     76,
+     76,
+     76,
+     76,
+     76,
+     76,
+     76,
+     76,
+     76,
+     76,
+     76,
+     76,
+     76,
+     77,
+     77,
+     78,
+     78,
+     78,
+     78,
+     78,
+     78,
+     78,
+     79,
+     79,
+     79,
+     79,
+     79,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     81,
+     82,
+     82,
+     82,
+     82,
+     82,
+     82,
+     82,
+     82,
+     83,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     84,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85,
+     86,
+     86,
+     86,
+     86,
+     86,
+     86,
+     86,
+     86,
+     86,
+     86
+    ],
+    "guided": [
+     3,
+     8,
+     13,
+     19,
+     27,
+     43,
+     52,
+     57,
+     61,
+     64,
+     68,
+     70,
+     72,
+     73,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     82,
+     84,
+     85,
+     86,
+     88,
+     89
+    ]
+   }
+  },
+  "pulse_fifo": {
+   "per_seed": [
+    {
+     "seed": 1,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 8,
+     "guided_tests": 8,
+     "guided_generation_s": 0.11629362099984064
+    },
+    {
+     "seed": 2,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 10,
+     "guided_tests": 8,
+     "guided_generation_s": 0.1155749670001569
+    },
+    {
+     "seed": 3,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 9,
+     "guided_tests": 9,
+     "guided_generation_s": 0.11790349700004299
+    },
+    {
+     "seed": 4,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 12,
+     "guided_tests": 8,
+     "guided_generation_s": 0.12406303500006288
+    },
+    {
+     "seed": 5,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 10,
+     "guided_tests": 8,
+     "guided_generation_s": 0.13104674399983196
+    },
+    {
+     "seed": 6,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 12,
+     "guided_tests": 9,
+     "guided_generation_s": 0.11991246299999148
+    },
+    {
+     "seed": 7,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 20,
+     "guided_tests": 9,
+     "guided_generation_s": 0.11993234700003086
+    },
+    {
+     "seed": 8,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 8,
+     "guided_tests": 9,
+     "guided_generation_s": 0.12570086000005176
+    },
+    {
+     "seed": 9,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 8,
+     "guided_tests": 9,
+     "guided_generation_s": 0.12075302099992768
+    },
+    {
+     "seed": 10,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 10,
+     "guided_tests": 7,
+     "guided_generation_s": 0.114336215999856
+    },
+    {
+     "seed": 11,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 8,
+     "guided_tests": 8,
+     "guided_generation_s": 0.11215125700005046
+    },
+    {
+     "seed": 12,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 15,
+     "guided_tests": 8,
+     "guided_generation_s": 0.11796903799995562
+    },
+    {
+     "seed": 13,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 11,
+     "guided_tests": 8,
+     "guided_generation_s": 0.112813603999939
+    },
+    {
+     "seed": 14,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 14,
+     "guided_tests": 9,
+     "guided_generation_s": 0.11404436900011206
+    },
+    {
+     "seed": 15,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 14,
+     "guided_tests": 8,
+     "guided_generation_s": 0.11091954399989845
+    },
+    {
+     "seed": 16,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 10,
+     "guided_tests": 9,
+     "guided_generation_s": 0.11858523399996557
+    },
+    {
+     "seed": 17,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 10,
+     "guided_tests": 9,
+     "guided_generation_s": 0.12695679400007975
+    },
+    {
+     "seed": 18,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 17,
+     "guided_tests": 9,
+     "guided_generation_s": 0.13493666799990933
+    },
+    {
+     "seed": 19,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 11,
+     "guided_tests": 8,
+     "guided_generation_s": 0.114954938999972
+    },
+    {
+     "seed": 20,
+     "goal_bins": 69,
+     "base_bins": 69,
+     "guided_bins": 69,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 10,
+     "guided_tests": 9,
+     "guided_generation_s": 0.11486675800006196
+    }
+   ],
+   "curve_seed1": {
+    "baseline": [
+     23,
+     29,
+     37,
+     47,
+     48,
+     62,
+     67,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69,
+     69
+    ],
+    "guided": [
+     23,
+     29,
+     37,
+     47,
+     48,
+     62,
+     67,
+     69
+    ]
+   }
+  },
+  "pulse_arbiter": {
+   "per_seed": [
+    {
+     "seed": 1,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 162,
+     "guided_tests": 23,
+     "guided_generation_s": 0.22108088599998155
+    },
+    {
+     "seed": 2,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 41,
+     "guided_tests": 19,
+     "guided_generation_s": 0.1727509149998241
+    },
+    {
+     "seed": 3,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 44,
+     "guided_tests": 21,
+     "guided_generation_s": 0.22302297199985333
+    },
+    {
+     "seed": 4,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 36,
+     "guided_tests": 22,
+     "guided_generation_s": 0.24764831400011644
+    },
+    {
+     "seed": 5,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 45,
+     "guided_tests": 23,
+     "guided_generation_s": 0.21774380500005464
+    },
+    {
+     "seed": 6,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 203,
+     "guided_tests": 21,
+     "guided_generation_s": 0.23277172100006283
+    },
+    {
+     "seed": 7,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 96,
+     "guided_tests": 20,
+     "guided_generation_s": 0.19494717799989303
+    },
+    {
+     "seed": 8,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 74,
+     "guided_tests": 21,
+     "guided_generation_s": 0.19221942099989064
+    },
+    {
+     "seed": 9,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 72,
+     "guided_tests": 23,
+     "guided_generation_s": 0.23255292599992572
+    },
+    {
+     "seed": 10,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 112,
+     "guided_tests": 24,
+     "guided_generation_s": 0.21386382599985154
+    },
+    {
+     "seed": 11,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 106,
+     "guided_tests": 22,
+     "guided_generation_s": 0.1966760279999562
+    },
+    {
+     "seed": 12,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 63,
+     "guided_tests": 22,
+     "guided_generation_s": 0.2061808139999357
+    },
+    {
+     "seed": 13,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 56,
+     "guided_tests": 22,
+     "guided_generation_s": 0.2890221749999
+    },
+    {
+     "seed": 14,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 41,
+     "guided_tests": 22,
+     "guided_generation_s": 0.23911757699988812
+    },
+    {
+     "seed": 15,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 68,
+     "guided_tests": 23,
+     "guided_generation_s": 0.2287702870000885
+    },
+    {
+     "seed": 16,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 60,
+     "guided_tests": 21,
+     "guided_generation_s": 0.2201165439998931
+    },
+    {
+     "seed": 17,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 81,
+     "guided_tests": 22,
+     "guided_generation_s": 0.17483384100000876
+    },
+    {
+     "seed": 18,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 67,
+     "guided_tests": 22,
+     "guided_generation_s": 0.18891959999996288
+    },
+    {
+     "seed": 19,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 105,
+     "guided_tests": 22,
+     "guided_generation_s": 0.20927099300001828
+    },
+    {
+     "seed": 20,
+     "goal_bins": 175,
+     "base_bins": 175,
+     "guided_bins": 175,
+     "only_base": [],
+     "only_guided": [],
+     "base_tests": 78,
+     "guided_tests": 21,
+     "guided_generation_s": 0.2100047409999206
+    }
+   ],
+   "curve_seed1": {
+    "baseline": [
+     13,
+     18,
+     37,
+     40,
+     45,
+     79,
+     111,
+     120,
+     135,
+     138,
+     143,
+     147,
+     149,
+     150,
+     152,
+     154,
+     156,
+     158,
+     159,
+     161,
+     161,
+     164,
+     164,
+     164,
+     165,
+     166,
+     166,
+     166,
+     168,
+     168,
+     169,
+     169,
+     169,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     171,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     172,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     173,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     174,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175
+    ],
+    "guided": [
+     13,
+     18,
+     37,
+     40,
+     45,
+     86,
+     111,
+     121,
+     130,
+     137,
+     146,
+     152,
+     157,
+     160,
+     163,
+     165,
+     167,
+     169,
+     171,
+     172,
+     173,
+     174,
+     175
+    ]
+   }
+  }
+ },
+ "closure": {
+  "pulse_pipeline": [
+   {
+    "seed": 1,
+    "base_s": 0.0015505320000102074,
+    "guided_sim_s": 0.001262574000065797,
+    "guided_gen_s": 0.04823501399982888
+   },
+   {
+    "seed": 2,
+    "base_s": 0.001260327999943911,
+    "guided_sim_s": 0.0009698659998775838,
+    "guided_gen_s": 0.11816280299990467
+   },
+   {
+    "seed": 3,
+    "base_s": 0.0016254719998869405,
+    "guided_sim_s": 0.001188844999887806,
+    "guided_gen_s": 0.06880799900000056
+   },
+   {
+    "seed": 4,
+    "base_s": 0.0016934749999109044,
+    "guided_sim_s": 0.0012309510000250157,
+    "guided_gen_s": 0.034724079999932655
+   },
+   {
+    "seed": 5,
+    "base_s": 0.0013717870001528354,
+    "guided_sim_s": 0.001085770000145203,
+    "guided_gen_s": 0.03980640500003574
+   }
+  ],
+  "pulse_fifo": [
+   {
+    "seed": 1,
+    "base_s": 0.001800679000098171,
+    "guided_sim_s": 0.0014165049999519397,
+    "guided_gen_s": 0.0054674100001648185
+   },
+   {
+    "seed": 2,
+    "base_s": 0.0018396529999336053,
+    "guided_sim_s": 0.001424289999931716,
+    "guided_gen_s": 0.005296223999948779
+   },
+   {
+    "seed": 3,
+    "base_s": 0.0018623429998569918,
+    "guided_sim_s": 0.0014789310000651312,
+    "guided_gen_s": 0.00890234700000292
+   },
+   {
+    "seed": 4,
+    "base_s": 0.0018486339999981283,
+    "guided_sim_s": 0.0014041659999293188,
+    "guided_gen_s": 0.006701875000089785
+   },
+   {
+    "seed": 5,
+    "base_s": 0.0018575789999886183,
+    "guided_sim_s": 0.0014432290001877845,
+    "guided_gen_s": 0.0070680250000805245
+   }
+  ],
+  "pulse_arbiter": [
+   {
+    "seed": 1,
+    "base_s": 0.0015829920000669517,
+    "guided_sim_s": 0.001181676999976844,
+    "guided_gen_s": 0.056772875999968164
+   },
+   {
+    "seed": 2,
+    "base_s": 0.0015215710000120453,
+    "guided_sim_s": 0.0011989639999683277,
+    "guided_gen_s": 0.0502420110001367
+   },
+   {
+    "seed": 3,
+    "base_s": 0.0016805770001155906,
+    "guided_sim_s": 0.0013715469999624474,
+    "guided_gen_s": 0.08075389500004349
+   },
+   {
+    "seed": 4,
+    "base_s": 0.0015909979999833013,
+    "guided_sim_s": 0.0012086960000488034,
+    "guided_gen_s": 0.0616315150000446
+   },
+   {
+    "seed": 5,
+    "base_s": 0.0015815429999292974,
+    "guided_sim_s": 0.0011676970000280562,
+    "guided_gen_s": 0.07661531799999466
+   }
+  ]
+ },
+ "regression": {
+  "pulse_pipeline": {
+   "baseline": {
+    "wall_s": 0.7152153129998169,
+    "check_and_sim_s": 0.28066947100001016,
+    "tests": 205,
+    "ticks": 11480,
+    "gen_s": 0.0
+   },
+   "pulseguard": {
+    "wall_s": 0.5853581899998517,
+    "check_and_sim_s": 0.08275155900014397,
+    "tests": 26,
+    "ticks": 1456,
+    "gen_s": 0.04661138200003734
+   }
+  },
+  "pulse_fifo": {
+   "baseline": {
+    "wall_s": 0.7463543329999993,
+    "check_and_sim_s": 0.3209887759999219,
+    "tests": 205,
+    "ticks": 11480,
+    "gen_s": 0.0
+   },
+   "pulseguard": {
+    "wall_s": 0.51689018199977,
+    "check_and_sim_s": 0.030031215999997585,
+    "tests": 8,
+    "ticks": 448,
+    "gen_s": 0.015429080999865619
+   }
+  },
+  "pulse_arbiter": {
+   "baseline": {
+    "wall_s": 0.795014232000085,
+    "check_and_sim_s": 0.2967258659998606,
+    "tests": 205,
+    "ticks": 11480,
+    "gen_s": 0.0
+   },
+   "pulseguard": {
+    "wall_s": 0.6888710319999518,
+    "check_and_sim_s": 0.13111191599978156,
+    "tests": 23,
+    "ticks": 1288,
+    "gen_s": 0.09156593800003066
+   }
+  }
+ },
+ "mutants": [
+  {
+   "id": "P01",
+   "class": "timing",
+   "design": "pulse_pipeline",
+   "original": "cool <= 3'(MIN_SEP - 1)",
+   "mutated": "cool <= 3'(MIN_SEP - 2)",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    }
+   },
+   "minimized": {
+    "kind": "MISSING",
+    "pulses_before": 20,
+    "pulses_after": 2,
+    "ticks_before": 56,
+    "ticks_after": 19,
+    "replays": 44,
+    "reproduced": true,
+    "seconds": 0.0358851449998383,
+    "stim": [
+     {
+      "in": [
+       2,
+       2
+      ]
+     },
+     {},
+     {
+      "in": [
+       3,
+       2
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "P02",
+   "class": "timing",
+   "design": "pulse_pipeline",
+   "original": "cool <= 3'(MIN_SEP - 1)",
+   "mutated": "cool <= 3'(MIN_SEP)",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    }
+   },
+   "minimized": {
+    "kind": "SPURIOUS",
+    "pulses_before": 14,
+    "pulses_after": 2,
+    "ticks_before": 56,
+    "ticks_after": 20,
+    "replays": 42,
+    "reproduced": true,
+    "seconds": 0.046327656000130446,
+    "stim": [
+     {
+      "in": [
+       12,
+       1
+      ]
+     },
+     {},
+     {},
+     {
+      "in": [
+       13,
+       1
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "P03",
+   "class": "timing",
+   "design": "pulse_pipeline",
+   "original": "assign out_p   = v[N-1];\n    assign out_id  = id[N-1];\n    assign out_dst = dst[N-1];",
+   "mutated": "assign out_p   = v[N-2];\n    assign out_id  = id[N-2];\n    assign out_dst = dst[N-2];",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 1,
+     "baseline_equal_budget": null
+    },
+    "2": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 1,
+     "baseline_equal_budget": null
+    },
+    "3": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 1,
+     "baseline_equal_budget": null
+    },
+    "4": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 1,
+     "baseline_equal_budget": null
+    },
+    "5": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": null,
+     "pulseguard": 1,
+     "baseline_equal_budget": null
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 1,
+    "pulses_after": 1,
+    "ticks_before": 56,
+    "ticks_after": 17,
+    "replays": 39,
+    "reproduced": true,
+    "seconds": 0.02928092000001925,
+    "stim": [
+     {
+      "in": [
+       0,
+       0
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "P04",
+   "class": "timing",
+   "design": "pulse_pipeline",
+   "original": "else if (cool != 3'd0) cool",
+   "mutated": "else if (cool != 3'd0 && v[1] == 1'b0) cool",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    }
+   },
+   "minimized": {
+    "kind": "SPURIOUS",
+    "pulses_before": 14,
+    "pulses_after": 2,
+    "ticks_before": 56,
+    "ticks_after": 20,
+    "replays": 42,
+    "reproduced": true,
+    "seconds": 0.0477662009998312,
+    "stim": [
+     {
+      "in": [
+       12,
+       1
+      ]
+     },
+     {},
+     {},
+     {
+      "in": [
+       13,
+       1
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "P05",
+   "class": "remove_pulse",
+   "design": "pulse_pipeline",
+   "original": "v[i]   <= v[i-1];",
+   "mutated": "v[i]   <= v[i-1] && !(i == 3 && v[1] == 1'b0 && v[5]);",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    }
+   },
+   "minimized": {
+    "kind": "MISSING",
+    "pulses_before": 14,
+    "pulses_after": 2,
+    "ticks_before": 56,
+    "ticks_after": 20,
+    "replays": 42,
+    "reproduced": true,
+    "seconds": 0.047591795000016646,
+    "stim": [
+     {
+      "in": [
+       12,
+       1
+      ]
+     },
+     {},
+     {},
+     {
+      "in": [
+       13,
+       1
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "P06",
+   "class": "remove_pulse",
+   "design": "pulse_pipeline",
+   "original": "rej_p <= in_p && !accept;",
+   "mutated": "rej_p <= in_p && !accept && !rej_p;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "2": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "3": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "4": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "5": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 40,
+    "pulses_after": 5,
+    "ticks_before": 56,
+    "ticks_after": 21,
+    "replays": 45,
+    "reproduced": true,
+    "seconds": 0.05435927400003493,
+    "stim": [
+     {
+      "in": [
+       3,
+       3
+      ]
+     },
+     {
+      "in": [
+       4,
+       3
+      ]
+     },
+     {
+      "in": [
+       5,
+       3
+      ]
+     },
+     {
+      "in": [
+       6,
+       3
+      ]
+     },
+     {
+      "in": [
+       7,
+       3
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "P07",
+   "class": "duplicate_pulse",
+   "design": "pulse_pipeline",
+   "original": "v[0]   <= accept;",
+   "mutated": "v[0]   <= accept || (v[0] && cool == 3'd2 && !in_p);",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    }
+   },
+   "minimized": {
+    "kind": "DUPLICATE",
+    "pulses_before": 1,
+    "pulses_after": 1,
+    "ticks_before": 56,
+    "ticks_after": 17,
+    "replays": 39,
+    "reproduced": true,
+    "seconds": 0.036697932999913974,
+    "stim": [
+     {
+      "in": [
+       0,
+       0
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "P08",
+   "class": "duplicate_pulse",
+   "design": "pulse_pipeline",
+   "original": "rej_p <= in_p && !accept;",
+   "mutated": "rej_p <= (in_p && !accept) || (rej_p && cool != 3'd0);",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    },
+    "2": {
+     "baseline": 7,
+     "baseline_stim+pulse_checker": 7,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 7
+    },
+    "3": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    },
+    "4": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    },
+    "5": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 17,
+    "pulses_after": 4,
+    "ticks_before": 56,
+    "ticks_after": 21,
+    "replays": 54,
+    "reproduced": true,
+    "seconds": 0.08138726599986512,
+    "stim": [
+     {
+      "in": [
+       4,
+       3
+      ]
+     },
+     {
+      "in": [
+       5,
+       2
+      ]
+     },
+     {},
+     {
+      "in": [
+       14,
+       2
+      ]
+     },
+     {
+      "in": [
+       15,
+       0
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "P09",
+   "class": "corrupt_dest",
+   "design": "pulse_pipeline",
+   "original": "dst[i] <= dst[i-1];",
+   "mutated": "dst[i] <= (i == 2 && v[5]) ? (dst[i-1] ^ 2'b01) : dst[i-1];",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    }
+   },
+   "minimized": {
+    "kind": "PROPAGATION",
+    "pulses_before": 20,
+    "pulses_after": 2,
+    "ticks_before": 56,
+    "ticks_after": 21,
+    "replays": 43,
+    "reproduced": true,
+    "seconds": 0.07615891299997202,
+    "stim": [
+     {
+      "in": [
+       1,
+       2
+      ]
+     },
+     {},
+     {},
+     {},
+     {
+      "in": [
+       3,
+       2
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "P10",
+   "class": "corrupt_dest",
+   "design": "pulse_pipeline",
+   "original": "id[i]  <= id[i-1];",
+   "mutated": "id[i]  <= (i == 4 && v[1]) ? id[i] : id[i-1];",
+   "equivalence": "equivalent",
+   "formal_detects": false,
+   "runs": {
+    "1": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "2": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "3": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "4": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "5": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    }
+   },
+   "minimized": null
+  },
+  {
+   "id": "P11",
+   "class": "timing",
+   "design": "pulse_pipeline",
+   "original": "if (accept)            cool",
+   "mutated": "if (in_p)              cool",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 20,
+    "pulses_after": 4,
+    "ticks_before": 56,
+    "ticks_after": 21,
+    "replays": 47,
+    "reproduced": true,
+    "seconds": 0.05765308600007302,
+    "stim": [
+     {
+      "in": [
+       15,
+       2
+      ]
+     },
+     {
+      "in": [
+       0,
+       2
+      ]
+     },
+     {},
+     {
+      "in": [
+       1,
+       2
+      ]
+     },
+     {
+      "in": [
+       2,
+       2
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "P12",
+   "class": "swap_order",
+   "design": "pulse_pipeline",
+   "original": "assign out_id  = id[N-1];",
+   "mutated": "assign out_id  = (v[N-1] && v[N-4]) ? id[N-4] : id[N-1];",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 14,
+    "pulses_after": 2,
+    "ticks_before": 56,
+    "ticks_after": 20,
+    "replays": 42,
+    "reproduced": true,
+    "seconds": 0.04880667399993399,
+    "stim": [
+     {
+      "in": [
+       12,
+       1
+      ]
+     },
+     {},
+     {},
+     {
+      "in": [
+       13,
+       1
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "P13",
+   "class": "remove_pulse",
+   "design": "pulse_pipeline",
+   "original": "assign accept = in_p && (cool == 3'd0);",
+   "mutated": "assign accept = in_p && (cool == 3'd0) && !(v[2] && v[5]);",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    }
+   },
+   "minimized": {
+    "kind": "SPURIOUS",
+    "pulses_before": 14,
+    "pulses_after": 3,
+    "ticks_before": 56,
+    "ticks_after": 23,
+    "replays": 42,
+    "reproduced": true,
+    "seconds": 0.04951434800000243,
+    "stim": [
+     {
+      "in": [
+       11,
+       1
+      ]
+     },
+     {},
+     {},
+     {
+      "in": [
+       12,
+       1
+      ]
+     },
+     {},
+     {},
+     {
+      "in": [
+       13,
+       1
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "F01",
+   "class": "timing",
+   "design": "pulse_fifo",
+   "original": "out_p <= do_pop;",
+   "mutated": "out_p <= out_p ? 1'b0 : do_pop;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    }
+   },
+   "minimized": {
+    "kind": "MISSING",
+    "pulses_before": 8,
+    "pulses_after": 4,
+    "ticks_before": 56,
+    "ticks_after": 20,
+    "replays": 46,
+    "reproduced": true,
+    "seconds": 0.06122832699998071,
+    "stim": [
+     {
+      "push": 2
+     },
+     {
+      "push": 3
+     },
+     {
+      "pop": 1
+     },
+     {
+      "pop": 1
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "F02",
+   "class": "remove_pulse",
+   "design": "pulse_fifo",
+   "original": "assign do_push = push_p && ((count != 3'(DEPTH)) || do_pop);",
+   "mutated": "assign do_push = push_p && (count != 3'(DEPTH));",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    }
+   },
+   "minimized": {
+    "kind": "SPURIOUS",
+    "pulses_before": 16,
+    "pulses_after": 6,
+    "ticks_before": 56,
+    "ticks_after": 21,
+    "replays": 50,
+    "reproduced": true,
+    "seconds": 0.0603077849998499,
+    "stim": [
+     {
+      "push": 0
+     },
+     {
+      "push": 1
+     },
+     {
+      "push": 2
+     },
+     {
+      "push": 3
+     },
+     {
+      "push": 5,
+      "pop": 1
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "F03",
+   "class": "remove_pulse",
+   "design": "pulse_fifo",
+   "original": "ovf_p <= push_p && !do_push;",
+   "mutated": "ovf_p <= push_p && !do_push && !ovf_p;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    }
+   },
+   "minimized": {
+    "kind": "MISSING",
+    "pulses_before": 12,
+    "pulses_after": 6,
+    "ticks_before": 56,
+    "ticks_after": 22,
+    "replays": 44,
+    "reproduced": true,
+    "seconds": 0.07984711099993547,
+    "stim": [
+     {
+      "push": 0
+     },
+     {
+      "push": 1
+     },
+     {
+      "push": 2
+     },
+     {
+      "push": 3
+     },
+     {
+      "push": 4
+     },
+     {
+      "push": 5
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "F04",
+   "class": "duplicate_pulse",
+   "design": "pulse_fifo",
+   "original": "rptr     <= rptr + 1'b1;",
+   "mutated": "rptr     <= (count == 3'(DEPTH) && push_p) ? rptr : rptr + 1'b1;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 16,
+    "pulses_after": 10,
+    "ticks_before": 56,
+    "ticks_after": 25,
+    "replays": 89,
+    "reproduced": true,
+    "seconds": 0.134315775999994,
+    "stim": [
+     {
+      "push": 0
+     },
+     {
+      "push": 1
+     },
+     {
+      "push": 2
+     },
+     {
+      "push": 3
+     },
+     {
+      "push": 5,
+      "pop": 1
+     },
+     {
+      "pop": 1
+     },
+     {
+      "pop": 1
+     },
+     {
+      "pop": 1
+     },
+     {
+      "pop": 1
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "F05",
+   "class": "duplicate_pulse",
+   "design": "pulse_fifo",
+   "original": "unf_p <= pop_p && !do_pop;",
+   "mutated": "unf_p <= (pop_p && !do_pop) || (unf_p && !push_p && count == 3'd0);",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    }
+   },
+   "minimized": {
+    "kind": "DUPLICATE",
+    "pulses_before": 12,
+    "pulses_after": 1,
+    "ticks_before": 56,
+    "ticks_after": 17,
+    "replays": 43,
+    "reproduced": true,
+    "seconds": 0.04018244799999593,
+    "stim": [
+     {
+      "pop": 1
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "F06",
+   "class": "swap_order",
+   "design": "pulse_fifo",
+   "original": "out_data <= mem[rptr];",
+   "mutated": "out_data <= (count == 3'(DEPTH)) ? mem[rptr + 1'b1] : mem[rptr];",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "2": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "3": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "4": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    },
+    "5": {
+     "baseline": 1,
+     "baseline_stim+pulse_checker": 1,
+     "guided_stim+functional_checker": 1,
+     "pulseguard": 1,
+     "baseline_equal_budget": 1
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 8,
+    "pulses_after": 6,
+    "ticks_before": 56,
+    "ticks_after": 22,
+    "replays": 47,
+    "reproduced": true,
+    "seconds": 0.05182202400010283,
+    "stim": [
+     {
+      "push": 0
+     },
+     {
+      "push": 1
+     },
+     {
+      "push": 2
+     },
+     {
+      "push": 3
+     },
+     {
+      "pop": 1
+     },
+     {
+      "pop": 1
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "F07",
+   "class": "swap_order",
+   "design": "pulse_fifo",
+   "original": "wptr      <= wptr + 1'b1;",
+   "mutated": "wptr      <= (do_pop && count == 3'd3) ? wptr : wptr + 1'b1;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    },
+    "2": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 7,
+     "pulseguard": 7,
+     "baseline_equal_budget": 6
+    },
+    "3": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 7,
+     "pulseguard": 7,
+     "baseline_equal_budget": 6
+    },
+    "4": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    },
+    "5": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 33,
+    "pulses_after": 10,
+    "ticks_before": 56,
+    "ticks_after": 25,
+    "replays": 82,
+    "reproduced": true,
+    "seconds": 0.16769465600009426,
+    "stim": [
+     {
+      "push": 0
+     },
+     {
+      "push": 1
+     },
+     {
+      "push": 4
+     },
+     {
+      "push": 5,
+      "pop": 1
+     },
+     {
+      "push": 6
+     },
+     {
+      "pop": 1
+     },
+     {
+      "pop": 1
+     },
+     {
+      "pop": 1
+     },
+     {
+      "pop": 1
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "F08",
+   "class": "corrupt_dest",
+   "design": "pulse_fifo",
+   "original": "mem[wptr] <= push_data;",
+   "mutated": "mem[wptr] <= (do_pop && count == 3'd2) ? (push_data ^ 4'h1) : push_data;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    },
+    "2": {
+     "baseline": 9,
+     "baseline_stim+pulse_checker": 9,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": null
+    },
+    "3": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    },
+    "4": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    },
+    "5": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    }
+   },
+   "minimized": {
+    "kind": "PROPAGATION",
+    "pulses_before": 33,
+    "pulses_after": 6,
+    "ticks_before": 56,
+    "ticks_after": 21,
+    "replays": 79,
+    "reproduced": true,
+    "seconds": 0.13993580700002894,
+    "stim": [
+     {
+      "push": 0
+     },
+     {
+      "push": 1
+     },
+     {
+      "push": 3,
+      "pop": 1
+     },
+     {
+      "pop": 1
+     },
+     {
+      "pop": 1
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "F09",
+   "class": "remove_pulse",
+   "design": "pulse_fifo",
+   "original": "assign do_pop  = pop_p && (count != 3'd0);",
+   "mutated": "assign do_pop  = pop_p && (count != 3'd0) && !(push_p && count == 3'd1);",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    }
+   },
+   "minimized": {
+    "kind": "DUPLICATE",
+    "pulses_before": 80,
+    "pulses_after": 4,
+    "ticks_before": 56,
+    "ticks_after": 18,
+    "replays": 49,
+    "reproduced": true,
+    "seconds": 0.06812624000008327,
+    "stim": [
+     {
+      "push": 6,
+      "pop": 1
+     },
+     {
+      "push": 7,
+      "pop": 1
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "F10",
+   "class": "corrupt_dest",
+   "design": "pulse_fifo",
+   "original": "count <= count + 3'(do_push) - 3'(do_pop);",
+   "mutated": "count <= (do_push && do_pop && count == 3'd2) ? 3'd3 : count + 3'(do_push) - 3'(do_pop);",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    },
+    "2": {
+     "baseline": 9,
+     "baseline_stim+pulse_checker": 9,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": null
+    },
+    "3": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    },
+    "4": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    },
+    "5": {
+     "baseline": 6,
+     "baseline_stim+pulse_checker": 6,
+     "guided_stim+functional_checker": 6,
+     "pulseguard": 6,
+     "baseline_equal_budget": 6
+    }
+   },
+   "minimized": {
+    "kind": "STATE",
+    "pulses_before": 33,
+    "pulses_after": 4,
+    "ticks_before": 56,
+    "ticks_after": 19,
+    "replays": 56,
+    "reproduced": true,
+    "seconds": 0.08989669299990055,
+    "stim": [
+     {
+      "push": 0
+     },
+     {
+      "push": 1
+     },
+     {
+      "push": 3,
+      "pop": 1
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "F11",
+   "class": "timing",
+   "design": "pulse_fifo",
+   "original": "unf_p <= pop_p && !do_pop;",
+   "mutated": "unf_p <= pop_p && (count == 3'd0) && !push_p;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    }
+   },
+   "minimized": {
+    "kind": "MISSING",
+    "pulses_before": 80,
+    "pulses_after": 2,
+    "ticks_before": 56,
+    "ticks_after": 17,
+    "replays": 47,
+    "reproduced": true,
+    "seconds": 0.06359586600001421,
+    "stim": [
+     {
+      "push": 7,
+      "pop": 1
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "A01",
+   "class": "arbitration",
+   "design": "pulse_arbiter",
+   "original": "ptr  <= winner + 2'd1;",
+   "mutated": "ptr  <= winner;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 160,
+    "pulses_after": 3,
+    "ticks_before": 56,
+    "ticks_after": 18,
+    "replays": 48,
+    "reproduced": true,
+    "seconds": 0.05713572500008013,
+    "stim": [
+     {
+      "req": [
+       3
+      ]
+     },
+     {
+      "req": [
+       0,
+       3
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "A02",
+   "class": "arbitration",
+   "design": "pulse_arbiter",
+   "original": "ptr  <= winner + 2'd1;",
+   "mutated": "ptr  <= winner + 2'd2;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 4,
+    "pulses_after": 3,
+    "ticks_before": 56,
+    "ticks_after": 17,
+    "replays": 44,
+    "reproduced": true,
+    "seconds": 0.06241990400008035,
+    "stim": [
+     {
+      "req": [
+       1,
+       2,
+       3
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "A03",
+   "class": "arbitration",
+   "design": "pulse_arbiter",
+   "original": "ptr  <= winner + 2'd1;",
+   "mutated": "ptr  <= (pending == 4'b1111) ? winner + 2'd2 : winner + 2'd1;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "2": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "3": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "4": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    },
+    "5": {
+     "baseline": 2,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 2,
+     "pulseguard": 2,
+     "baseline_equal_budget": 2
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 4,
+    "pulses_after": 4,
+    "ticks_before": 56,
+    "ticks_after": 17,
+    "replays": 45,
+    "reproduced": true,
+    "seconds": 0.12720795999985057,
+    "stim": [
+     {
+      "req": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "A04",
+   "class": "timing",
+   "design": "pulse_arbiter",
+   "original": "cool <= 3'(GAP - 1);",
+   "mutated": "cool <= 3'(GAP);",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 2,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 2,
+     "baseline_equal_budget": 3
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 4,
+    "pulses_after": 2,
+    "ticks_before": 56,
+    "ticks_after": 17,
+    "replays": 42,
+    "reproduced": true,
+    "seconds": 0.0697237080000832,
+    "stim": [
+     {
+      "req": [
+       2,
+       3
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "A05",
+   "class": "timing",
+   "design": "pulse_arbiter",
+   "original": "cool <= 3'(GAP - 1);",
+   "mutated": "cool <= (pending == sel) ? 3'd0 : 3'(GAP - 1);",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "2": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "3": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "4": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    },
+    "5": {
+     "baseline": 4,
+     "baseline_stim+pulse_checker": 4,
+     "guided_stim+functional_checker": 4,
+     "pulseguard": 4,
+     "baseline_equal_budget": 4
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 8,
+    "pulses_after": 2,
+    "ticks_before": 56,
+    "ticks_after": 18,
+    "replays": 42,
+    "reproduced": true,
+    "seconds": 0.043775279000101364,
+    "stim": [
+     {
+      "req": [
+       0
+      ]
+     },
+     {
+      "req": [
+       0
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "A06",
+   "class": "remove_pulse",
+   "design": "pulse_arbiter",
+   "original": "pending <= (pending & ~sel) | req_p;",
+   "mutated": "pending <= (pending | req_p) & ~sel;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    }
+   },
+   "minimized": {
+    "kind": "ORDER",
+    "pulses_before": 160,
+    "pulses_after": 5,
+    "ticks_before": 56,
+    "ticks_after": 19,
+    "replays": 57,
+    "reproduced": true,
+    "seconds": 0.10212685599981342,
+    "stim": [
+     {
+      "req": [
+       2
+      ]
+     },
+     {
+      "req": [
+       2,
+       3
+      ]
+     },
+     {
+      "req": [
+       2,
+       3
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "A07",
+   "class": "duplicate_pulse",
+   "design": "pulse_arbiter",
+   "original": "pending <= (pending & ~sel) | req_p;",
+   "mutated": "pending <= (pending & ~(sel & ~{sel[2:0], 1'b0})) | req_p | (sel & {4{req_p == 4'b1111}});",
+   "equivalence": "equivalent",
+   "formal_detects": false,
+   "runs": {
+    "1": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "2": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "3": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "4": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "5": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    }
+   },
+   "minimized": null
+  },
+  {
+   "id": "A08",
+   "class": "remove_pulse",
+   "design": "pulse_arbiter",
+   "original": "drop_p  <= req_p & pending & ~sel;",
+   "mutated": "drop_p  <= req_p & pending & ~sel & ~drop_p;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "2": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "3": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "4": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    },
+    "5": {
+     "baseline": 3,
+     "baseline_stim+pulse_checker": 3,
+     "guided_stim+functional_checker": 3,
+     "pulseguard": 3,
+     "baseline_equal_budget": 3
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 160,
+    "pulses_after": 6,
+    "ticks_before": 56,
+    "ticks_after": 20,
+    "replays": 81,
+    "reproduced": true,
+    "seconds": 0.13994478199992955,
+    "stim": [
+     {
+      "req": [
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "req": [
+       3
+      ]
+     },
+     {
+      "req": [
+       3
+      ]
+     },
+     {
+      "req": [
+       3
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "A09",
+   "class": "corrupt_dest",
+   "design": "pulse_arbiter",
+   "original": "gnt_p   <= sel;",
+   "mutated": "gnt_p   <= (pending == 4'b1010) ? {sel[2:0], sel[3]} : sel;",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "2": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "3": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "4": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "5": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    }
+   },
+   "minimized": {
+    "kind": "PROPAGATION",
+    "pulses_before": 20,
+    "pulses_after": 2,
+    "ticks_before": 56,
+    "ticks_after": 17,
+    "replays": 45,
+    "reproduced": true,
+    "seconds": 0.04947812199998225,
+    "stim": [
+     {
+      "req": [
+       1,
+       3
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "A10",
+   "class": "duplicate_pulse",
+   "design": "pulse_arbiter",
+   "original": "gnt_p   <= sel;",
+   "mutated": "gnt_p   <= sel | (gnt_p & {4{pending == 4'b0000 && req_p != 4'b0000}});",
+   "equivalence": "non_equivalent",
+   "formal_detects": true,
+   "runs": {
+    "1": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "2": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "3": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "4": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    },
+    "5": {
+     "baseline": 5,
+     "baseline_stim+pulse_checker": 5,
+     "guided_stim+functional_checker": 5,
+     "pulseguard": 5,
+     "baseline_equal_budget": 5
+    }
+   },
+   "minimized": {
+    "kind": "TIMING_WINDOW",
+    "pulses_before": 20,
+    "pulses_after": 3,
+    "ticks_before": 56,
+    "ticks_after": 21,
+    "replays": 47,
+    "reproduced": true,
+    "seconds": 0.05933111799981816,
+    "stim": [
+     {
+      "req": [
+       1,
+       3
+      ]
+     },
+     {},
+     {},
+     {},
+     {
+      "req": [
+       3
+      ]
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ],
+    "passes_on_golden": true
+   }
+  },
+  {
+   "id": "A11",
+   "class": "arbitration",
+   "design": "pulse_arbiter",
+   "original": "if (pending[2'(ptr + 2'(k))]) begin",
+   "mutated": "if (pending[2'(ptr + 2'(k))] && !(k == 3 && pending == 4'b1111)) begin",
+   "equivalence": "equivalent",
+   "formal_detects": false,
+   "runs": {
+    "1": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "2": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "3": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "4": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    },
+    "5": {
+     "baseline": null,
+     "baseline_stim+pulse_checker": null,
+     "guided_stim+functional_checker": null,
+     "pulseguard": null,
+     "baseline_equal_budget": null
+    }
+   },
+   "minimized": null
+  }
+ ],
+ "total_seconds": 198.06307768821716
+}

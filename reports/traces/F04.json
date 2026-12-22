@@ -1,0 +1,95 @@
+{
+ "design": "pulse_fifo",
+ "seed": null,
+ "violation": {
+  "kind": "TIMING_WINDOW",
+  "t": 5,
+  "port": "out"
+ },
+ "failing_interval": [
+  0,
+  5
+ ],
+ "input_events": [
+  [
+   0,
+   "push",
+   0
+  ],
+  [
+   1,
+   "push",
+   1
+  ],
+  [
+   2,
+   "push",
+   2
+  ],
+  [
+   3,
+   "push",
+   3
+  ],
+  [
+   4,
+   "push",
+   5
+  ],
+  [
+   4,
+   "pop",
+   1
+  ],
+  [
+   5,
+   "pop",
+   1
+  ],
+  [
+   6,
+   "pop",
+   1
+  ],
+  [
+   7,
+   "pop",
+   1
+  ],
+  [
+   8,
+   "pop",
+   1
+  ]
+ ],
+ "length": 25,
+ "observed": [
+  [
+   4,
+   "out",
+   0
+  ],
+  [
+   5,
+   "out",
+   5
+  ],
+  [
+   6,
+   "out",
+   1
+  ],
+  [
+   7,
+   "out",
+   2
+  ],
+  [
+   8,
+   "out",
+   3
+  ]
+ ],
+ "mutant": "F04",
+ "original_length": 56
+}

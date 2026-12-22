@@ -1,0 +1,20 @@
+name: verify
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: YosysHQ/setup-oss-cad-suite@v3
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5    # after the suite, so this python is first on PATH
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: make lint test formal
+      - run: python -m benchmarks.run --seeds 2 --cov-seeds 5 --reps 3 && python reports/make_report.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: reports/

@@ -1,0 +1,5 @@
+cocotb==2.1.0
+pytest==9.2.0
+matplotlib==3.11.2
+# Non-pip tools: OSS CAD Suite (Verilator, Yosys, SymbiYosys, Yices), tested with release 2026-12-21
+# https://github.com/YosysHQ/oss-cad-suite-build/releases

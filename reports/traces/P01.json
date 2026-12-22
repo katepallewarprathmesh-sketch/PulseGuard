@@ -1,0 +1,48 @@
+{
+ "design": "pulse_pipeline",
+ "seed": null,
+ "violation": {
+  "kind": "MISSING",
+  "t": 2,
+  "port": "rej"
+ },
+ "failing_interval": [
+  0,
+  2
+ ],
+ "input_events": [
+  [
+   0,
+   "in",
+   [
+    2,
+    2
+   ]
+  ],
+  [
+   2,
+   "in",
+   [
+    3,
+    2
+   ]
+  ]
+ ],
+ "length": 19,
+ "observed": [
+  [
+   5,
+   "out",
+   2,
+   2
+  ],
+  [
+   7,
+   "out",
+   3,
+   2
+  ]
+ ],
+ "mutant": "P01",
+ "original_length": 56
+}

@@ -1,0 +1,65 @@
+{
+ "design": "pulse_fifo",
+ "seed": 1000008,
+ "violation": {
+  "kind": "PROPAGATION",
+  "t": 4,
+  "port": "out"
+ },
+ "failing_interval": [
+  0,
+  4
+ ],
+ "input_events": [
+  [
+   0,
+   "push",
+   0
+  ],
+  [
+   1,
+   "push",
+   1
+  ],
+  [
+   2,
+   "push",
+   3
+  ],
+  [
+   2,
+   "pop",
+   1
+  ],
+  [
+   3,
+   "pop",
+   1
+  ],
+  [
+   4,
+   "pop",
+   1
+  ]
+ ],
+ "length": 21,
+ "observed": [
+  [
+   2,
+   "out",
+   0
+  ],
+  [
+   3,
+   "out",
+   1
+  ],
+  [
+   4,
+   "out",
+   2
+  ]
+ ],
+ "mutant": "F08",
+ "original_length": 56
+}

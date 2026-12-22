@@ -1,0 +1,44 @@
+{
+ "design": "pulse_arbiter",
+ "seed": null,
+ "violation": {
+  "kind": "TIMING_WINDOW",
+  "t": 3,
+  "port": "gnt"
+ },
+ "failing_interval": [
+  0,
+  3
+ ],
+ "input_events": [
+  [
+   0,
+   "req",
+   [
+    1,
+    2,
+    3
+   ]
+  ]
+ ],
+ "length": 17,
+ "observed": [
+  [
+   1,
+   "gnt",
+   1
+  ],
+  [
+   3,
+   "gnt",
+   3
+  ],
+  [
+   5,
+   "gnt",
+   2
+  ]
+ ],
+ "mutant": "A02",
+ "original_length": 56
+}

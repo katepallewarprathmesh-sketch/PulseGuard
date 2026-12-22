@@ -1,0 +1,34 @@
+{
+ "design": "pulse_pipeline",
+ "seed": null,
+ "violation": {
+  "kind": "TIMING_WINDOW",
+  "t": 4,
+  "port": "out"
+ },
+ "failing_interval": [
+  0,
+  4
+ ],
+ "input_events": [
+  [
+   0,
+   "in",
+   [
+    0,
+    0
+   ]
+  ]
+ ],
+ "length": 17,
+ "observed": [
+  [
+   4,
+   "out",
+   0,
+   0
+  ]
+ ],
+ "mutant": "P03",
+ "original_length": 56
+}

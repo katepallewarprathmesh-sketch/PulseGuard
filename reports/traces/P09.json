@@ -1,0 +1,48 @@
+{
+ "design": "pulse_pipeline",
+ "seed": null,
+ "violation": {
+  "kind": "PROPAGATION",
+  "t": 9,
+  "port": "out"
+ },
+ "failing_interval": [
+  1,
+  9
+ ],
+ "input_events": [
+  [
+   0,
+   "in",
+   [
+    1,
+    2
+   ]
+  ],
+  [
+   4,
+   "in",
+   [
+    3,
+    2
+   ]
+  ]
+ ],
+ "length": 21,
+ "observed": [
+  [
+   5,
+   "out",
+   1,
+   2
+  ],
+  [
+   9,
+   "out",
+   3,
+   3
+  ]
+ ],
+ "mutant": "P09",
+ "original_length": 56
+}

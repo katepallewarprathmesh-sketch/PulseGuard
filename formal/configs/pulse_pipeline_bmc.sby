@@ -1,0 +1,14 @@
+[options]
+mode bmc
+depth 30
+
+[engines]
+smtbmc yices
+
+[script]
+read_verilog -sv -formal -I. pulse_pipeline.sv
+prep -top pulse_pipeline
+
+[files]
+../../rtl/pulse_pipeline.sv
+../../formal/properties/pulse_pipeline_props.svh

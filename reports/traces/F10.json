@@ -1,0 +1,50 @@
+{
+ "design": "pulse_fifo",
+ "seed": 1000008,
+ "violation": {
+  "kind": "STATE",
+  "t": 2,
+  "got": {
+   "count": 3
+  },
+  "expected": {
+   "count": 2
+  }
+ },
+ "failing_interval": [
+  0,
+  2
+ ],
+ "input_events": [
+  [
+   0,
+   "push",
+   0
+  ],
+  [
+   1,
+   "push",
+   1
+  ],
+  [
+   2,
+   "push",
+   3
+  ],
+  [
+   2,
+   "pop",
+   1
+  ]
+ ],
+ "length": 19,
+ "observed": [
+  [
+   2,
+   "out",
+   0
+  ]
+ ],
+ "mutant": "F10",
+ "original_length": 56
+}

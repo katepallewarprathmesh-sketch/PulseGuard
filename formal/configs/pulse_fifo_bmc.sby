@@ -1,0 +1,14 @@
+[options]
+mode bmc
+depth 30
+
+[engines]
+smtbmc yices
+
+[script]
+read_verilog -sv -formal -I. pulse_fifo.sv
+prep -top pulse_fifo
+
+[files]
+../../rtl/pulse_fifo.sv
+../../formal/properties/pulse_fifo_props.svh

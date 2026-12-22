@@ -1,0 +1,75 @@
+{
+ "design": "pulse_arbiter",
+ "seed": null,
+ "violation": {
+  "kind": "TIMING_WINDOW",
+  "t": 2,
+  "port": "drop"
+ },
+ "failing_interval": [
+  0,
+  2
+ ],
+ "input_events": [
+  [
+   0,
+   "req",
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   1,
+   "req",
+   [
+    3
+   ]
+  ],
+  [
+   2,
+   "req",
+   [
+    3
+   ]
+  ],
+  [
+   3,
+   "req",
+   [
+    3
+   ]
+  ]
+ ],
+ "length": 20,
+ "observed": [
+  [
+   1,
+   "gnt",
+   1
+  ],
+  [
+   1,
+   "drop",
+   3
+  ],
+  [
+   3,
+   "gnt",
+   2
+  ],
+  [
+   3,
+   "drop",
+   3
+  ],
+  [
+   5,
+   "gnt",
+   3
+  ]
+ ],
+ "mutant": "A08",
+ "original_length": 56
+}
