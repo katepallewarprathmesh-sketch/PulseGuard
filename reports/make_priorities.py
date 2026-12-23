@@ -94,6 +94,15 @@ def main():
     rows.append(["**All**", len(M), len(scored(M))] + [f"**{detection(M, k):.1f}%**" for k, _ in WHO])
     out += [table(["Defect set", "Injected", "Scored"] + [w for _, w in WHO], rows)]
 
+    escaped = {k: 100 - detection(M, k) for k, _ in WHO}
+    out += ["### Missed defects", "",
+            "Share of scored defects each method lets through, and how many fewer PulseGuard full misses. This is "
+            "a relative measure. It does **not** meet the original target of +20 percentage points in detection, "
+            f"which is out of reach here: the functional baseline leaves only {escaped['A']:.1f} points to gain.", "",
+            table(["Method", "Missed", "PulseGuard full misses this many fewer"],
+                  [[w, f"{escaped[k]:.2f}%", "-" if k == "F" else f"{100 * (1 - escaped['F'] / escaped[k]):.0f}%"]
+                   for k, w in WHO])]
+
     held = [s for s in map(str, R["mutation_seeds"]) if s not in DEV]
     out += ["### Full length, by seed set", "",
             "The full-budget mode was added after seeing which defects seeds 1-3 missed. Seeds "

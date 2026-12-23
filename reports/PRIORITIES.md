@@ -57,6 +57,17 @@ Percentage of scored defects detected, mean of seeds [1, 2, 3, 4, 5, 6]. Defects
 | Interface faults (new) | 148 | 148 | 91.9% | 95.3% | 93.9% | 98.6% |
 | **All** | 525 | 515 | **94.4%** | **97.3%** | **96.6%** | **98.3%** |
 
+### Missed defects
+
+Share of scored defects each method lets through, and how many fewer PulseGuard full misses. This is a relative measure. It does **not** meet the original target of +20 percentage points in detection, which is out of reach here: the functional baseline leaves only 5.6 points to gain.
+
+| Method | Missed | PulseGuard full misses this many fewer |
+|---|---|---|
+| Functional | 5.63% | 69% |
+| Cycle-exact | 2.72% | 36% |
+| PulseGuard short | 3.43% | 49% |
+| PulseGuard full | 1.75% | - |
+
 ### Full length, by seed set
 
 The full-budget mode was added after seeing which defects seeds 1-3 missed. Seeds 4, 5, 6 were not looked at before it was frozen.
