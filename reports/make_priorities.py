@@ -98,10 +98,27 @@ def main():
     out += ["### Missed defects", "",
             "Share of scored defects each method lets through, and how many fewer PulseGuard full misses. This is "
             "a relative measure. It does **not** meet the original target of +20 percentage points in detection, "
-            f"which is out of reach here: the functional baseline leaves only {escaped['A']:.1f} points to gain.", "",
+            f"which is out of reach here: the functional baseline leaves only {escaped['A']:.1f} points to gain. "
+            "The functional and cycle-exact rows use random tests, so the differences come mainly from the tests "
+            "(see *Checker or tests?* below).", "",
             table(["Method", "Missed", "PulseGuard full misses this many fewer"],
                   [[w, f"{escaped[k]:.2f}%", "-" if k == "F" else f"{100 * (1 - escaped['F'] / escaped[k]):.0f}%"]
                    for k, w in WHO])]
+
+    used = scored(M)
+    pct = lambda hit: 100 * st.mean(sum(hit(m, s) for m in used) / len(used) for s in used[0]["runs"])
+    short = lambda m, s: 0 < m["runs"][s]["X"] <= R["short_tests"][m["design"]][s]
+    differ = sum((r["X"] > 0) != (r["F"] > 0) or short(m, s) != (r["B"] > 0)
+                 for m in used for s, r in m["runs"].items())
+    out += ["### Checker or tests?", "",
+            "The same two checkers on each set of tests. **PulseGuard's detection advantage comes from its test "
+            f"generator, not from the pulse monitor**: on identical tests the two disagree on {differ} of "
+            f"{len(used) * len(used[0]['runs'])} defect-seed pairs. The monitor's contribution is that it "
+            "names the kind of violation, which the trace minimizer uses.", "",
+            table(["Tests", "Cycle-exact / window scoreboard", "Pulse monitor"],
+                  [["Random (baseline)", f"{detection(M, 'C'):.2f}%", "not measured"],
+                   ["PulseGuard short", f"{pct(short):.2f}%", f"{detection(M, 'B'):.2f}%"],
+                   ["PulseGuard full", f"{detection(M, 'X'):.2f}%", f"{detection(M, 'F'):.2f}%"]])]
 
     held = [s for s in map(str, R["mutation_seeds"]) if s not in DEV]
     out += ["### Full length, by seed set", "",

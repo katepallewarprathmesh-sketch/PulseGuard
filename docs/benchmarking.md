@@ -48,6 +48,13 @@ All eight designs, three methods, one runner. Results: `reports/PRIORITIES.md`.
 * The optimizer's two parameters (`MAX_BATCH`, `PATIENCE`) were chosen on seeds 101-120. Reported seeds start at 1.
 * Closure time includes test generation. Timing runs are serial.
 
+**What produces the detection lead**
+* The test generator, not the pulse monitor. On identical tests, the cycle-exact (or window-aware) scoreboard
+  and the pulse monitor give the same verdict for every scored defect and seed.
+* The monitor adds diagnosis (it names the violation, which minimization uses), not detection.
+* The random baseline uses one fixed input density. A hand-tuned constrained-random environment with varied
+  densities would likely close much of the gap; that was not measured.
+
 **Two PulseGuard modes**
 * *Short*: the optimized suite. Fast, but with all their random tests the cycle-exact scoreboard detects more
   (97.3% against 96.6%).

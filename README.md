@@ -60,9 +60,10 @@ PulseGuard against a functional scoreboard and a **cycle-exact scoreboard** (tim
 
 | Measure | Result |
 |:--|:--|
-| 🎯 Defects caught, same number of clock ticks | **PulseGuard 98.3%** · cycle-exact 97.3% · functional 94.4% |
-| 🛡️ Fewer bugs slipping through (full suite) | **69% fewer** missed defects than a functional scoreboard, **36% fewer** than cycle-exact |
-| ⚡ Defects caught by PulseGuard's short suite | **96.6%**, where the baselines given the same short budget catch 94.7% and 91.0% |
+| 🎯 Defects caught, same number of clock ticks | **98.3%** with PulseGuard · 94.4% with a functional scoreboard on random tests |
+| 🛡️ Fewer bugs slipping through | **69% fewer** missed defects than that functional baseline |
+| 🧠 Smarter tests help other checkers too | A cycle-exact scoreboard rises from **97.3% to 98.3%** on PulseGuard's tests |
+| ⚡ Short suite | **96.6%**, while a cycle-exact scoreboard on random tests of the same length catches 94.7% |
 | ⏩ Time to reach the same coverage | **35%** of random testing, across all eight designs |
 | 🗄️ Hardest designs | FIFO closes in **62%** of the time, 16-way arbiter in **65%** (medians) |
 | 🧬 Defects injected | **525**, including 148 intermittent and state-dependent interface faults |

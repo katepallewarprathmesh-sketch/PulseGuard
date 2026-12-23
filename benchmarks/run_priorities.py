@@ -8,6 +8,7 @@
 --part measure  serial timing: coverage closure and full-suite runtime
 --part mutants  every existing defect set plus interface faults and FIFO/arbiter jitter (sharded)
 --part merge    shards -> reports/priorities.json and CSV files in reports/data/
+  X  checker swap: C's scoreboard on F's tests (separates what the tests add from what the monitor adds)
 Reported seeds start at 1; the optimizer was tuned on seeds 101-120 only. F was designed after the
 misses of seeds 1-3 were known, so seeds 4-6 are reported separately as held out.
 """
@@ -187,11 +188,13 @@ def _job(item):
         found = first(b["pulse"])
         short = suites["optimized"][0]
         full = found
+        tests = full_for(d, s, suites["baseline"][0], short)
+        swapped = first(sim.run({"x": tests}, [exact])["suites"]["x"]["first_failure"][exact])
         if not found:                 # F starts with B's tests, so only the fill is left to run
             fill = full_for(d, s, suites["baseline"][0], short)[len(short):]
             later = first(sim.run({"f": fill}, ["pulse"])["suites"]["f"]["first_failure"]["pulse"])
             full = len(short) + later if later else 0
-        row["runs"][str(s)] = {"A": first(a["functional"]), "C": first(a[exact]), "B": found, "F": full}
+        row["runs"][str(s)] = {"A": first(a["functional"]), "C": first(a[exact]), "B": found, "F": full, "X": swapped}
     return row
 
 
@@ -243,13 +246,19 @@ def equal_budget(seeds):
     return out
 
 
+def short_sizes(seeds):
+    """{design: {seed: tests in the short suite}}: an X index up to this is a short-suite detection."""
+    return {d: {str(s): len(optimized_suite(d, s)) for s in seeds} for d in ALL_DESIGNS}
+
+
 def export(res):
     write_csv("closure", res["closure"])
     write_csv("runtime", res["runtime"])
     write_csv("detection", [
         {"group": m["group"], "design": m["design"], "id": m["id"], "operator": m["op"],
          "equivalence": m["equivalence"], "seed": s, "functional_first_test": r["A"],
-         "cycle_exact_first_test": r["C"], "pulseguard_first_test": r["B"], "pulseguard_full_first_test": r["F"], "source_sha1": m["source_sha1"]}
+         "cycle_exact_first_test": r["C"], "pulseguard_first_test": r["B"], "pulseguard_full_first_test": r["F"],
+         "cycle_exact_on_pulseguard_tests_first_test": r["X"], "source_sha1": m["source_sha1"]}
         for m in res["mutants"] for s, r in m["runs"].items()])
     tests = []
     for d in ALL_DESIGNS:
@@ -290,6 +299,7 @@ def main():
         res["mutants"] = resolve_equivalence(read_shards(SHARDS, "priorities", [p[2] for p in plan()]))
         res["mutation_seeds"] = mseeds
         res["budget"] = equal_budget(mseeds)
+        res["short_tests"] = short_sizes(mseeds)
         (REPORTS / "priorities.json").write_text(json.dumps(res, separators=(",", ":")))
         export(res)
 

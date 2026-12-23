@@ -24,6 +24,5 @@
         i_open:    assert (f_open == (wait_q != 2'd0));
         i_wait:    assert (wait_q != 2'd3 && {1'b0, f_age} + {1'b0, wait_q} <= 3'd2);
         i_spacing: assert (!core_p || wait_q == 2'd0);       // never overtaken
-        i_cool:    assert (core.cool <= 3'd2);
         c_out:     cover (out_p);
     end

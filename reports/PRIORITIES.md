@@ -33,14 +33,14 @@ Whole suite on the correct design, seed 1, median wall time including simulator 
 
 | Design | Tests (random / opt.) | Ticks (random / opt.) | Bins (random / opt.) | Functional s | Cycle-exact s | PulseGuard short s | PulseGuard full s | Formal s | Formal |
 |---|---|---|---|---|---|---|---|---|---|
-| Pipeline | 205 / 26 | 11480 / 1082 | 86 / 89 | 0.92 | 0.85 | 0.51 | 0.85 | 4.4 | pass |
-| FIFO, 4 entries | 205 / 11 | 11480 / 389 | 69 / 69 | 0.96 | 0.78 | 0.53 | 0.92 | 20.9 | pass |
+| Pipeline | 205 / 26 | 11480 / 1082 | 86 / 89 | 0.92 | 0.85 | 0.51 | 0.85 | 7.6 | pass |
+| FIFO, 4 entries | 205 / 11 | 11480 / 389 | 69 / 69 | 0.96 | 0.78 | 0.53 | 0.92 | 18.5 | pass |
 | Arbiter, 4-way | 205 / 26 | 11480 / 1005 | 175 / 175 | 0.89 | 0.81 | 0.56 | 0.89 | 4.3 | pass |
-| Pipeline + jitter | 205 / 26 | 11480 / 1082 | 88 / 91 | 0.82 | 0.84 | 0.49 | 0.82 | 3.0 | pass |
-| FIFO + jitter | 205 / 11 | 11480 / 389 | 69 / 69 | 1.05 | 0.91 | 0.53 | 0.91 | 7.2 | pass |
-| Arbiter + jitter | 205 / 26 | 11480 / 1005 | 175 / 175 | 0.93 | 0.86 | 0.64 | 1.03 | 3.6 | pass |
-| FIFO, 64 entries | 204 / 23 | 52224 / 4538 | 293 / 357 | 2.21 | 1.92 | 0.59 | 2.01 | 342.8 | pass |
-| Arbiter, 16-way | 204 / 55 | 19584 / 3561 | 768 / 827 | 1.06 | 1.04 | 0.59 | 1.06 | 18.7 | pass |
+| Pipeline + jitter | 205 / 26 | 11480 / 1082 | 88 / 91 | 0.82 | 0.84 | 0.49 | 0.82 | 4.7 | pass |
+| FIFO + jitter | 205 / 11 | 11480 / 389 | 69 / 69 | 1.05 | 0.91 | 0.53 | 0.91 | 5.8 | pass |
+| Arbiter + jitter | 205 / 26 | 11480 / 1005 | 175 / 175 | 0.93 | 0.86 | 0.64 | 1.03 | 2.6 | pass |
+| FIFO, 64 entries | 204 / 23 | 52224 / 4538 | 293 / 357 | 2.21 | 1.92 | 0.59 | 2.01 | 342.4 | pass |
+| Arbiter, 16-way | 204 / 55 | 19584 / 3561 | 768 / 827 | 1.06 | 1.04 | 0.59 | 1.06 | 17.2 | pass |
 
 ## Defect detection
 
@@ -59,7 +59,7 @@ Percentage of scored defects detected, mean of seeds [1, 2, 3, 4, 5, 6]. Defects
 
 ### Missed defects
 
-Share of scored defects each method lets through, and how many fewer PulseGuard full misses. This is a relative measure. It does **not** meet the original target of +20 percentage points in detection, which is out of reach here: the functional baseline leaves only 5.6 points to gain.
+Share of scored defects each method lets through, and how many fewer PulseGuard full misses. This is a relative measure. It does **not** meet the original target of +20 percentage points in detection, which is out of reach here: the functional baseline leaves only 5.6 points to gain. The functional and cycle-exact rows use random tests, so the differences come mainly from the tests (see *Checker or tests?* below).
 
 | Method | Missed | PulseGuard full misses this many fewer |
 |---|---|---|
@@ -67,6 +67,16 @@ Share of scored defects each method lets through, and how many fewer PulseGuard 
 | Cycle-exact | 2.72% | 36% |
 | PulseGuard short | 3.43% | 49% |
 | PulseGuard full | 1.75% | - |
+
+### Checker or tests?
+
+The same two checkers on each set of tests. **PulseGuard's detection advantage comes from its test generator, not from the pulse monitor**: on identical tests the two disagree on 0 of 3090 defect-seed pairs. The monitor's contribution is that it names the kind of violation, which the trace minimizer uses.
+
+| Tests | Cycle-exact / window scoreboard | Pulse monitor |
+|---|---|---|
+| Random (baseline) | 97.28% | not measured |
+| PulseGuard short | 96.57% | 96.57% |
+| PulseGuard full | 98.25% | 98.25% |
 
 ### Full length, by seed set
 

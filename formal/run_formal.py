@@ -59,6 +59,9 @@ def _execute(design, mode, cfg, out):
     status = "PASS" if p.returncode == 0 else ("FAIL" if "DONE (FAIL" in p.stdout else "UNKNOWN")
     if status != "PASS" and "DONE (FAIL" not in p.stdout and "DONE (UNKNOWN" not in p.stdout:
         status = "ERROR"
+    # A property that names a signal which does not resolve checks a free wire and can pass vacuously.
+    if "implicitly declared" in p.stdout or "is used but has no driver" in p.stdout:
+        status = "ERROR"
     return {"design": design, "mode": mode, "status": status, "depth": DEPTH_OVERRIDE.get(design, DEPTH)[mode],
             "seconds": round(time.time() - t0, 2), "log": p.stdout}
 
