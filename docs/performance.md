@@ -4,11 +4,13 @@
 |---|---|
 | Python multiprocessing | mutation experiments, formal proofs, coverage study (`benchmarks/parallel.py`), `pytest -n auto` |
 | Regression sharding | `Sim.run_sharded` (processes on one machine), `regress --shard i/n` and `--part mutants --shard i/n` (CI machines) |
-| Parallel CI scheduling | tests, 4 regression shards, 6 formal designs, timing job, 8 mutation shards run side by side; `report` merges them |
+| Parallel CI scheduling | tests, 4 regression shards, 8 formal designs, timing job, 14 mutation shards run side by side; `report` merges them |
 | Incremental compilation | ccache: only C++ generated from the changed RTL is recompiled |
 | Caching | compiled simulators, proof and equivalence verdicts, keyed on a hash of all inputs; kept between CI runs |
 
 ## Measured: all four experiments, 2-core / 2 GB VM
+Measured before the side-by-side comparison (`benchmarks/run_priorities.py`) was added; it is not included.
+
 | Step | Before (serial) | Now, empty cache | Now, warm cache |
 |---|---|---|---|
 | Formal proofs (18) | 370 s | 358 s | 16 s |

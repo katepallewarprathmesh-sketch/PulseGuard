@@ -71,7 +71,7 @@ Every table, including full-length baseline runs, is in the <a href="reports/PRI
 
 ## 📈 Reaches full coverage sooner
 
-![Coverage convergence for all six designs](reports/coverage_convergence_all.png)
+![Coverage convergence of the earlier guided generator on six designs](reports/coverage_convergence_all.png)
 
 <sub>Orange: PulseGuard's guided tests. Grey: random testing. Further left and higher is better.</sub>
 
