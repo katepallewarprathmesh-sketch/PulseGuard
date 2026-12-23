@@ -25,39 +25,44 @@ def family(design):
 
 def _finish(design, ticks):
     """Assign rolling payload ids so ordering errors are observable, then add drain."""
-    n = 0
-    for inp in ticks:
-        if family(design) == "pipeline" and "in" in inp:
-            inp["in"] = [n % 16, inp["in"]]
-            n += 1
-        if family(design) == "fifo" and "push" in inp:
-            inp["push"] = n % (256 if design == "pulse_fifo64" else 16)
-            n += 1
+    n, kind = 0, family(design)
+    if kind == "pipeline":
+        for inp in ticks:
+            if "in" in inp:
+                inp["in"] = [n % 16, inp["in"]]
+                n += 1
+    elif kind == "fifo":
+        modulus = 256 if design == "pulse_fifo64" else 16
+        for inp in ticks:
+            if "push" in inp:
+                inp["push"] = n % modulus
+                n += 1
     return ticks + [{} for _ in range(DRAIN)]
 
 
 def random_test(design, seed, length=None, profile=(0.5, 0.5)):
     """profile = (input density a, density b). The baseline always uses its default."""
     r = random.Random(seed)
-    jit = random.Random(seed ^ 0x5A17)          # separate stream: other inputs stay unchanged
+    rnd = r.random
     length = length or LENGTHS.get(design, LENGTH)
     n = channels(design)
     a, b = profile
     kind, jittered = family(design), design in JITTERED
+    jit = random.Random(seed ^ 0x5A17) if jittered else None   # separate stream: other inputs unchanged
     ticks = []
     for _ in range(length):
         inp = {}
         if kind == "pipeline":
-            if r.random() < a:
+            if rnd() < a:
                 inp["in"] = r.randrange(4)
         elif kind == "fifo":
-            if r.random() < a:
+            if rnd() < a:
                 inp["push"] = 0
-            if r.random() < b:
+            if rnd() < b:
                 inp["pop"] = 1
         else:
             p = a * b * 4 / n                                       # default p=1/n
-            req = [i for i in range(n) if r.random() < p]
+            req = [i for i in range(n) if rnd() < p]
             if req:
                 inp["req"] = req
         if jittered:

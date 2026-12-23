@@ -4,6 +4,7 @@ A *stimulus* is a list with one dict per tick. step(t, inp) consumes one tick of
 schedules expected output events and records coverage bins. Coverage is derived only
 from the stimulus and the model, so every verification approach is measured identically.
 """
+import functools
 from collections import deque
 from .event_scheduler import EventScheduler
 
@@ -182,13 +183,23 @@ class Fifo64Model(FifoModel):
         return f"write_slot:{self.pushes % self.DEPTH}"
 
 
+@functools.lru_cache(maxsize=None)         # bin names are formatted once, not on every tick
+def _count_bin(n):
+    return f"req_count:{n}"
+
+
+@functools.lru_cache(maxsize=None)
+def _after_winner_bin(channel, last):
+    return f"request_after_winner:ch{channel}/{last}"
+
+
 class Arbiter16Model(ArbiterModel):
     """Same contract, 16 requesters. Masks are summarised: 65536 raw masks are not a useful goal."""
     name, N = "pulse_arbiter16", 16
 
     def request_bins(self, req):
-        out = [f"req_count:{len(req)}"]
-        return out + [f"request_after_winner:ch{i}/{self.last}" for i in req]
+        last = self.last
+        return [_count_bin(len(req)), *[_after_winner_bin(i, last) for i in req]]
 
     def arbitrate_bin(self):
         return f"arbitrate:waiting{len(self.pending)}:ptr{self.ptr}"

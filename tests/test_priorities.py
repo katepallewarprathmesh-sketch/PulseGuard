@@ -3,7 +3,7 @@ import pytest
 
 from benchmarks.sim import Sim, sources_of
 from covtools.coverage_engine import curve
-from generator.optimizer import optimized_suite
+from generator.optimizer import full_budget_suite, optimized_suite
 from generator.scenario_generator import (ADDED, ALL_DESIGNS, JITTERED, directed_tests, family,
                                           phased_test)
 from models.pulse_reference import simulate
@@ -75,3 +75,13 @@ def test_directed_tests_drive_the_designs_own_inputs(design):
     for test in directed_tests(design):
         used = set().union(*test) - {"jit"}
         assert used and used <= own
+
+
+@pytest.mark.parametrize("design", ALL_DESIGNS)
+def test_full_budget_mode_extends_the_short_suite_within_budget(design):
+    short = optimized_suite(design, 5)
+    budget = 200 * len(phased_test(design, 0))
+    full = full_budget_suite(design, 5, budget, short)
+    ticks = sum(len(t["stim"]) for t in full)
+    assert full[:len(short)] == short
+    assert budget - len(phased_test(design, 0)) < ticks <= budget

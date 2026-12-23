@@ -60,14 +60,15 @@ PulseGuard against a functional scoreboard and a **cycle-exact scoreboard** (tim
 
 | Measure | Result |
 |:--|:--|
-| ⏩ Time to reach the same coverage | **39%** of random testing, across all eight designs |
-| 🎯 Defects caught with an equal simulation budget | **PulseGuard 96.3%** · cycle-exact 95.1% · functional 91.7% |
+| 🎯 Defects caught, same number of clock ticks | **PulseGuard 98.3%** · cycle-exact 97.3% · functional 94.4% |
+| ⚡ Defects caught by PulseGuard's short suite | **96.6%**, where the baselines given the same short budget catch 94.7% and 91.0% |
+| ⏩ Time to reach the same coverage | **35%** of random testing, across all eight designs |
+| 🗄️ Hardest designs | FIFO closes in **62%** of the time, 16-way arbiter in **65%** (medians) |
 | 🧬 Defects injected | **525**, including 148 intermittent and state-dependent interface faults |
-| 🗄️ FIFO coverage closure | **72%** of random testing's time (median), 18% on the 64-entry FIFO |
 | 📄 Raw evidence | [CSV data](reports/data) · [run logs](reports/logs) · seeds for every test |
 
-<sub>"Equal simulation budget" gives each baseline as many clock ticks as PulseGuard's suite uses.
-Every table, including full-length baseline runs, is in the <a href="reports/PRIORITIES.md">side-by-side report</a>.</sub>
+<sub>Two modes: a <b>short</b> suite for fast coverage, and a <b>full</b> suite that continues up to the random suite's length.
+Six seeds per design. Every table is in the <a href="reports/PRIORITIES.md">side-by-side report</a>.</sub>
 
 ## 📈 Reaches full coverage sooner
 
@@ -133,7 +134,7 @@ export PATH="$PATH:/path/to/oss-cad-suite/bin"
 make test       # run the test suite
 make formal     # run the mathematical proofs
 make regress    # sharded, multi-process regression
-make all        # reproduce everything (about 80 minutes on 2 cores)
+make all        # reproduce everything (about 100 minutes on 2 cores)
 ```
 
 ## 🗂️ Project map

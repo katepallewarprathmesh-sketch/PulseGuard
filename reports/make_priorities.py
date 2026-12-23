@@ -11,7 +11,8 @@ DESIGNS = {"pulse_pipeline": "Pipeline", "pulse_fifo": "FIFO, 4 entries", "pulse
 GROUPS = {"handwritten": "Hand-written", "mechanical": "Mechanical operators", "new_operators": "New operators",
           "scaled": "Scaled designs", "jitter": "Pipeline under jitter",
           "jitter_added": "FIFO / arbiter under jitter", "interface_faults": "Interface faults (new)"}
-WHO = (("A", "Functional"), ("C", "Cycle-exact"), ("B", "PulseGuard"))
+WHO = (("A", "Functional"), ("C", "Cycle-exact"), ("B", "PulseGuard short"), ("F", "PulseGuard full"))
+DEV = ("1", "2", "3")                # their misses were known when the full-budget mode was designed
 
 
 def table(head, rows):
@@ -23,9 +24,9 @@ def scored(rows):
     return [m for m in rows if m["equivalence"] in ("non_equivalent", "unscreened")]
 
 
-def detection(rows, key):
+def detection(rows, key, seeds=None):
     used = scored(rows)
-    return 100 * st.mean(sum(m["runs"][s][key] > 0 for m in used) / len(used) for s in used[0]["runs"])
+    return 100 * st.mean(sum(m["runs"][s][key] > 0 for m in used) / len(used) for s in seeds or used[0]["runs"])
 
 
 def missed(rows, key):
@@ -47,7 +48,8 @@ def main():
            "* **Functional**: functional scoreboard on random tests (baseline).",
            "* **Cycle-exact**: independent cycle-exact scoreboard on the *same* random tests. Where timing jitters "
            "it becomes window-aware: order and value exact, arrival anywhere in the allowed window.",
-           "* **PulseGuard**: pulse monitor on optimized coverage-guided tests.", "",
+           "* **PulseGuard short**: pulse monitor on optimized coverage-guided tests.",
+           "* **PulseGuard full**: the short suite, then more generated tests up to the random suite's tick count.", "",
            "## Coverage closure time", "",
            f"Time to the coverage bins all methods reach: test generation plus time inside the simulator. "
            f"Median of {len(seeds)} seeds, {R['reps']} repetitions each. Ratios are against the random baseline "
@@ -72,14 +74,14 @@ def main():
     F = json.loads(formal.read_text()) if formal.exists() else []
     rows = []
     for d, t in DESIGNS.items():
-        a, c, b = (run[d, m] for m in ("baseline", "cycle_exact", "optimized"))
+        a, c, b, full = (run[d, m] for m in ("baseline", "cycle_exact", "optimized", "full"))
         f = [r for r in F if r["design"] == d]
         rows.append([t, f"{a['tests']} / {b['tests']}", f"{a['ticks']} / {b['ticks']}", f"{a['bins']} / {b['bins']}",
-                     f"{a['wall_s']:.2f}", f"{c['wall_s']:.2f}", f"{b['wall_s']:.2f}",
+                     f"{a['wall_s']:.2f}", f"{c['wall_s']:.2f}", f"{b['wall_s']:.2f}", f"{full['wall_s']:.2f}",
                      f"{sum(r['seconds'] for r in f):.1f}" if f else "-",
                      ("pass" if all(r["status"] == "PASS" for r in f) else "FAIL") if f else "-"])
     out += [table(["Design", "Tests (random / opt.)", "Ticks (random / opt.)", "Bins (random / opt.)",
-                   "Functional s", "Cycle-exact s", "PulseGuard s", "Formal s", "Formal"], rows)]
+                   "Functional s", "Cycle-exact s", "PulseGuard short s", "PulseGuard full s", "Formal s", "Formal"], rows)]
 
     out += ["## Defect detection", "",
             f"Percentage of scored defects detected, mean of seeds {R['mutation_seeds']}. Defects proven equivalent "
@@ -92,9 +94,17 @@ def main():
     rows.append(["**All**", len(M), len(scored(M))] + [f"**{detection(M, k):.1f}%**" for k, _ in WHO])
     out += [table(["Defect set", "Injected", "Scored"] + [w for _, w in WHO], rows)]
 
+    held = [s for s in map(str, R["mutation_seeds"]) if s not in DEV]
+    out += ["### Full length, by seed set", "",
+            "The full-budget mode was added after seeing which defects seeds 1-3 missed. Seeds "
+            + ", ".join(held) + " were not looked at before it was frozen.", "",
+            table(["Seeds"] + [w for _, w in WHO],
+                  [[name] + [f"{detection(M, k, ss):.2f}%" for k, _ in WHO]
+                   for name, ss in (("1-3 (seen)", DEV), ("held out: " + ", ".join(held), held))])]
+
     out += ["### At an equal simulation budget", "",
-            "The table above gives the baselines all 204-205 random tests. Here they get only as many ticks as "
-            "PulseGuard's whole suite uses on that design and seed (computed from the recorded first-detection "
+            "The tables above give the baselines all 204-205 random tests. Here they get only as many ticks as "
+            "PulseGuard's short suite uses on that design and seed (computed from the recorded first-detection "
             "index; no extra runs).", ""]
     def capped(rs, key):
         used = scored(rs)
@@ -104,7 +114,7 @@ def main():
             for g, title in GROUPS.items() for rs in [[m for m in M if m["group"] == g]]]
     rows.append(["**All**", f"**{capped(M, 'A'):.1f}%**", f"**{capped(M, 'C'):.1f}%**",
                  f"**{detection(M, 'B'):.1f}%**"])
-    out += [table(["Defect set"] + [w for _, w in WHO], rows)]
+    out += [table(["Defect set"] + [w for _, w in WHO[:3]], rows)]
 
     out += ["### By design", ""]
     out += [table(["Design", "Scored"] + [w for _, w in WHO],
@@ -127,13 +137,18 @@ def main():
         out += [f"* **{w}** ({len(miss)}): " + (", ".join(f"{m['id']} `{m['op']}`" for m in miss) or "none")]
     only = [m["id"] for m in scored(M) if any(r["C"] and not r["B"] for r in m["runs"].values())]
     ahead = [m["id"] for m in scored(M) if any(r["B"] and not r["C"] for r in m["runs"].values())]
-    out += ["", "**Reading the misses.** PulseGuard's suite stops once coverage stops growing, so it is short. "
-            "Defects that need many events (`lost_rare` drops every 16th) or a particular data pattern can fall "
-            "outside it, while the much longer random run reaches them.",
-            "", f"Caught by cycle-exact but not PulseGuard in some seed: {len(only)}"
-            + (f" ({', '.join(only)})" if only else "") + ".",
-            f"Caught by PulseGuard but not cycle-exact in some seed: {len(ahead)}"
-            + (f" ({', '.join(ahead)})" if ahead else "") + ".", "",
+    def compare(key):
+        only = [m["id"] for m in scored(M) if any(r["C"] and not r[key] for r in m["runs"].values())]
+        ahead = [m["id"] for m in scored(M) if any(r[key] and not r["C"] for r in m["runs"].values())]
+        name = dict(WHO)[key]
+        return [f"* Caught by cycle-exact but not {name} in some seed: {len(only)}"
+                + (f" ({', '.join(only)})" if only else "") + ".",
+                f"* Caught by {name} but not cycle-exact in some seed: {len(ahead)}"
+                + (f" ({', '.join(ahead)})" if ahead else "") + "."]
+
+    out += ["", "**Reading the misses.** The short suite stops once coverage stops growing. Defects that need many "
+            "events (`lost_rare` drops every 16th) or a particular data pattern can fall outside it; the full "
+            "mode exists for those.", ""] + compare("B") + compare("F") + ["",
             "## Raw data", "",
             "* `reports/data/closure.csv`, `runtime.csv`, `detection.csv`: every measurement and verdict.",
             "* `reports/data/seeds.csv`: every test of every suite with its seed and stimulus hash.",

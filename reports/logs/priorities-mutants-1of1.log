@@ -1,527 +1,527 @@
-20:41:17 environment {"cpu": "Intel(R) Xeon(R) Processor @ 2.60GHz", "cores": 2, "mem_mb": 1982, "os": "Linux-6.1.190+-x86_64-with-glibc2.41", "python": "3.13.18", "cocotb": "2.1.0", "verilator": "Verilator 5.055 devel rev v5.054-669-g5e643a06f (mod)", "yosys": "Yosys 0.72+34 (git sha1 f91aacab1, Release, Clang /usr/bin/clang++ 21.1.8)", "sby": "SBY v0.71-7-gb21f778"}
-20:41:17 seeds [1, 2, 3]
-20:41:25 mutant 1/525 handwritten pulse_pipeline P01 timing seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-20:41:26 mutant 2/525 handwritten pulse_pipeline P02 timing seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:41:32 mutant 3/525 handwritten pulse_pipeline P03 timing seed1:A=0,C=1,B=1 seed2:A=0,C=1,B=1 seed3:A=0,C=1,B=1
-20:41:32 mutant 4/525 handwritten pulse_pipeline P04 timing seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:41:37 mutant 5/525 handwritten pulse_pipeline P05 remove_pulse seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:41:38 mutant 6/525 handwritten pulse_pipeline P06 remove_pulse seed1:A=5,C=5,B=1 seed2:A=5,C=5,B=1 seed3:A=5,C=5,B=1
-20:41:43 mutant 7/525 handwritten pulse_pipeline P07 duplicate_pulse seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=2 seed3:A=1,C=1,B=1
-20:41:44 mutant 8/525 handwritten pulse_pipeline P08 duplicate_pulse seed1:A=6,C=6,B=1 seed2:A=7,C=7,B=1 seed3:A=6,C=6,B=3
-20:41:48 mutant 9/525 handwritten pulse_pipeline P09 corrupt_dest seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=4
-20:41:50 mutant 10/525 handwritten pulse_pipeline P10 corrupt_dest seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:41:54 mutant 11/525 handwritten pulse_pipeline P11 timing seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-20:41:56 mutant 12/525 handwritten pulse_pipeline P12 swap_order seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:42:00 mutant 13/525 handwritten pulse_pipeline P13 remove_pulse seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:42:02 mutant 14/525 mechanical pulse_pipeline SP001 and_to_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:42:06 mutant 15/525 mechanical pulse_pipeline SP002 and_to_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:42:07 mutant 16/525 mechanical pulse_pipeline SP003 eq_to_ne seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:42:12 mutant 17/525 mechanical pulse_pipeline SP004 ne_to_eq seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:42:13 mutant 18/525 mechanical pulse_pipeline SP005 drop_not seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:42:17 mutant 19/525 mechanical pulse_pipeline SP006 minus_plus seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:42:19 mutant 20/525 mechanical pulse_pipeline SP007 minus_plus seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:42:22 mutant 21/525 mechanical pulse_pipeline SP008 const_inc seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-20:42:24 mutant 22/525 mechanical pulse_pipeline SP009 param_dec seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-20:42:28 mutant 23/525 mechanical pulse_pipeline SP010 stuck_zero seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-20:42:31 mutant 24/525 mechanical pulse_pipeline SP011 delay_extra seed1:A=0,C=4,B=1 seed2:A=0,C=4,B=1 seed3:A=0,C=4,B=1
-20:42:33 mutant 25/525 mechanical pulse_pipeline SP012 stuck_zero seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-20:42:36 mutant 26/525 mechanical pulse_pipeline SP013 delay_extra seed1:A=4,C=4,B=6 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=4
-20:42:38 mutant 27/525 mechanical pulse_pipeline SP014 stuck_zero seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-20:42:41 mutant 28/525 mechanical pulse_pipeline SP015 delay_extra seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:42:44 mutant 29/525 mechanical pulse_pipeline SP016 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:42:47 mutant 30/525 mechanical pulse_pipeline SP017 delay_extra seed1:A=2,C=1,B=1 seed2:A=2,C=1,B=1 seed3:A=2,C=1,B=1
-20:42:49 mutant 31/525 mechanical pulse_pipeline SP018 stuck_zero seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:42:52 mutant 32/525 mechanical pulse_pipeline SP019 delay_extra seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:42:54 mutant 33/525 mechanical pulse_pipeline SP020 stuck_zero seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:42:58 mutant 34/525 mechanical pulse_pipeline SP021 delay_extra seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:43:00 mutant 35/525 mechanical pulse_pipeline SP022 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:43:04 mutant 36/525 mechanical pulse_pipeline SP023 delay_extra seed1:A=2,C=1,B=1 seed2:A=2,C=1,B=1 seed3:A=2,C=1,B=1
-20:43:06 mutant 37/525 mechanical pulse_pipeline SP024 stuck_zero seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:43:10 mutant 38/525 mechanical pulse_pipeline SP025 delay_extra seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:43:12 mutant 39/525 mechanical pulse_pipeline SP026 stuck_zero seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:43:16 mutant 40/525 mechanical pulse_pipeline SP027 delay_extra seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:43:18 mutant 41/525 new_operators pulse_pipeline XP001 duplicate_hold seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-20:43:22 mutant 42/525 new_operators pulse_pipeline XP002 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:43:26 mutant 43/525 new_operators pulse_pipeline XP003 duplicate_hold seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:43:27 mutant 44/525 new_operators pulse_pipeline XP004 invert seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:43:32 mutant 45/525 new_operators pulse_pipeline XP005 duplicate_hold seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:43:32 mutant 46/525 new_operators pulse_pipeline XP006 invert seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:43:38 mutant 47/525 new_operators pulse_pipeline XP007 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:43:38 mutant 48/525 new_operators pulse_pipeline XP008 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:43:43 mutant 49/525 new_operators pulse_pipeline XP009 duplicate_hold seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:43:44 mutant 50/525 new_operators pulse_pipeline XP010 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:43:48 mutant 51/525 new_operators pulse_pipeline XP011 duplicate_hold seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:43:50 mutant 52/525 new_operators pulse_pipeline XP012 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:43:55 mutant 53/525 new_operators pulse_pipeline XP013 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:43:56 mutant 54/525 new_operators pulse_pipeline XP014 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:44:00 mutant 55/525 new_operators pulse_pipeline XP015 duplicate_hold seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:44:03 mutant 56/525 new_operators pulse_pipeline XP016 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:44:06 mutant 57/525 new_operators pulse_pipeline XP017 duplicate_hold seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:44:08 mutant 58/525 new_operators pulse_pipeline XP018 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:44:12 mutant 59/525 new_operators pulse_pipeline XP019 negate_condition seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:44:14 mutant 60/525 new_operators pulse_pipeline XP020 negate_condition seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:44:17 mutant 61/525 new_operators pulse_pipeline XP021 drop_conjunct seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:44:19 mutant 62/525 new_operators pulse_pipeline XP022 drop_conjunct seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:44:23 mutant 63/525 new_operators pulse_pipeline XP023 boundary_const seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:44:25 mutant 64/525 new_operators pulse_pipeline XP024 boundary_const seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:44:28 mutant 65/525 handwritten pulse_fifo F01 timing seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:44:30 mutant 66/525 handwritten pulse_fifo F02 remove_pulse seed1:A=4,C=4,B=2 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=2
-20:44:33 mutant 67/525 handwritten pulse_fifo F03 remove_pulse seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:44:35 mutant 68/525 handwritten pulse_fifo F04 duplicate_pulse seed1:A=4,C=4,B=2 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=2
-20:44:39 mutant 69/525 handwritten pulse_fifo F05 duplicate_pulse seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:44:40 mutant 70/525 handwritten pulse_fifo F06 swap_order seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:44:44 mutant 71/525 handwritten pulse_fifo F07 swap_order seed1:A=6,C=6,B=0 seed2:A=6,C=6,B=0 seed3:A=6,C=6,B=0
-20:44:45 mutant 72/525 handwritten pulse_fifo F08 corrupt_dest seed1:A=6,C=6,B=3 seed2:A=9,C=9,B=2 seed3:A=6,C=6,B=4
-20:44:48 mutant 73/525 handwritten pulse_fifo F09 remove_pulse seed1:A=3,C=3,B=3 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=3
-20:44:50 mutant 74/525 handwritten pulse_fifo F10 corrupt_dest seed1:A=6,C=6,B=3 seed2:A=9,C=9,B=2 seed3:A=6,C=6,B=4
-20:44:54 mutant 75/525 handwritten pulse_fifo F11 timing seed1:A=3,C=3,B=3 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=3
-20:44:56 mutant 76/525 mechanical pulse_fifo SF001 and_to_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:00 mutant 77/525 mechanical pulse_fifo SF002 and_to_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:02 mutant 78/525 mechanical pulse_fifo SF003 and_to_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:05 mutant 79/525 mechanical pulse_fifo SF004 and_to_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:07 mutant 80/525 mechanical pulse_fifo SF005 or_to_and seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:10 mutant 81/525 mechanical pulse_fifo SF006 ne_to_eq seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:11 mutant 82/525 mechanical pulse_fifo SF007 ne_to_eq seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:14 mutant 83/525 mechanical pulse_fifo SF008 drop_not seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:16 mutant 84/525 mechanical pulse_fifo SF009 drop_not seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:19 mutant 85/525 mechanical pulse_fifo SF010 plus_minus seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:20 mutant 86/525 mechanical pulse_fifo SF011 plus_minus seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:23 mutant 87/525 mechanical pulse_fifo SF012 plus_minus seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:25 mutant 88/525 mechanical pulse_fifo SF013 minus_plus seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:28 mutant 89/525 mechanical pulse_fifo SF014 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:30 mutant 90/525 mechanical pulse_fifo SF015 delay_extra seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:33 mutant 91/525 mechanical pulse_fifo SF016 stuck_zero seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:45:37 mutant 92/525 mechanical pulse_fifo SF017 delay_extra seed1:A=0,C=2,B=1 seed2:A=0,C=2,B=1 seed3:A=0,C=2,B=1
-20:45:38 mutant 93/525 mechanical pulse_fifo SF018 stuck_zero seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:45:44 mutant 94/525 mechanical pulse_fifo SF019 delay_extra seed1:A=0,C=2,B=1 seed2:A=0,C=2,B=1 seed3:A=0,C=2,B=1
-20:45:44 mutant 95/525 mechanical pulse_fifo SF020 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:47 mutant 96/525 mechanical pulse_fifo SF021 delay_extra seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:48 mutant 97/525 mechanical pulse_fifo SF022 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:53 mutant 98/525 mechanical pulse_fifo SF023 delay_extra seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:53 mutant 99/525 mechanical pulse_fifo SF024 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:58 mutant 100/525 mechanical pulse_fifo SF025 delay_extra seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:45:58 mutant 101/525 mechanical pulse_fifo SF026 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:03 mutant 102/525 mechanical pulse_fifo SF027 delay_extra seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:03 mutant 103/525 mechanical pulse_fifo SF028 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:08 mutant 104/525 mechanical pulse_fifo SF029 delay_extra seed1:A=2,C=1,B=1 seed2:A=2,C=1,B=1 seed3:A=2,C=1,B=1
-20:46:08 mutant 105/525 new_operators pulse_fifo XF001 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:12 mutant 106/525 new_operators pulse_fifo XF002 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:12 mutant 107/525 new_operators pulse_fifo XF003 duplicate_hold seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:46:16 mutant 108/525 new_operators pulse_fifo XF004 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:16 mutant 109/525 new_operators pulse_fifo XF005 duplicate_hold seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:46:21 mutant 110/525 new_operators pulse_fifo XF006 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:21 mutant 111/525 new_operators pulse_fifo XF007 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:26 mutant 112/525 new_operators pulse_fifo XF008 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:26 mutant 113/525 new_operators pulse_fifo XF009 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:31 mutant 114/525 new_operators pulse_fifo XF010 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:31 mutant 115/525 new_operators pulse_fifo XF011 duplicate_hold seed1:A=3,C=3,B=3 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=4
-20:46:36 mutant 116/525 new_operators pulse_fifo XF012 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:36 mutant 117/525 new_operators pulse_fifo XF013 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:40 mutant 118/525 new_operators pulse_fifo XF014 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:41 mutant 119/525 new_operators pulse_fifo XF015 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:45 mutant 120/525 new_operators pulse_fifo XF016 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:45 mutant 121/525 new_operators pulse_fifo XF017 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:50 mutant 122/525 new_operators pulse_fifo XF018 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:50 mutant 123/525 new_operators pulse_fifo XF019 drop_conjunct seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:55 mutant 124/525 new_operators pulse_fifo XF020 drop_conjunct seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:46:55 mutant 125/525 new_operators pulse_fifo XF021 drop_conjunct seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:47:00 mutant 126/525 new_operators pulse_fifo XF022 drop_conjunct seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:47:00 mutant 127/525 new_operators pulse_fifo XF023 index_off_by_one seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:47:04 mutant 128/525 new_operators pulse_fifo XF024 index_off_by_one seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:47:04 mutant 129/525 new_operators pulse_fifo XF025 boundary_const seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:47:10 mutant 130/525 handwritten pulse_arbiter A01 arbitration seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:47:10 mutant 131/525 handwritten pulse_arbiter A02 arbitration seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:47:15 mutant 132/525 handwritten pulse_arbiter A03 arbitration seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:47:15 mutant 133/525 handwritten pulse_arbiter A04 timing seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-20:47:20 mutant 134/525 handwritten pulse_arbiter A05 timing seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=5 seed3:A=4,C=4,B=1
-20:47:20 mutant 135/525 handwritten pulse_arbiter A06 remove_pulse seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:47:27 mutant 136/525 handwritten pulse_arbiter A07 duplicate_pulse seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:47:27 mutant 137/525 handwritten pulse_arbiter A08 remove_pulse seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:47:30 mutant 138/525 handwritten pulse_arbiter A09 corrupt_dest seed1:A=5,C=5,B=2 seed2:A=5,C=5,B=7 seed3:A=5,C=5,B=4
-20:47:32 mutant 139/525 handwritten pulse_arbiter A10 duplicate_pulse seed1:A=5,C=5,B=1 seed2:A=5,C=5,B=1 seed3:A=5,C=5,B=5
-20:47:37 mutant 140/525 handwritten pulse_arbiter A11 arbitration seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:47:37 mutant 141/525 mechanical pulse_arbiter SA001 eq_to_ne seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:47:42 mutant 142/525 mechanical pulse_arbiter SA002 ne_to_eq seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:47:43 mutant 143/525 mechanical pulse_arbiter SA003 ne_to_eq seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:47:48 mutant 144/525 mechanical pulse_arbiter SA004 drop_inv seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:47:48 mutant 145/525 mechanical pulse_arbiter SA005 drop_inv seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:47:54 mutant 146/525 mechanical pulse_arbiter SA006 plus_minus seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=1
-20:47:54 mutant 147/525 mechanical pulse_arbiter SA007 plus_minus seed1:A=5,C=5,B=1 seed2:A=5,C=5,B=2 seed3:A=5,C=5,B=1
-20:47:59 mutant 148/525 mechanical pulse_arbiter SA008 plus_minus seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=1
-20:47:59 mutant 149/525 mechanical pulse_arbiter SA009 plus_minus seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:48:04 mutant 150/525 mechanical pulse_arbiter SA010 minus_plus seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-20:48:05 mutant 151/525 mechanical pulse_arbiter SA011 minus_plus seed1:A=3,C=1,B=1 seed2:A=3,C=1,B=1 seed3:A=3,C=1,B=1
-20:48:10 mutant 152/525 mechanical pulse_arbiter SA012 bitand_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:48:10 mutant 153/525 mechanical pulse_arbiter SA013 bitand_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:48:16 mutant 154/525 mechanical pulse_arbiter SA014 bitand_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:48:16 mutant 155/525 mechanical pulse_arbiter SA015 bitor_and seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:48:22 mutant 156/525 mechanical pulse_arbiter SA016 const_inc seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-20:48:22 mutant 157/525 mechanical pulse_arbiter SA017 param_dec seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-20:48:27 mutant 158/525 mechanical pulse_arbiter SA018 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:48:29 mutant 159/525 mechanical pulse_arbiter SA019 delay_extra seed1:A=0,C=1,B=1 seed2:A=0,C=1,B=1 seed3:A=0,C=1,B=1
-20:48:33 mutant 160/525 mechanical pulse_arbiter SA020 stuck_zero seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:48:37 mutant 161/525 mechanical pulse_arbiter SA021 delay_extra seed1:A=0,C=3,B=1 seed2:A=0,C=3,B=1 seed3:A=0,C=3,B=1
-20:48:39 mutant 162/525 mechanical pulse_arbiter SA022 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:48:42 mutant 163/525 mechanical pulse_arbiter SA023 delay_extra seed1:A=3,C=1,B=1 seed2:A=3,C=1,B=1 seed3:A=3,C=1,B=1
-20:48:44 mutant 164/525 mechanical pulse_arbiter SA024 stuck_zero seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:48:47 mutant 165/525 mechanical pulse_arbiter SA025 delay_extra seed1:A=5,C=5,B=1 seed2:A=5,C=5,B=1 seed3:A=5,C=5,B=3
-20:48:49 mutant 166/525 mechanical pulse_arbiter SA026 stuck_zero seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-20:48:54 mutant 167/525 mechanical pulse_arbiter SA027 delay_extra seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:48:56 mutant 168/525 mechanical pulse_arbiter SA028 stuck_zero seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:48:59 mutant 169/525 mechanical pulse_arbiter SA029 delay_extra seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-20:49:01 mutant 170/525 new_operators pulse_arbiter XA001 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:04 mutant 171/525 new_operators pulse_arbiter XA002 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:06 mutant 172/525 new_operators pulse_arbiter XA003 duplicate_hold seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:49:09 mutant 173/525 new_operators pulse_arbiter XA004 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:11 mutant 174/525 new_operators pulse_arbiter XA005 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:15 mutant 175/525 new_operators pulse_arbiter XA006 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:16 mutant 176/525 new_operators pulse_arbiter XA007 duplicate_hold seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:49:20 mutant 177/525 new_operators pulse_arbiter XA008 invert seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:49:23 mutant 178/525 new_operators pulse_arbiter XA009 duplicate_hold seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:49:25 mutant 179/525 new_operators pulse_arbiter XA010 invert seed1:A=3,C=1,B=1 seed2:A=3,C=1,B=1 seed3:A=3,C=1,B=1
-20:49:29 mutant 180/525 new_operators pulse_arbiter XA011 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:31 mutant 181/525 new_operators pulse_arbiter XA012 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:34 mutant 182/525 new_operators pulse_arbiter XA013 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:36 mutant 183/525 new_operators pulse_arbiter XA014 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:40 mutant 184/525 new_operators pulse_arbiter XA015 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:42 mutant 185/525 new_operators pulse_arbiter XA016 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:45 mutant 186/525 new_operators pulse_arbiter XA017 boundary_const seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:47 mutant 187/525 new_operators pulse_arbiter XA018 boundary_const seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:51 mutant 188/525 scaled pulse_fifo64 SF64-001 and_to_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:49:54 mutant 189/525 scaled pulse_fifo64 SF64-002 and_to_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:00 mutant 190/525 scaled pulse_fifo64 SF64-003 and_to_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:02 mutant 191/525 scaled pulse_fifo64 SF64-004 and_to_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:08 mutant 192/525 scaled pulse_fifo64 SF64-005 or_to_and seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:11 mutant 193/525 scaled pulse_fifo64 SF64-006 ne_to_eq seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:15 mutant 194/525 scaled pulse_fifo64 SF64-007 ne_to_eq seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:18 mutant 195/525 scaled pulse_fifo64 SF64-008 drop_not seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:22 mutant 196/525 scaled pulse_fifo64 SF64-009 drop_not seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:25 mutant 197/525 scaled pulse_fifo64 SF64-010 plus_minus seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:30 mutant 198/525 scaled pulse_fifo64 SF64-011 plus_minus seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:32 mutant 199/525 scaled pulse_fifo64 SF64-012 plus_minus seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:37 mutant 200/525 scaled pulse_fifo64 SF64-013 plus_minus seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:39 mutant 201/525 scaled pulse_fifo64 SF64-014 minus_plus seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:51 mutant 202/525 scaled pulse_fifo64 SF64-015 const_inc seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:50:51 mutant 203/525 scaled pulse_fifo64 SF64-016 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:54 mutant 204/525 scaled pulse_fifo64 SF64-017 delay_extra seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:50:58 mutant 205/525 scaled pulse_fifo64 SF64-018 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:08 mutant 206/525 scaled pulse_fifo64 SF64-019 delay_extra seed1:A=0,C=1,B=1 seed2:A=0,C=1,B=1 seed3:A=0,C=1,B=1
-20:51:08 mutant 207/525 scaled pulse_fifo64 SF64-020 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:20 mutant 208/525 scaled pulse_fifo64 SF64-021 delay_extra seed1:A=0,C=1,B=1 seed2:A=0,C=1,B=1 seed3:A=0,C=1,B=1
-20:51:20 mutant 209/525 scaled pulse_fifo64 SF64-022 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:23 mutant 210/525 scaled pulse_fifo64 SF64-023 delay_extra seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:27 mutant 211/525 scaled pulse_fifo64 SF64-024 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:30 mutant 212/525 scaled pulse_fifo64 SF64-025 delay_extra seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:34 mutant 213/525 scaled pulse_fifo64 SF64-026 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:37 mutant 214/525 scaled pulse_fifo64 SF64-027 delay_extra seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:41 mutant 215/525 scaled pulse_fifo64 SF64-028 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:44 mutant 216/525 scaled pulse_fifo64 SF64-029 delay_extra seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:48 mutant 217/525 scaled pulse_fifo64 SF64-030 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:51 mutant 218/525 scaled pulse_fifo64 SF64-031 delay_extra seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:54 mutant 219/525 scaled pulse_fifo64 XF64-001 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:51:58 mutant 220/525 scaled pulse_fifo64 XF64-002 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:02 mutant 221/525 scaled pulse_fifo64 XF64-003 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:06 mutant 222/525 scaled pulse_fifo64 XF64-004 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:09 mutant 223/525 scaled pulse_fifo64 XF64-005 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:13 mutant 224/525 scaled pulse_fifo64 XF64-006 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:17 mutant 225/525 scaled pulse_fifo64 XF64-007 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:21 mutant 226/525 scaled pulse_fifo64 XF64-008 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:24 mutant 227/525 scaled pulse_fifo64 XF64-009 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:28 mutant 228/525 scaled pulse_fifo64 XF64-010 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:32 mutant 229/525 scaled pulse_fifo64 XF64-011 duplicate_hold seed1:A=2,C=2,B=21 seed2:A=2,C=2,B=0 seed3:A=2,C=2,B=2
-20:52:36 mutant 230/525 scaled pulse_fifo64 XF64-012 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:39 mutant 231/525 scaled pulse_fifo64 XF64-013 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:43 mutant 232/525 scaled pulse_fifo64 XF64-014 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:47 mutant 233/525 scaled pulse_fifo64 XF64-015 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:51 mutant 234/525 scaled pulse_fifo64 XF64-016 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:52:55 mutant 235/525 scaled pulse_fifo64 XF64-017 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:00 mutant 236/525 scaled pulse_fifo64 XF64-018 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:03 mutant 237/525 scaled pulse_fifo64 XF64-019 drop_conjunct seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:09 mutant 238/525 scaled pulse_fifo64 XF64-020 drop_conjunct seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:13 mutant 239/525 scaled pulse_fifo64 XF64-021 drop_conjunct seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:18 mutant 240/525 scaled pulse_fifo64 XF64-022 drop_conjunct seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:20 mutant 241/525 scaled pulse_fifo64 XF64-023 index_off_by_one seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:26 mutant 242/525 scaled pulse_fifo64 XF64-024 index_off_by_one seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:28 mutant 243/525 scaled pulse_fifo64 XF64-025 boundary_const seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:36 mutant 244/525 scaled pulse_arbiter16 SA16-001 eq_to_ne seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:38 mutant 245/525 scaled pulse_arbiter16 SA16-002 ne_to_eq seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:47 mutant 246/525 scaled pulse_arbiter16 SA16-003 ne_to_eq seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:53:49 mutant 247/525 scaled pulse_arbiter16 SA16-004 drop_inv seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:53:57 mutant 248/525 scaled pulse_arbiter16 SA16-005 drop_inv seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:53:59 mutant 249/525 scaled pulse_arbiter16 SA16-006 plus_minus seed1:A=4,C=4,B=2 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=2
-20:54:07 mutant 250/525 scaled pulse_arbiter16 SA16-007 plus_minus seed1:A=4,C=4,B=2 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=2
-20:54:10 mutant 251/525 scaled pulse_arbiter16 SA16-008 plus_minus seed1:A=4,C=4,B=2 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=2
-20:54:17 mutant 252/525 scaled pulse_arbiter16 SA16-009 plus_minus seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:54:20 mutant 253/525 scaled pulse_arbiter16 SA16-010 minus_plus seed1:A=3,C=1,B=1 seed2:A=3,C=1,B=1 seed3:A=3,C=1,B=1
-20:54:27 mutant 254/525 scaled pulse_arbiter16 SA16-011 minus_plus seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:54:30 mutant 255/525 scaled pulse_arbiter16 SA16-012 bitand_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:54:37 mutant 256/525 scaled pulse_arbiter16 SA16-013 bitand_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:54:40 mutant 257/525 scaled pulse_arbiter16 SA16-014 bitand_or seed1:A=1,C=1,B=2 seed2:A=1,C=1,B=2 seed3:A=1,C=1,B=2
-20:54:49 mutant 258/525 scaled pulse_arbiter16 SA16-015 bitor_and seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:54:52 mutant 259/525 scaled pulse_arbiter16 SA16-016 const_inc seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-20:55:00 mutant 260/525 scaled pulse_arbiter16 SA16-017 param_dec seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-20:55:03 mutant 261/525 scaled pulse_arbiter16 SA16-018 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:55:11 mutant 262/525 scaled pulse_arbiter16 SA16-019 delay_extra seed1:A=3,C=1,B=1 seed2:A=3,C=1,B=1 seed3:A=3,C=1,B=1
-20:55:14 mutant 263/525 scaled pulse_arbiter16 SA16-020 stuck_zero seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:55:24 mutant 264/525 scaled pulse_arbiter16 SA16-021 delay_extra seed1:A=0,C=3,B=1 seed2:A=0,C=3,B=1 seed3:A=0,C=3,B=1
-20:55:24 mutant 265/525 scaled pulse_arbiter16 SA16-022 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:55:34 mutant 266/525 scaled pulse_arbiter16 SA16-023 delay_extra seed1:A=3,C=1,B=1 seed2:A=3,C=1,B=1 seed3:A=3,C=1,B=1
-20:55:34 mutant 267/525 scaled pulse_arbiter16 SA16-024 stuck_zero seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:55:45 mutant 268/525 scaled pulse_arbiter16 SA16-025 delay_extra seed1:A=4,C=4,B=2 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=2
-20:55:45 mutant 269/525 scaled pulse_arbiter16 SA16-026 stuck_zero seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-20:56:00 mutant 270/525 scaled pulse_arbiter16 SA16-027 delay_extra seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:56:00 mutant 271/525 scaled pulse_arbiter16 SA16-028 stuck_zero seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:56:11 mutant 272/525 scaled pulse_arbiter16 SA16-029 delay_extra seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-20:56:11 mutant 273/525 scaled pulse_arbiter16 XA16-001 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:56:21 mutant 274/525 scaled pulse_arbiter16 XA16-002 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:56:21 mutant 275/525 scaled pulse_arbiter16 XA16-003 duplicate_hold seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:56:32 mutant 276/525 scaled pulse_arbiter16 XA16-004 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:56:32 mutant 277/525 scaled pulse_arbiter16 XA16-005 duplicate_hold seed1:A=1,C=1,B=2 seed2:A=1,C=1,B=2 seed3:A=1,C=1,B=2
-20:56:43 mutant 278/525 scaled pulse_arbiter16 XA16-006 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:56:43 mutant 279/525 scaled pulse_arbiter16 XA16-007 duplicate_hold seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:56:52 mutant 280/525 scaled pulse_arbiter16 XA16-008 invert seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:56:56 mutant 281/525 scaled pulse_arbiter16 XA16-009 duplicate_hold seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:57:03 mutant 282/525 scaled pulse_arbiter16 XA16-010 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:57:06 mutant 283/525 scaled pulse_arbiter16 XA16-011 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:57:14 mutant 284/525 scaled pulse_arbiter16 XA16-012 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:57:16 mutant 285/525 scaled pulse_arbiter16 XA16-013 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:57:24 mutant 286/525 scaled pulse_arbiter16 XA16-014 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:57:26 mutant 287/525 scaled pulse_arbiter16 XA16-015 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:57:35 mutant 288/525 scaled pulse_arbiter16 XA16-016 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:57:37 mutant 289/525 scaled pulse_arbiter16 XA16-017 boundary_const seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:57:45 mutant 290/525 scaled pulse_arbiter16 XA16-018 boundary_const seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:57:45 mutant 291/525 jitter pulse_pipeline_jitter P01+J timing seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-20:57:48 mutant 292/525 jitter pulse_pipeline_jitter P02+J timing seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:57:51 mutant 293/525 jitter pulse_pipeline_jitter P03+J timing seed1:A=0,C=2,B=1 seed2:A=0,C=2,B=1 seed3:A=0,C=2,B=1
-20:57:53 mutant 294/525 jitter pulse_pipeline_jitter P04+J timing seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:57:57 mutant 295/525 jitter pulse_pipeline_jitter P05+J remove_pulse seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:57:59 mutant 296/525 jitter pulse_pipeline_jitter P06+J remove_pulse seed1:A=5,C=5,B=1 seed2:A=5,C=5,B=1 seed3:A=5,C=5,B=1
-20:58:03 mutant 297/525 jitter pulse_pipeline_jitter P07+J duplicate_pulse seed1:A=2,C=1,B=1 seed2:A=2,C=1,B=2 seed3:A=2,C=1,B=1
-20:58:04 mutant 298/525 jitter pulse_pipeline_jitter P08+J duplicate_pulse seed1:A=6,C=6,B=1 seed2:A=7,C=7,B=1 seed3:A=6,C=6,B=3
-20:58:08 mutant 299/525 jitter pulse_pipeline_jitter P09+J corrupt_dest seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=4
-20:58:12 mutant 300/525 jitter pulse_pipeline_jitter P10+J corrupt_dest seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:58:14 mutant 301/525 jitter pulse_pipeline_jitter P11+J timing seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-20:58:17 mutant 302/525 jitter pulse_pipeline_jitter P12+J swap_order seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:58:19 mutant 303/525 jitter pulse_pipeline_jitter P13+J remove_pulse seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-20:58:23 mutant 304/525 jitter pulse_pipeline_jitter SJ001 and_to_or seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:58:25 mutant 305/525 jitter pulse_pipeline_jitter SJ002 or_to_and seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:58:30 mutant 306/525 jitter pulse_pipeline_jitter SJ003 eq_to_ne seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:58:32 mutant 307/525 jitter pulse_pipeline_jitter SJ004 eq_to_ne seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:58:35 mutant 308/525 jitter pulse_pipeline_jitter SJ005 eq_to_ne seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:58:37 mutant 309/525 jitter pulse_pipeline_jitter SJ006 ne_to_eq seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:58:41 mutant 310/525 jitter pulse_pipeline_jitter SJ007 minus_plus seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:58:43 mutant 311/525 jitter pulse_pipeline_jitter SJ008 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:58:47 mutant 312/525 jitter pulse_pipeline_jitter SJ009 delay_extra seed1:A=3,C=1,B=1 seed2:A=3,C=1,B=1 seed3:A=3,C=1,B=1
-20:58:49 mutant 313/525 jitter pulse_pipeline_jitter SJ010 stuck_zero seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:58:52 mutant 314/525 jitter pulse_pipeline_jitter SJ011 delay_extra seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:58:54 mutant 315/525 jitter pulse_pipeline_jitter SJ012 stuck_zero seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:58:59 mutant 316/525 jitter pulse_pipeline_jitter SJ013 delay_extra seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:59:01 mutant 317/525 jitter pulse_pipeline_jitter SJ014 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:59:05 mutant 318/525 jitter pulse_pipeline_jitter SJ015 delay_extra seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:59:07 mutant 319/525 jitter pulse_pipeline_jitter SJ016 stuck_zero seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:59:11 mutant 320/525 jitter pulse_pipeline_jitter SJ017 delay_extra seed1:A=3,C=1,B=1 seed2:A=3,C=1,B=1 seed3:A=3,C=1,B=1
-20:59:13 mutant 321/525 jitter pulse_pipeline_jitter XJ001 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:59:17 mutant 322/525 jitter pulse_pipeline_jitter XJ002 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:59:19 mutant 323/525 jitter pulse_pipeline_jitter XJ003 duplicate_hold seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:59:22 mutant 324/525 jitter pulse_pipeline_jitter XJ004 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:59:24 mutant 325/525 jitter pulse_pipeline_jitter XJ005 duplicate_hold seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:59:28 mutant 326/525 jitter pulse_pipeline_jitter XJ006 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:59:32 mutant 327/525 jitter pulse_pipeline_jitter XJ007 duplicate_hold seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-20:59:34 mutant 328/525 jitter pulse_pipeline_jitter XJ008 invert seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:59:38 mutant 329/525 jitter pulse_pipeline_jitter XJ009 duplicate_hold seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:59:40 mutant 330/525 jitter pulse_pipeline_jitter XJ010 invert seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:59:43 mutant 331/525 jitter pulse_pipeline_jitter XJ011 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:59:45 mutant 332/525 jitter pulse_pipeline_jitter XJ012 negate_condition seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:59:49 mutant 333/525 jitter pulse_pipeline_jitter XJ013 drop_conjunct seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-20:59:51 mutant 334/525 jitter pulse_pipeline_jitter XJ014 boundary_const seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:59:54 mutant 335/525 jitter pulse_pipeline_jitter XJ015 boundary_const seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:59:56 mutant 336/525 jitter pulse_pipeline_jitter XJ016 boundary_const seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-20:59:59 mutant 337/525 jitter pulse_pipeline_jitter XJ017 boundary_const seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:00:01 mutant 338/525 jitter_added pulse_fifo_jitter F01+J timing seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:00:05 mutant 339/525 jitter_added pulse_fifo_jitter F02+J remove_pulse seed1:A=4,C=4,B=2 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=2
-21:00:07 mutant 340/525 jitter_added pulse_fifo_jitter F03+J remove_pulse seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:00:11 mutant 341/525 jitter_added pulse_fifo_jitter F04+J duplicate_pulse seed1:A=4,C=4,B=2 seed2:A=4,C=4,B=2 seed3:A=4,C=4,B=2
-21:00:13 mutant 342/525 jitter_added pulse_fifo_jitter F05+J duplicate_pulse seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:00:18 mutant 343/525 jitter_added pulse_fifo_jitter F06+J swap_order seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:00:19 mutant 344/525 jitter_added pulse_fifo_jitter F07+J swap_order seed1:A=6,C=6,B=0 seed2:A=6,C=6,B=0 seed3:A=6,C=6,B=0
-21:00:24 mutant 345/525 jitter_added pulse_fifo_jitter F08+J corrupt_dest seed1:A=6,C=6,B=3 seed2:A=9,C=9,B=2 seed3:A=6,C=6,B=4
-21:00:25 mutant 346/525 jitter_added pulse_fifo_jitter F09+J remove_pulse seed1:A=3,C=3,B=3 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=3
-21:00:31 mutant 347/525 jitter_added pulse_fifo_jitter F10+J corrupt_dest seed1:A=6,C=6,B=3 seed2:A=9,C=9,B=2 seed3:A=6,C=6,B=4
-21:00:31 mutant 348/525 jitter_added pulse_fifo_jitter F11+J timing seed1:A=3,C=3,B=3 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=3
-21:00:37 mutant 349/525 jitter_added pulse_fifo_jitter JS-fifo-01 no_clamp seed1:A=6,C=6,B=3 seed2:A=6,C=6,B=2 seed3:A=6,C=6,B=3
-21:00:38 mutant 350/525 jitter_added pulse_fifo_jitter JS-fifo-02 overtaking seed1:A=3,C=3,B=2 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=2
-21:00:44 mutant 351/525 jitter_added pulse_fifo_jitter JS-fifo-03 merge_with_waiting seed1:A=5,C=5,B=4 seed2:A=5,C=5,B=2 seed3:A=5,C=5,B=7
-21:00:46 mutant 352/525 jitter_added pulse_fifo_jitter JS-fifo-04 lost_zero_delay seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:00:51 mutant 353/525 jitter_added pulse_fifo_jitter JS-fifo-05 ignores_order seed1:A=6,C=6,B=0 seed2:A=7,C=7,B=2 seed3:A=7,C=7,B=4
-21:00:53 mutant 354/525 jitter_added pulse_fifo_jitter JS-fifo-06 wrong_payload_slot seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:00:58 mutant 355/525 jitter_added pulse_fifo_jitter JS-fifo-07 lost_shift seed1:A=3,C=3,B=2 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=2
-21:01:00 mutant 356/525 jitter_added pulse_fifo_jitter JS-fifo-08 stale_payload seed1:A=3,C=3,B=2 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=2
-21:01:04 mutant 357/525 jitter_added pulse_fifo_jitter JS-fifo-09 duplicate_slot seed1:A=5,C=5,B=3 seed2:A=5,C=5,B=4 seed3:A=5,C=5,B=4
-21:01:07 mutant 358/525 jitter_added pulse_arbiter_jitter A01+J arbitration seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:01:12 mutant 359/525 jitter_added pulse_arbiter_jitter A02+J arbitration seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:01:14 mutant 360/525 jitter_added pulse_arbiter_jitter A03+J arbitration seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:01:18 mutant 361/525 jitter_added pulse_arbiter_jitter A04+J timing seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-21:01:20 mutant 362/525 jitter_added pulse_arbiter_jitter A05+J timing seed1:A=4,C=4,B=3 seed2:A=4,C=4,B=5 seed3:A=4,C=4,B=1
-21:01:24 mutant 363/525 jitter_added pulse_arbiter_jitter A06+J remove_pulse seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:01:28 mutant 364/525 jitter_added pulse_arbiter_jitter A07+J duplicate_pulse seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-21:01:30 mutant 365/525 jitter_added pulse_arbiter_jitter A08+J remove_pulse seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:01:34 mutant 366/525 jitter_added pulse_arbiter_jitter A09+J corrupt_dest seed1:A=5,C=5,B=2 seed2:A=5,C=5,B=7 seed3:A=5,C=5,B=4
-21:01:36 mutant 367/525 jitter_added pulse_arbiter_jitter A10+J duplicate_pulse seed1:A=5,C=5,B=1 seed2:A=5,C=5,B=1 seed3:A=5,C=5,B=5
-21:01:42 mutant 368/525 jitter_added pulse_arbiter_jitter A11+J arbitration seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-21:01:42 mutant 369/525 jitter_added pulse_arbiter_jitter JS-arbiter-01 no_clamp seed1:A=6,C=6,B=1 seed2:A=6,C=6,B=1 seed3:A=6,C=6,B=1
-21:01:50 mutant 370/525 jitter_added pulse_arbiter_jitter JS-arbiter-02 overtaking seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-21:01:50 mutant 371/525 jitter_added pulse_arbiter_jitter JS-arbiter-03 merge_with_waiting seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:01:54 mutant 372/525 jitter_added pulse_arbiter_jitter JS-arbiter-04 lost_zero_delay seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:01:57 mutant 373/525 jitter_added pulse_arbiter_jitter JS-arbiter-05 ignores_order seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-21:02:00 mutant 374/525 jitter_added pulse_arbiter_jitter JS-arbiter-06 wrong_payload_slot seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:02:03 mutant 375/525 jitter_added pulse_arbiter_jitter JS-arbiter-07 lost_shift seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:02:05 mutant 376/525 jitter_added pulse_arbiter_jitter JS-arbiter-08 stale_payload seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:02:09 mutant 377/525 jitter_added pulse_arbiter_jitter JS-arbiter-09 duplicate_slot seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:02:11 mutant 378/525 interface_faults pulse_pipeline I-pipeline-01 lost_first:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:02:15 mutant 379/525 interface_faults pulse_pipeline I-pipeline-02 lost_periodic:out_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:02:19 mutant 380/525 interface_faults pulse_pipeline I-pipeline-03 lost_rare:out_p seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-21:02:20 mutant 381/525 interface_faults pulse_pipeline I-pipeline-04 duplicate_echo:out_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:02:25 mutant 382/525 interface_faults pulse_pipeline I-pipeline-05 late_periodic:out_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:02:27 mutant 383/525 interface_faults pulse_pipeline I-pipeline-06 bit_swap:out_id seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:02:31 mutant 384/525 interface_faults pulse_pipeline I-pipeline-07 stale_data:out_id seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:02:33 mutant 385/525 interface_faults pulse_pipeline I-pipeline-08 corrupt_rare:out_id seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=1
-21:02:36 mutant 386/525 interface_faults pulse_pipeline I-pipeline-09 bit_swap:out_dst seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:02:38 mutant 387/525 interface_faults pulse_pipeline I-pipeline-10 stale_data:out_dst seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:02:42 mutant 388/525 interface_faults pulse_pipeline I-pipeline-11 corrupt_rare:out_dst seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=1
-21:02:44 mutant 389/525 interface_faults pulse_pipeline I-pipeline-12 lost_first:rej_p seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-21:02:47 mutant 390/525 interface_faults pulse_pipeline I-pipeline-13 lost_periodic:rej_p seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-21:02:49 mutant 391/525 interface_faults pulse_pipeline I-pipeline-14 lost_rare:rej_p seed1:A=5,C=5,B=0 seed2:A=5,C=5,B=0 seed3:A=5,C=5,B=0
-21:02:52 mutant 392/525 interface_faults pulse_pipeline I-pipeline-15 duplicate_echo:rej_p seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-21:02:54 mutant 393/525 interface_faults pulse_pipeline I-pipeline-16 late_periodic:rej_p seed1:A=9,C=4,B=1 seed2:A=8,C=4,B=1 seed3:A=6,C=4,B=1
-21:02:58 mutant 394/525 interface_faults pulse_pipeline I-pipeline-17 lost_back_to_back:rej_p seed1:A=5,C=5,B=1 seed2:A=5,C=5,B=1 seed3:A=5,C=5,B=1
-21:02:59 mutant 395/525 interface_faults pulse_fifo I-fifo-01 lost_first:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:03:03 mutant 396/525 interface_faults pulse_fifo I-fifo-02 lost_periodic:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:03:03 mutant 397/525 interface_faults pulse_fifo I-fifo-03 lost_rare:out_p seed1:A=3,C=3,B=8 seed2:A=3,C=3,B=0 seed3:A=3,C=3,B=0
-21:03:07 mutant 398/525 interface_faults pulse_fifo I-fifo-04 duplicate_echo:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:03:07 mutant 399/525 interface_faults pulse_fifo I-fifo-05 late_periodic:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:03:12 mutant 400/525 interface_faults pulse_fifo I-fifo-06 lost_back_to_back:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:03:12 mutant 401/525 interface_faults pulse_fifo I-fifo-07 bit_swap:out_data seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:03:16 mutant 402/525 interface_faults pulse_fifo I-fifo-08 stale_data:out_data seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:03:17 mutant 403/525 interface_faults pulse_fifo I-fifo-09 corrupt_rare:out_data seed1:A=3,C=3,B=3 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=4
-21:03:22 mutant 404/525 interface_faults pulse_fifo I-fifo-10 lost_first:ovf_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:03:22 mutant 405/525 interface_faults pulse_fifo I-fifo-11 lost_periodic:ovf_p seed1:A=7,C=7,B=10 seed2:A=7,C=7,B=4 seed3:A=9,C=9,B=4
-21:03:29 mutant 406/525 interface_faults pulse_fifo I-fifo-12 lost_rare:ovf_p seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-21:03:29 mutant 407/525 interface_faults pulse_fifo I-fifo-13 duplicate_echo:ovf_p seed1:A=7,C=7,B=3 seed2:A=7,C=7,B=4 seed3:A=6,C=6,B=4
-21:03:32 mutant 408/525 interface_faults pulse_fifo I-fifo-14 late_periodic:ovf_p seed1:A=8,C=2,B=1 seed2:A=7,C=2,B=1 seed3:A=7,C=2,B=1
-21:03:34 mutant 409/525 interface_faults pulse_fifo I-fifo-15 lost_back_to_back:ovf_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:03:36 mutant 410/525 interface_faults pulse_fifo I-fifo-16 lost_first:unf_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:03:39 mutant 411/525 interface_faults pulse_fifo I-fifo-17 lost_periodic:unf_p seed1:A=6,C=6,B=3 seed2:A=6,C=6,B=2 seed3:A=8,C=8,B=3
-21:03:42 mutant 412/525 interface_faults pulse_fifo I-fifo-18 lost_rare:unf_p seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-21:03:44 mutant 413/525 interface_faults pulse_fifo I-fifo-19 duplicate_echo:unf_p seed1:A=6,C=6,B=3 seed2:A=6,C=6,B=2 seed3:A=6,C=6,B=3
-21:03:47 mutant 414/525 interface_faults pulse_fifo I-fifo-20 late_periodic:unf_p seed1:A=6,C=2,B=1 seed2:A=6,C=2,B=1 seed3:A=6,C=2,B=1
-21:03:49 mutant 415/525 interface_faults pulse_fifo I-fifo-21 lost_back_to_back:unf_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:03:53 mutant 416/525 interface_faults pulse_fifo I-fifo-22 level_lag:count seed1:A=0,C=5,B=5 seed2:A=0,C=5,B=2 seed3:A=0,C=5,B=6
-21:03:54 mutant 417/525 interface_faults pulse_fifo I-fifo-23 level_saturation:count seed1:A=4,C=1,B=1 seed2:A=4,C=1,B=1 seed3:A=4,C=1,B=1
-21:03:59 mutant 418/525 interface_faults pulse_arbiter I-arbiter-01 lost_first:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:04:00 mutant 419/525 interface_faults pulse_arbiter I-arbiter-02 lost_periodic:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:04:06 mutant 420/525 interface_faults pulse_arbiter I-arbiter-03 lost_rare:gnt_p seed1:A=3,C=3,B=3 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=1
-21:04:06 mutant 421/525 interface_faults pulse_arbiter I-arbiter-04 duplicate_echo:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:04:13 mutant 422/525 interface_faults pulse_arbiter I-arbiter-05 late_periodic:gnt_p seed1:A=0,C=1,B=1 seed2:A=0,C=1,B=1 seed3:A=0,C=1,B=1
-21:04:13 mutant 423/525 interface_faults pulse_arbiter I-arbiter-06 misrouted_channel:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:04:18 mutant 424/525 interface_faults pulse_arbiter I-arbiter-07 stuck_channel:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:04:19 mutant 425/525 interface_faults pulse_arbiter I-arbiter-08 lost_first:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:04:23 mutant 426/525 interface_faults pulse_arbiter I-arbiter-09 lost_periodic:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:04:24 mutant 427/525 interface_faults pulse_arbiter I-arbiter-10 lost_rare:drop_p seed1:A=3,C=3,B=8 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=1
-21:04:30 mutant 428/525 interface_faults pulse_arbiter I-arbiter-11 duplicate_echo:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:04:30 mutant 429/525 interface_faults pulse_arbiter I-arbiter-12 late_periodic:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:04:39 mutant 430/525 interface_faults pulse_arbiter I-arbiter-13 lost_back_to_back:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:04:39 mutant 431/525 interface_faults pulse_arbiter I-arbiter-14 misrouted_channel:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:04:45 mutant 432/525 interface_faults pulse_arbiter I-arbiter-15 stuck_channel:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:04:45 mutant 433/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-01 lost_first:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:04:50 mutant 434/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-02 lost_periodic:out_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:04:52 mutant 435/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-03 lost_rare:out_p seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-21:04:57 mutant 436/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-04 duplicate_echo:out_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:05:00 mutant 437/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-05 late_periodic:out_p seed1:A=3,C=2,B=1 seed2:A=3,C=2,B=1 seed3:A=3,C=2,B=1
-21:05:04 mutant 438/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-06 bit_swap:out_id seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:05:06 mutant 439/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-07 stale_data:out_id seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:05:12 mutant 440/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-08 corrupt_rare:out_id seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=1
-21:05:12 mutant 441/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-09 bit_swap:out_dst seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:05:18 mutant 442/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-10 stale_data:out_dst seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:05:18 mutant 443/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-11 corrupt_rare:out_dst seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=1
-21:05:25 mutant 444/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-12 lost_first:rej_p seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-21:05:25 mutant 445/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-13 lost_periodic:rej_p seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-21:05:32 mutant 446/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-14 lost_rare:rej_p seed1:A=5,C=5,B=0 seed2:A=5,C=5,B=0 seed3:A=5,C=5,B=0
-21:05:32 mutant 447/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-15 duplicate_echo:rej_p seed1:A=4,C=4,B=1 seed2:A=4,C=4,B=1 seed3:A=4,C=4,B=1
-21:05:38 mutant 448/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-16 late_periodic:rej_p seed1:A=9,C=4,B=1 seed2:A=8,C=4,B=1 seed3:A=6,C=4,B=1
-21:05:38 mutant 449/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-17 lost_back_to_back:rej_p seed1:A=5,C=5,B=1 seed2:A=5,C=5,B=1 seed3:A=5,C=5,B=1
-21:05:46 mutant 450/525 interface_faults pulse_fifo64 I-fifo64-01 lost_first:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:05:46 mutant 451/525 interface_faults pulse_fifo64 I-fifo64-02 lost_periodic:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:05:53 mutant 452/525 interface_faults pulse_fifo64 I-fifo64-03 lost_rare:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:05:53 mutant 453/525 interface_faults pulse_fifo64 I-fifo64-04 duplicate_echo:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:01 mutant 454/525 interface_faults pulse_fifo64 I-fifo64-05 late_periodic:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:01 mutant 455/525 interface_faults pulse_fifo64 I-fifo64-06 lost_back_to_back:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:08 mutant 456/525 interface_faults pulse_fifo64 I-fifo64-07 bit_swap:out_data seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:08 mutant 457/525 interface_faults pulse_fifo64 I-fifo64-08 stale_data:out_data seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:16 mutant 458/525 interface_faults pulse_fifo64 I-fifo64-09 corrupt_rare:out_data seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:16 mutant 459/525 interface_faults pulse_fifo64 I-fifo64-10 lost_first:ovf_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:22 mutant 460/525 interface_faults pulse_fifo64 I-fifo64-11 lost_periodic:ovf_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:31 mutant 461/525 interface_faults pulse_fifo64 I-fifo64-12 lost_rare:ovf_p seed1:A=0,C=0,B=9 seed2:A=0,C=0,B=6 seed3:A=0,C=0,B=6
-21:06:31 mutant 462/525 interface_faults pulse_fifo64 I-fifo64-13 duplicate_echo:ovf_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:37 mutant 463/525 interface_faults pulse_fifo64 I-fifo64-14 late_periodic:ovf_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:39 mutant 464/525 interface_faults pulse_fifo64 I-fifo64-15 lost_back_to_back:ovf_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:44 mutant 465/525 interface_faults pulse_fifo64 I-fifo64-16 lost_first:unf_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:46 mutant 466/525 interface_faults pulse_fifo64 I-fifo64-17 lost_periodic:unf_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:06:52 mutant 467/525 interface_faults pulse_fifo64 I-fifo64-18 lost_rare:unf_p seed1:A=2,C=2,B=7 seed2:A=2,C=2,B=2 seed3:A=2,C=2,B=5
-21:06:53 mutant 468/525 interface_faults pulse_fifo64 I-fifo64-19 duplicate_echo:unf_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:07:00 mutant 469/525 interface_faults pulse_fifo64 I-fifo64-20 late_periodic:unf_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:07:01 mutant 470/525 interface_faults pulse_fifo64 I-fifo64-21 lost_back_to_back:unf_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:07:15 mutant 471/525 interface_faults pulse_fifo64 I-fifo64-22 level_lag:count seed1:A=0,C=1,B=1 seed2:A=0,C=1,B=1 seed3:A=0,C=1,B=1
-21:07:15 mutant 472/525 interface_faults pulse_fifo64 I-fifo64-23 level_saturation:count seed1:A=0,C=1,B=1 seed2:A=0,C=1,B=1 seed3:A=0,C=1,B=1
-21:07:24 mutant 473/525 interface_faults pulse_arbiter16 I-arbiter16-01 lost_first:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:07:25 mutant 474/525 interface_faults pulse_arbiter16 I-arbiter16-02 lost_periodic:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:07:34 mutant 475/525 interface_faults pulse_arbiter16 I-arbiter16-03 lost_rare:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:07:35 mutant 476/525 interface_faults pulse_arbiter16 I-arbiter16-04 duplicate_echo:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:07:44 mutant 477/525 interface_faults pulse_arbiter16 I-arbiter16-05 late_periodic:gnt_p seed1:A=5,C=1,B=1 seed2:A=23,C=1,B=1 seed3:A=79,C=1,B=1
-21:07:45 mutant 478/525 interface_faults pulse_arbiter16 I-arbiter16-06 misrouted_channel:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:07:54 mutant 479/525 interface_faults pulse_arbiter16 I-arbiter16-07 stuck_channel:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:07:55 mutant 480/525 interface_faults pulse_arbiter16 I-arbiter16-08 lost_first:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:08:04 mutant 481/525 interface_faults pulse_arbiter16 I-arbiter16-09 lost_periodic:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:08:05 mutant 482/525 interface_faults pulse_arbiter16 I-arbiter16-10 lost_rare:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:08:15 mutant 483/525 interface_faults pulse_arbiter16 I-arbiter16-11 duplicate_echo:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:08:15 mutant 484/525 interface_faults pulse_arbiter16 I-arbiter16-12 late_periodic:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:08:25 mutant 485/525 interface_faults pulse_arbiter16 I-arbiter16-13 lost_back_to_back:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:08:25 mutant 486/525 interface_faults pulse_arbiter16 I-arbiter16-14 misrouted_channel:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:08:35 mutant 487/525 interface_faults pulse_arbiter16 I-arbiter16-15 stuck_channel:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:08:35 mutant 488/525 interface_faults pulse_fifo_jitter I-fifo_jitter-01 lost_first:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:08:35 mutant 489/525 interface_faults pulse_fifo_jitter I-fifo_jitter-02 lost_periodic:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:08:40 mutant 490/525 interface_faults pulse_fifo_jitter I-fifo_jitter-03 lost_rare:out_p seed1:A=3,C=3,B=8 seed2:A=3,C=3,B=0 seed3:A=3,C=3,B=0
-21:08:41 mutant 491/525 interface_faults pulse_fifo_jitter I-fifo_jitter-04 duplicate_echo:out_p seed1:A=3,C=3,B=2 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=2
-21:08:45 mutant 492/525 interface_faults pulse_fifo_jitter I-fifo_jitter-05 late_periodic:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:08:46 mutant 493/525 interface_faults pulse_fifo_jitter I-fifo_jitter-06 lost_back_to_back:out_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:08:49 mutant 494/525 interface_faults pulse_fifo_jitter I-fifo_jitter-07 bit_swap:out_data seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:08:51 mutant 495/525 interface_faults pulse_fifo_jitter I-fifo_jitter-08 stale_data:out_data seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:08:54 mutant 496/525 interface_faults pulse_fifo_jitter I-fifo_jitter-09 corrupt_rare:out_data seed1:A=3,C=3,B=3 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=4
-21:08:56 mutant 497/525 interface_faults pulse_fifo_jitter I-fifo_jitter-10 lost_first:ovf_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:08:59 mutant 498/525 interface_faults pulse_fifo_jitter I-fifo_jitter-11 lost_periodic:ovf_p seed1:A=7,C=7,B=10 seed2:A=7,C=7,B=4 seed3:A=9,C=9,B=4
-21:09:02 mutant 499/525 interface_faults pulse_fifo_jitter I-fifo_jitter-12 lost_rare:ovf_p seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-21:09:03 mutant 500/525 interface_faults pulse_fifo_jitter I-fifo_jitter-13 duplicate_echo:ovf_p seed1:A=7,C=7,B=3 seed2:A=7,C=7,B=4 seed3:A=6,C=6,B=4
-21:09:07 mutant 501/525 interface_faults pulse_fifo_jitter I-fifo_jitter-14 late_periodic:ovf_p seed1:A=8,C=2,B=1 seed2:A=7,C=2,B=1 seed3:A=7,C=2,B=1
-21:09:08 mutant 502/525 interface_faults pulse_fifo_jitter I-fifo_jitter-15 lost_back_to_back:ovf_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:09:12 mutant 503/525 interface_faults pulse_fifo_jitter I-fifo_jitter-16 lost_first:unf_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:09:13 mutant 504/525 interface_faults pulse_fifo_jitter I-fifo_jitter-17 lost_periodic:unf_p seed1:A=6,C=6,B=3 seed2:A=6,C=6,B=2 seed3:A=8,C=8,B=3
-21:09:18 mutant 505/525 interface_faults pulse_fifo_jitter I-fifo_jitter-18 lost_rare:unf_p seed1:A=0,C=0,B=0 seed2:A=0,C=0,B=0 seed3:A=0,C=0,B=0
-21:09:18 mutant 506/525 interface_faults pulse_fifo_jitter I-fifo_jitter-19 duplicate_echo:unf_p seed1:A=6,C=6,B=3 seed2:A=6,C=6,B=2 seed3:A=6,C=6,B=3
-21:09:22 mutant 507/525 interface_faults pulse_fifo_jitter I-fifo_jitter-20 late_periodic:unf_p seed1:A=6,C=2,B=1 seed2:A=6,C=2,B=1 seed3:A=6,C=2,B=1
-21:09:23 mutant 508/525 interface_faults pulse_fifo_jitter I-fifo_jitter-21 lost_back_to_back:unf_p seed1:A=2,C=2,B=1 seed2:A=2,C=2,B=1 seed3:A=2,C=2,B=1
-21:09:28 mutant 509/525 interface_faults pulse_fifo_jitter I-fifo_jitter-22 level_lag:count seed1:A=0,C=5,B=5 seed2:A=0,C=5,B=2 seed3:A=0,C=5,B=6
-21:09:28 mutant 510/525 interface_faults pulse_fifo_jitter I-fifo_jitter-23 level_saturation:count seed1:A=4,C=1,B=1 seed2:A=4,C=1,B=1 seed3:A=4,C=1,B=1
-21:09:33 mutant 511/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-01 lost_first:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:09:34 mutant 512/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-02 lost_periodic:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:09:38 mutant 513/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-03 lost_rare:gnt_p seed1:A=3,C=3,B=3 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=1
-21:09:39 mutant 514/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-04 duplicate_echo:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:09:43 mutant 515/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-05 late_periodic:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:09:44 mutant 516/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-06 misrouted_channel:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:09:49 mutant 517/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-07 stuck_channel:gnt_p seed1:A=1,C=1,B=1 seed2:A=1,C=1,B=1 seed3:A=1,C=1,B=1
-21:09:50 mutant 518/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-08 lost_first:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:09:55 mutant 519/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-09 lost_periodic:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:09:57 mutant 520/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-10 lost_rare:drop_p seed1:A=3,C=3,B=8 seed2:A=3,C=3,B=2 seed3:A=3,C=3,B=1
-21:10:02 mutant 521/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-11 duplicate_echo:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:10:04 mutant 522/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-12 late_periodic:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:10:08 mutant 523/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-13 lost_back_to_back:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:10:10 mutant 524/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-14 misrouted_channel:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
-21:10:13 mutant 525/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-15 stuck_channel:drop_p seed1:A=3,C=3,B=1 seed2:A=3,C=3,B=1 seed3:A=3,C=3,B=1
+04:45:47 environment {"cpu": "Intel(R) Xeon(R) Processor @ 2.60GHz", "cores": 2, "mem_mb": 1982, "os": "Linux-6.1.190+-x86_64-with-glibc2.41", "python": "3.13.18", "cocotb": "2.1.0", "verilator": "Verilator 5.055 devel rev v5.054-669-g5e643a06f (mod)", "yosys": "Yosys 0.72+34 (git sha1 f91aacab1, Release, Clang /usr/bin/clang++ 21.1.8)", "sby": "SBY v0.71-7-gb21f778"}
+04:45:47 seeds [1, 2, 3, 4, 5, 6]
+04:45:59 mutant 1/525 handwritten pulse_pipeline P01 timing seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+04:45:59 mutant 2/525 handwritten pulse_pipeline P02 timing seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:46:09 mutant 3/525 handwritten pulse_pipeline P03 timing seed1:A=0,C=1,B=1,F=1 seed2:A=0,C=1,B=1,F=1 seed3:A=0,C=1,B=1,F=1 seed4:A=0,C=1,B=1,F=1 seed5:A=0,C=1,B=1,F=1 seed6:A=0,C=1,B=1,F=1
+04:46:09 mutant 4/525 handwritten pulse_pipeline P04 timing seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:46:15 mutant 5/525 handwritten pulse_pipeline P05 remove_pulse seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:46:18 mutant 6/525 handwritten pulse_pipeline P06 remove_pulse seed1:A=5,C=5,B=1,F=1 seed2:A=5,C=5,B=1,F=1 seed3:A=5,C=5,B=1,F=1 seed4:A=5,C=5,B=1,F=1 seed5:A=5,C=5,B=2,F=2 seed6:A=5,C=5,B=1,F=1
+04:46:24 mutant 7/525 handwritten pulse_pipeline P07 duplicate_pulse seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=2,F=2 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:46:27 mutant 8/525 handwritten pulse_pipeline P08 duplicate_pulse seed1:A=6,C=6,B=1,F=1 seed2:A=7,C=7,B=1,F=1 seed3:A=6,C=6,B=3,F=3 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=1,F=1 seed6:A=6,C=6,B=2,F=2
+04:46:32 mutant 9/525 handwritten pulse_pipeline P09 corrupt_dest seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=4,F=4 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=2,F=2
+04:46:43 mutant 10/525 handwritten pulse_pipeline P10 corrupt_dest seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+04:46:43 mutant 11/525 handwritten pulse_pipeline P11 timing seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+04:46:49 mutant 12/525 handwritten pulse_pipeline P12 swap_order seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:46:51 mutant 13/525 handwritten pulse_pipeline P13 remove_pulse seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=3,F=3 seed6:A=3,C=3,B=1,F=1
+04:46:58 mutant 14/525 mechanical pulse_pipeline SP001 and_to_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:47:00 mutant 15/525 mechanical pulse_pipeline SP002 and_to_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:47:06 mutant 16/525 mechanical pulse_pipeline SP003 eq_to_ne seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:47:08 mutant 17/525 mechanical pulse_pipeline SP004 ne_to_eq seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:47:15 mutant 18/525 mechanical pulse_pipeline SP005 drop_not seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:47:17 mutant 19/525 mechanical pulse_pipeline SP006 minus_plus seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:47:23 mutant 20/525 mechanical pulse_pipeline SP007 minus_plus seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:47:25 mutant 21/525 mechanical pulse_pipeline SP008 const_inc seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+04:47:33 mutant 22/525 mechanical pulse_pipeline SP009 param_dec seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+04:47:34 mutant 23/525 mechanical pulse_pipeline SP010 stuck_zero seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+04:47:44 mutant 24/525 mechanical pulse_pipeline SP011 delay_extra seed1:A=0,C=4,B=1,F=1 seed2:A=0,C=4,B=1,F=1 seed3:A=0,C=4,B=1,F=1 seed4:A=0,C=4,B=1,F=1 seed5:A=0,C=4,B=1,F=1 seed6:A=0,C=4,B=1,F=1
+04:47:44 mutant 25/525 mechanical pulse_pipeline SP012 stuck_zero seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+04:47:52 mutant 26/525 mechanical pulse_pipeline SP013 delay_extra seed1:A=4,C=4,B=6,F=6 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=4,F=4 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+04:47:53 mutant 27/525 mechanical pulse_pipeline SP014 stuck_zero seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+04:48:00 mutant 28/525 mechanical pulse_pipeline SP015 delay_extra seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:48:02 mutant 29/525 mechanical pulse_pipeline SP016 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:48:10 mutant 30/525 mechanical pulse_pipeline SP017 delay_extra seed1:A=2,C=1,B=1,F=1 seed2:A=2,C=1,B=1,F=1 seed3:A=2,C=1,B=1,F=1 seed4:A=2,C=1,B=1,F=1 seed5:A=2,C=1,B=1,F=1 seed6:A=2,C=1,B=1,F=1
+04:48:11 mutant 31/525 mechanical pulse_pipeline SP018 stuck_zero seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:48:20 mutant 32/525 mechanical pulse_pipeline SP019 delay_extra seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:48:21 mutant 33/525 mechanical pulse_pipeline SP020 stuck_zero seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:48:30 mutant 34/525 mechanical pulse_pipeline SP021 delay_extra seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:48:31 mutant 35/525 mechanical pulse_pipeline SP022 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:48:40 mutant 36/525 mechanical pulse_pipeline SP023 delay_extra seed1:A=2,C=1,B=1,F=1 seed2:A=2,C=1,B=1,F=1 seed3:A=2,C=1,B=1,F=1 seed4:A=2,C=1,B=1,F=1 seed5:A=2,C=1,B=1,F=1 seed6:A=2,C=1,B=1,F=1
+04:48:41 mutant 37/525 mechanical pulse_pipeline SP024 stuck_zero seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:48:50 mutant 38/525 mechanical pulse_pipeline SP025 delay_extra seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:48:50 mutant 39/525 mechanical pulse_pipeline SP026 stuck_zero seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:49:00 mutant 40/525 mechanical pulse_pipeline SP027 delay_extra seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:49:00 mutant 41/525 new_operators pulse_pipeline XP001 duplicate_hold seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+04:49:09 mutant 42/525 new_operators pulse_pipeline XP002 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:49:17 mutant 43/525 new_operators pulse_pipeline XP003 duplicate_hold seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+04:49:18 mutant 44/525 new_operators pulse_pipeline XP004 invert seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:49:27 mutant 45/525 new_operators pulse_pipeline XP005 duplicate_hold seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:49:27 mutant 46/525 new_operators pulse_pipeline XP006 invert seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:49:36 mutant 47/525 new_operators pulse_pipeline XP007 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:49:37 mutant 48/525 new_operators pulse_pipeline XP008 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:49:45 mutant 49/525 new_operators pulse_pipeline XP009 duplicate_hold seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:49:46 mutant 50/525 new_operators pulse_pipeline XP010 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:49:54 mutant 51/525 new_operators pulse_pipeline XP011 duplicate_hold seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:49:55 mutant 52/525 new_operators pulse_pipeline XP012 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:50:03 mutant 53/525 new_operators pulse_pipeline XP013 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:50:04 mutant 54/525 new_operators pulse_pipeline XP014 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:50:13 mutant 55/525 new_operators pulse_pipeline XP015 duplicate_hold seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:50:13 mutant 56/525 new_operators pulse_pipeline XP016 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:50:22 mutant 57/525 new_operators pulse_pipeline XP017 duplicate_hold seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:50:22 mutant 58/525 new_operators pulse_pipeline XP018 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:50:31 mutant 59/525 new_operators pulse_pipeline XP019 negate_condition seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:50:31 mutant 60/525 new_operators pulse_pipeline XP020 negate_condition seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:50:40 mutant 61/525 new_operators pulse_pipeline XP021 drop_conjunct seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:50:40 mutant 62/525 new_operators pulse_pipeline XP022 drop_conjunct seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:50:50 mutant 63/525 new_operators pulse_pipeline XP023 boundary_const seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:50:50 mutant 64/525 new_operators pulse_pipeline XP024 boundary_const seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:50:58 mutant 65/525 handwritten pulse_fifo F01 timing seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:50:58 mutant 66/525 handwritten pulse_fifo F02 remove_pulse seed1:A=4,C=4,B=2,F=2 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=2,F=2 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=2,F=2
+04:51:06 mutant 67/525 handwritten pulse_fifo F03 remove_pulse seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:51:06 mutant 68/525 handwritten pulse_fifo F04 duplicate_pulse seed1:A=4,C=4,B=2,F=2 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=2,F=2 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=2,F=2
+04:51:15 mutant 69/525 handwritten pulse_fifo F05 duplicate_pulse seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=4,F=4 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:51:16 mutant 70/525 handwritten pulse_fifo F06 swap_order seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:51:26 mutant 71/525 handwritten pulse_fifo F07 swap_order seed1:A=6,C=6,B=0,F=12 seed2:A=6,C=6,B=0,F=7 seed3:A=6,C=6,B=0,F=11 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=5,F=5 seed6:A=6,C=6,B=5,F=5
+04:51:26 mutant 72/525 handwritten pulse_fifo F08 corrupt_dest seed1:A=6,C=6,B=3,F=3 seed2:A=9,C=9,B=2,F=2 seed3:A=6,C=6,B=4,F=4 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=3,F=3 seed6:A=6,C=6,B=3,F=3
+04:51:33 mutant 73/525 handwritten pulse_fifo F09 remove_pulse seed1:A=3,C=3,B=3,F=3 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=3,F=3 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=3,F=3
+04:51:36 mutant 74/525 handwritten pulse_fifo F10 corrupt_dest seed1:A=6,C=6,B=3,F=3 seed2:A=9,C=9,B=2,F=2 seed3:A=6,C=6,B=4,F=4 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=3,F=3 seed6:A=6,C=6,B=3,F=3
+04:51:43 mutant 75/525 handwritten pulse_fifo F11 timing seed1:A=3,C=3,B=3,F=3 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=3,F=3 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=2,F=2
+04:51:46 mutant 76/525 mechanical pulse_fifo SF001 and_to_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:51:53 mutant 77/525 mechanical pulse_fifo SF002 and_to_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:51:55 mutant 78/525 mechanical pulse_fifo SF003 and_to_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:02 mutant 79/525 mechanical pulse_fifo SF004 and_to_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:05 mutant 80/525 mechanical pulse_fifo SF005 or_to_and seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:12 mutant 81/525 mechanical pulse_fifo SF006 ne_to_eq seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:14 mutant 82/525 mechanical pulse_fifo SF007 ne_to_eq seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:20 mutant 83/525 mechanical pulse_fifo SF008 drop_not seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:23 mutant 84/525 mechanical pulse_fifo SF009 drop_not seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:29 mutant 85/525 mechanical pulse_fifo SF010 plus_minus seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:31 mutant 86/525 mechanical pulse_fifo SF011 plus_minus seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:38 mutant 87/525 mechanical pulse_fifo SF012 plus_minus seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:40 mutant 88/525 mechanical pulse_fifo SF013 minus_plus seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:47 mutant 89/525 mechanical pulse_fifo SF014 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:49 mutant 90/525 mechanical pulse_fifo SF015 delay_extra seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:52:56 mutant 91/525 mechanical pulse_fifo SF016 stuck_zero seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:53:00 mutant 92/525 mechanical pulse_fifo SF017 delay_extra seed1:A=0,C=2,B=1,F=1 seed2:A=0,C=2,B=1,F=1 seed3:A=0,C=2,B=1,F=1 seed4:A=0,C=2,B=1,F=1 seed5:A=0,C=2,B=1,F=1 seed6:A=0,C=2,B=1,F=1
+04:53:04 mutant 93/525 mechanical pulse_fifo SF018 stuck_zero seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:53:11 mutant 94/525 mechanical pulse_fifo SF019 delay_extra seed1:A=0,C=2,B=1,F=1 seed2:A=0,C=2,B=1,F=1 seed3:A=0,C=2,B=1,F=1 seed4:A=0,C=2,B=1,F=1 seed5:A=0,C=2,B=1,F=1 seed6:A=0,C=2,B=1,F=1
+04:53:12 mutant 95/525 mechanical pulse_fifo SF020 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:53:20 mutant 96/525 mechanical pulse_fifo SF021 delay_extra seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:53:22 mutant 97/525 mechanical pulse_fifo SF022 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:53:29 mutant 98/525 mechanical pulse_fifo SF023 delay_extra seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:53:30 mutant 99/525 mechanical pulse_fifo SF024 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:53:37 mutant 100/525 mechanical pulse_fifo SF025 delay_extra seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:53:38 mutant 101/525 mechanical pulse_fifo SF026 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:53:45 mutant 102/525 mechanical pulse_fifo SF027 delay_extra seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:53:47 mutant 103/525 mechanical pulse_fifo SF028 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:53:54 mutant 104/525 mechanical pulse_fifo SF029 delay_extra seed1:A=2,C=1,B=1,F=1 seed2:A=2,C=1,B=1,F=1 seed3:A=2,C=1,B=1,F=1 seed4:A=2,C=1,B=1,F=1 seed5:A=2,C=1,B=1,F=1 seed6:A=2,C=1,B=1,F=1
+04:53:55 mutant 105/525 new_operators pulse_fifo XF001 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:54:03 mutant 106/525 new_operators pulse_fifo XF002 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:54:05 mutant 107/525 new_operators pulse_fifo XF003 duplicate_hold seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:54:12 mutant 108/525 new_operators pulse_fifo XF004 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:54:13 mutant 109/525 new_operators pulse_fifo XF005 duplicate_hold seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:54:20 mutant 110/525 new_operators pulse_fifo XF006 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:54:22 mutant 111/525 new_operators pulse_fifo XF007 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:54:29 mutant 112/525 new_operators pulse_fifo XF008 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:54:31 mutant 113/525 new_operators pulse_fifo XF009 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:54:37 mutant 114/525 new_operators pulse_fifo XF010 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:54:40 mutant 115/525 new_operators pulse_fifo XF011 duplicate_hold seed1:A=3,C=3,B=3,F=3 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=4,F=4 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=2,F=2
+04:54:46 mutant 116/525 new_operators pulse_fifo XF012 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:54:49 mutant 117/525 new_operators pulse_fifo XF013 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:54:55 mutant 118/525 new_operators pulse_fifo XF014 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:54:57 mutant 119/525 new_operators pulse_fifo XF015 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:55:04 mutant 120/525 new_operators pulse_fifo XF016 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:55:06 mutant 121/525 new_operators pulse_fifo XF017 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:55:12 mutant 122/525 new_operators pulse_fifo XF018 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:55:15 mutant 123/525 new_operators pulse_fifo XF019 drop_conjunct seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:55:21 mutant 124/525 new_operators pulse_fifo XF020 drop_conjunct seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:55:23 mutant 125/525 new_operators pulse_fifo XF021 drop_conjunct seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:55:29 mutant 126/525 new_operators pulse_fifo XF022 drop_conjunct seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:55:32 mutant 127/525 new_operators pulse_fifo XF023 index_off_by_one seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:55:38 mutant 128/525 new_operators pulse_fifo XF024 index_off_by_one seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:55:41 mutant 129/525 new_operators pulse_fifo XF025 boundary_const seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:55:48 mutant 130/525 handwritten pulse_arbiter A01 arbitration seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:55:52 mutant 131/525 handwritten pulse_arbiter A02 arbitration seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:55:58 mutant 132/525 handwritten pulse_arbiter A03 arbitration seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:56:02 mutant 133/525 handwritten pulse_arbiter A04 timing seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+04:56:08 mutant 134/525 handwritten pulse_arbiter A05 timing seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=5,F=5 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=1,F=1
+04:56:11 mutant 135/525 handwritten pulse_arbiter A06 remove_pulse seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:56:25 mutant 136/525 handwritten pulse_arbiter A07 duplicate_pulse seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+04:56:25 mutant 137/525 handwritten pulse_arbiter A08 remove_pulse seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:56:30 mutant 138/525 handwritten pulse_arbiter A09 corrupt_dest seed1:A=5,C=5,B=2,F=2 seed2:A=5,C=5,B=7,F=7 seed3:A=5,C=5,B=4,F=4 seed4:A=5,C=5,B=4,F=4 seed5:A=5,C=5,B=3,F=3 seed6:A=5,C=5,B=1,F=1
+04:56:35 mutant 139/525 handwritten pulse_arbiter A10 duplicate_pulse seed1:A=5,C=5,B=1,F=1 seed2:A=5,C=5,B=1,F=1 seed3:A=5,C=5,B=5,F=5 seed4:A=5,C=5,B=1,F=1 seed5:A=5,C=5,B=5,F=5 seed6:A=5,C=5,B=2,F=2
+04:56:47 mutant 140/525 handwritten pulse_arbiter A11 arbitration seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+04:56:47 mutant 141/525 mechanical pulse_arbiter SA001 eq_to_ne seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:56:54 mutant 142/525 mechanical pulse_arbiter SA002 ne_to_eq seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:56:58 mutant 143/525 mechanical pulse_arbiter SA003 ne_to_eq seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:57:05 mutant 144/525 mechanical pulse_arbiter SA004 drop_inv seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:57:08 mutant 145/525 mechanical pulse_arbiter SA005 drop_inv seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:57:15 mutant 146/525 mechanical pulse_arbiter SA006 plus_minus seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=1,F=1
+04:57:18 mutant 147/525 mechanical pulse_arbiter SA007 plus_minus seed1:A=5,C=5,B=1,F=1 seed2:A=5,C=5,B=2,F=2 seed3:A=5,C=5,B=1,F=1 seed4:A=5,C=5,B=2,F=2 seed5:A=5,C=5,B=2,F=2 seed6:A=5,C=5,B=2,F=2
+04:57:24 mutant 148/525 mechanical pulse_arbiter SA008 plus_minus seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=1,F=1
+04:57:28 mutant 149/525 mechanical pulse_arbiter SA009 plus_minus seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+04:57:35 mutant 150/525 mechanical pulse_arbiter SA010 minus_plus seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+04:57:40 mutant 151/525 mechanical pulse_arbiter SA011 minus_plus seed1:A=3,C=1,B=1,F=1 seed2:A=3,C=1,B=1,F=1 seed3:A=3,C=1,B=1,F=1 seed4:A=3,C=1,B=1,F=1 seed5:A=3,C=1,B=1,F=1 seed6:A=3,C=1,B=1,F=1
+04:57:46 mutant 152/525 mechanical pulse_arbiter SA012 bitand_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:57:51 mutant 153/525 mechanical pulse_arbiter SA013 bitand_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:57:57 mutant 154/525 mechanical pulse_arbiter SA014 bitand_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:58:02 mutant 155/525 mechanical pulse_arbiter SA015 bitor_and seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:58:09 mutant 156/525 mechanical pulse_arbiter SA016 const_inc seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+04:58:14 mutant 157/525 mechanical pulse_arbiter SA017 param_dec seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+04:58:19 mutant 158/525 mechanical pulse_arbiter SA018 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:58:26 mutant 159/525 mechanical pulse_arbiter SA019 delay_extra seed1:A=0,C=1,B=1,F=1 seed2:A=0,C=1,B=1,F=1 seed3:A=0,C=1,B=1,F=1 seed4:A=0,C=1,B=1,F=1 seed5:A=0,C=1,B=1,F=1 seed6:A=0,C=1,B=1,F=1
+04:58:30 mutant 160/525 mechanical pulse_arbiter SA020 stuck_zero seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:58:39 mutant 161/525 mechanical pulse_arbiter SA021 delay_extra seed1:A=0,C=3,B=1,F=1 seed2:A=0,C=3,B=1,F=1 seed3:A=0,C=3,B=1,F=1 seed4:A=0,C=3,B=1,F=1 seed5:A=0,C=3,B=1,F=1 seed6:A=0,C=3,B=1,F=1
+04:58:40 mutant 162/525 mechanical pulse_arbiter SA022 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:58:50 mutant 163/525 mechanical pulse_arbiter SA023 delay_extra seed1:A=3,C=1,B=1,F=1 seed2:A=3,C=1,B=1,F=1 seed3:A=3,C=1,B=1,F=1 seed4:A=3,C=1,B=1,F=1 seed5:A=3,C=1,B=1,F=1 seed6:A=3,C=1,B=1,F=1
+04:58:50 mutant 164/525 mechanical pulse_arbiter SA024 stuck_zero seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:59:00 mutant 165/525 mechanical pulse_arbiter SA025 delay_extra seed1:A=5,C=5,B=1,F=1 seed2:A=5,C=5,B=1,F=1 seed3:A=5,C=5,B=3,F=3 seed4:A=5,C=5,B=1,F=1 seed5:A=5,C=5,B=2,F=2 seed6:A=5,C=5,B=1,F=1
+04:59:00 mutant 166/525 mechanical pulse_arbiter SA026 stuck_zero seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+04:59:19 mutant 167/525 mechanical pulse_arbiter SA027 delay_extra seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+04:59:19 mutant 168/525 mechanical pulse_arbiter SA028 stuck_zero seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+04:59:29 mutant 169/525 mechanical pulse_arbiter SA029 delay_extra seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+04:59:29 mutant 170/525 new_operators pulse_arbiter XA001 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:59:39 mutant 171/525 new_operators pulse_arbiter XA002 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:59:39 mutant 172/525 new_operators pulse_arbiter XA003 duplicate_hold seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+04:59:49 mutant 173/525 new_operators pulse_arbiter XA004 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:59:49 mutant 174/525 new_operators pulse_arbiter XA005 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:59:59 mutant 175/525 new_operators pulse_arbiter XA006 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+04:59:59 mutant 176/525 new_operators pulse_arbiter XA007 duplicate_hold seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:00:08 mutant 177/525 new_operators pulse_arbiter XA008 invert seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:00:16 mutant 178/525 new_operators pulse_arbiter XA009 duplicate_hold seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:00:18 mutant 179/525 new_operators pulse_arbiter XA010 invert seed1:A=3,C=1,B=1,F=1 seed2:A=3,C=1,B=1,F=1 seed3:A=3,C=1,B=1,F=1 seed4:A=3,C=1,B=1,F=1 seed5:A=3,C=1,B=1,F=1 seed6:A=3,C=1,B=1,F=1
+05:00:26 mutant 180/525 new_operators pulse_arbiter XA011 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:00:27 mutant 181/525 new_operators pulse_arbiter XA012 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:00:35 mutant 182/525 new_operators pulse_arbiter XA013 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:00:37 mutant 183/525 new_operators pulse_arbiter XA014 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:00:45 mutant 184/525 new_operators pulse_arbiter XA015 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:00:47 mutant 185/525 new_operators pulse_arbiter XA016 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:00:55 mutant 186/525 new_operators pulse_arbiter XA017 boundary_const seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:00:57 mutant 187/525 new_operators pulse_arbiter XA018 boundary_const seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:01:07 mutant 188/525 scaled pulse_fifo64 SF64-001 and_to_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:01:09 mutant 189/525 scaled pulse_fifo64 SF64-002 and_to_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:01:19 mutant 190/525 scaled pulse_fifo64 SF64-003 and_to_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:01:21 mutant 191/525 scaled pulse_fifo64 SF64-004 and_to_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:01:30 mutant 192/525 scaled pulse_fifo64 SF64-005 or_to_and seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:01:32 mutant 193/525 scaled pulse_fifo64 SF64-006 ne_to_eq seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:01:42 mutant 194/525 scaled pulse_fifo64 SF64-007 ne_to_eq seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:01:44 mutant 195/525 scaled pulse_fifo64 SF64-008 drop_not seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:01:55 mutant 196/525 scaled pulse_fifo64 SF64-009 drop_not seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:01:57 mutant 197/525 scaled pulse_fifo64 SF64-010 plus_minus seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:02:07 mutant 198/525 scaled pulse_fifo64 SF64-011 plus_minus seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:02:09 mutant 199/525 scaled pulse_fifo64 SF64-012 plus_minus seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:02:18 mutant 200/525 scaled pulse_fifo64 SF64-013 plus_minus seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:02:20 mutant 201/525 scaled pulse_fifo64 SF64-014 minus_plus seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:02:53 mutant 202/525 scaled pulse_fifo64 SF64-015 const_inc seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:02:53 mutant 203/525 scaled pulse_fifo64 SF64-016 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:02:53 mutant 204/525 scaled pulse_fifo64 SF64-017 delay_extra seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:02:54 mutant 205/525 scaled pulse_fifo64 SF64-018 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:03:14 mutant 206/525 scaled pulse_fifo64 SF64-019 delay_extra seed1:A=0,C=1,B=1,F=1 seed2:A=0,C=1,B=1,F=1 seed3:A=0,C=1,B=1,F=1 seed4:A=0,C=1,B=1,F=1 seed5:A=0,C=1,B=1,F=1 seed6:A=0,C=1,B=1,F=1
+05:03:14 mutant 207/525 scaled pulse_fifo64 SF64-020 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:03:25 mutant 208/525 scaled pulse_fifo64 SF64-021 delay_extra seed1:A=0,C=1,B=1,F=1 seed2:A=0,C=1,B=1,F=1 seed3:A=0,C=1,B=1,F=1 seed4:A=0,C=1,B=1,F=1 seed5:A=0,C=1,B=1,F=1 seed6:A=0,C=1,B=1,F=1
+05:03:25 mutant 209/525 scaled pulse_fifo64 SF64-022 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:03:36 mutant 210/525 scaled pulse_fifo64 SF64-023 delay_extra seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:03:36 mutant 211/525 scaled pulse_fifo64 SF64-024 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:03:47 mutant 212/525 scaled pulse_fifo64 SF64-025 delay_extra seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:03:47 mutant 213/525 scaled pulse_fifo64 SF64-026 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:03:59 mutant 214/525 scaled pulse_fifo64 SF64-027 delay_extra seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:03:59 mutant 215/525 scaled pulse_fifo64 SF64-028 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:04:10 mutant 216/525 scaled pulse_fifo64 SF64-029 delay_extra seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:04:10 mutant 217/525 scaled pulse_fifo64 SF64-030 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:04:21 mutant 218/525 scaled pulse_fifo64 SF64-031 delay_extra seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:04:21 mutant 219/525 scaled pulse_fifo64 XF64-001 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:04:33 mutant 220/525 scaled pulse_fifo64 XF64-002 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:04:33 mutant 221/525 scaled pulse_fifo64 XF64-003 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:04:45 mutant 222/525 scaled pulse_fifo64 XF64-004 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:04:45 mutant 223/525 scaled pulse_fifo64 XF64-005 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:04:56 mutant 224/525 scaled pulse_fifo64 XF64-006 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:04:56 mutant 225/525 scaled pulse_fifo64 XF64-007 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:05:07 mutant 226/525 scaled pulse_fifo64 XF64-008 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:05:07 mutant 227/525 scaled pulse_fifo64 XF64-009 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:05:19 mutant 228/525 scaled pulse_fifo64 XF64-010 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:05:21 mutant 229/525 scaled pulse_fifo64 XF64-011 duplicate_hold seed1:A=2,C=2,B=21,F=21 seed2:A=2,C=2,B=0,F=25 seed3:A=2,C=2,B=2,F=2 seed4:A=2,C=2,B=0,F=22 seed5:A=2,C=2,B=6,F=6 seed6:A=2,C=2,B=0,F=21
+05:05:30 mutant 230/525 scaled pulse_fifo64 XF64-012 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:05:33 mutant 231/525 scaled pulse_fifo64 XF64-013 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:05:41 mutant 232/525 scaled pulse_fifo64 XF64-014 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:05:44 mutant 233/525 scaled pulse_fifo64 XF64-015 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:05:52 mutant 234/525 scaled pulse_fifo64 XF64-016 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:05:55 mutant 235/525 scaled pulse_fifo64 XF64-017 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:06:05 mutant 236/525 scaled pulse_fifo64 XF64-018 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:06:08 mutant 237/525 scaled pulse_fifo64 XF64-019 drop_conjunct seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:06:17 mutant 238/525 scaled pulse_fifo64 XF64-020 drop_conjunct seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:06:21 mutant 239/525 scaled pulse_fifo64 XF64-021 drop_conjunct seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:06:30 mutant 240/525 scaled pulse_fifo64 XF64-022 drop_conjunct seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:06:33 mutant 241/525 scaled pulse_fifo64 XF64-023 index_off_by_one seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:06:43 mutant 242/525 scaled pulse_fifo64 XF64-024 index_off_by_one seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:06:46 mutant 243/525 scaled pulse_fifo64 XF64-025 boundary_const seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:06:59 mutant 244/525 scaled pulse_arbiter16 SA16-001 eq_to_ne seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:07:01 mutant 245/525 scaled pulse_arbiter16 SA16-002 ne_to_eq seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:07:14 mutant 246/525 scaled pulse_arbiter16 SA16-003 ne_to_eq seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:07:17 mutant 247/525 scaled pulse_arbiter16 SA16-004 drop_inv seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:07:29 mutant 248/525 scaled pulse_arbiter16 SA16-005 drop_inv seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:07:32 mutant 249/525 scaled pulse_arbiter16 SA16-006 plus_minus seed1:A=4,C=4,B=2,F=2 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=2,F=2 seed4:A=4,C=4,B=2,F=2 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=2,F=2
+05:07:45 mutant 250/525 scaled pulse_arbiter16 SA16-007 plus_minus seed1:A=4,C=4,B=2,F=2 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=2,F=2 seed4:A=4,C=4,B=2,F=2 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=2,F=2
+05:07:48 mutant 251/525 scaled pulse_arbiter16 SA16-008 plus_minus seed1:A=4,C=4,B=2,F=2 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=2,F=2 seed4:A=4,C=4,B=2,F=2 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=2,F=2
+05:08:01 mutant 252/525 scaled pulse_arbiter16 SA16-009 plus_minus seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:08:04 mutant 253/525 scaled pulse_arbiter16 SA16-010 minus_plus seed1:A=3,C=1,B=1,F=1 seed2:A=3,C=1,B=1,F=1 seed3:A=3,C=1,B=1,F=1 seed4:A=3,C=1,B=1,F=1 seed5:A=3,C=1,B=1,F=1 seed6:A=3,C=1,B=1,F=1
+05:08:16 mutant 254/525 scaled pulse_arbiter16 SA16-011 minus_plus seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:08:20 mutant 255/525 scaled pulse_arbiter16 SA16-012 bitand_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:08:31 mutant 256/525 scaled pulse_arbiter16 SA16-013 bitand_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:08:35 mutant 257/525 scaled pulse_arbiter16 SA16-014 bitand_or seed1:A=1,C=1,B=2,F=2 seed2:A=1,C=1,B=2,F=2 seed3:A=1,C=1,B=2,F=2 seed4:A=1,C=1,B=2,F=2 seed5:A=1,C=1,B=2,F=2 seed6:A=1,C=1,B=2,F=2
+05:08:46 mutant 258/525 scaled pulse_arbiter16 SA16-015 bitor_and seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:08:50 mutant 259/525 scaled pulse_arbiter16 SA16-016 const_inc seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+05:09:01 mutant 260/525 scaled pulse_arbiter16 SA16-017 param_dec seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+05:09:05 mutant 261/525 scaled pulse_arbiter16 SA16-018 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:09:17 mutant 262/525 scaled pulse_arbiter16 SA16-019 delay_extra seed1:A=3,C=1,B=1,F=1 seed2:A=3,C=1,B=1,F=1 seed3:A=3,C=1,B=1,F=1 seed4:A=3,C=1,B=1,F=1 seed5:A=3,C=1,B=1,F=1 seed6:A=3,C=1,B=1,F=1
+05:09:22 mutant 263/525 scaled pulse_arbiter16 SA16-020 stuck_zero seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:09:35 mutant 264/525 scaled pulse_arbiter16 SA16-021 delay_extra seed1:A=0,C=3,B=1,F=1 seed2:A=0,C=3,B=1,F=1 seed3:A=0,C=3,B=1,F=1 seed4:A=0,C=3,B=1,F=1 seed5:A=0,C=3,B=1,F=1 seed6:A=0,C=3,B=1,F=1
+05:09:36 mutant 265/525 scaled pulse_arbiter16 SA16-022 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:09:50 mutant 266/525 scaled pulse_arbiter16 SA16-023 delay_extra seed1:A=3,C=1,B=1,F=1 seed2:A=3,C=1,B=1,F=1 seed3:A=3,C=1,B=1,F=1 seed4:A=3,C=1,B=1,F=1 seed5:A=3,C=1,B=1,F=1 seed6:A=3,C=1,B=1,F=1
+05:09:51 mutant 267/525 scaled pulse_arbiter16 SA16-024 stuck_zero seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:10:06 mutant 268/525 scaled pulse_arbiter16 SA16-025 delay_extra seed1:A=4,C=4,B=2,F=2 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=2,F=2 seed4:A=4,C=4,B=2,F=2 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=2,F=2
+05:10:06 mutant 269/525 scaled pulse_arbiter16 SA16-026 stuck_zero seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+05:10:33 mutant 270/525 scaled pulse_arbiter16 SA16-027 delay_extra seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:10:33 mutant 271/525 scaled pulse_arbiter16 SA16-028 stuck_zero seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:10:48 mutant 272/525 scaled pulse_arbiter16 SA16-029 delay_extra seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+05:10:48 mutant 273/525 scaled pulse_arbiter16 XA16-001 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:11:03 mutant 274/525 scaled pulse_arbiter16 XA16-002 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:11:03 mutant 275/525 scaled pulse_arbiter16 XA16-003 duplicate_hold seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:11:19 mutant 276/525 scaled pulse_arbiter16 XA16-004 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:11:19 mutant 277/525 scaled pulse_arbiter16 XA16-005 duplicate_hold seed1:A=1,C=1,B=2,F=2 seed2:A=1,C=1,B=2,F=2 seed3:A=1,C=1,B=2,F=2 seed4:A=1,C=1,B=2,F=2 seed5:A=1,C=1,B=2,F=2 seed6:A=1,C=1,B=2,F=2
+05:11:33 mutant 278/525 scaled pulse_arbiter16 XA16-006 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:11:33 mutant 279/525 scaled pulse_arbiter16 XA16-007 duplicate_hold seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:11:48 mutant 280/525 scaled pulse_arbiter16 XA16-008 invert seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:11:59 mutant 281/525 scaled pulse_arbiter16 XA16-009 duplicate_hold seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:12:03 mutant 282/525 scaled pulse_arbiter16 XA16-010 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:12:14 mutant 283/525 scaled pulse_arbiter16 XA16-011 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:12:18 mutant 284/525 scaled pulse_arbiter16 XA16-012 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:12:29 mutant 285/525 scaled pulse_arbiter16 XA16-013 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:12:32 mutant 286/525 scaled pulse_arbiter16 XA16-014 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:12:43 mutant 287/525 scaled pulse_arbiter16 XA16-015 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:12:46 mutant 288/525 scaled pulse_arbiter16 XA16-016 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:12:58 mutant 289/525 scaled pulse_arbiter16 XA16-017 boundary_const seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:13:02 mutant 290/525 scaled pulse_arbiter16 XA16-018 boundary_const seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:13:07 mutant 291/525 jitter pulse_pipeline_jitter P01+J timing seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+05:13:11 mutant 292/525 jitter pulse_pipeline_jitter P02+J timing seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:13:18 mutant 293/525 jitter pulse_pipeline_jitter P03+J timing seed1:A=0,C=2,B=1,F=1 seed2:A=0,C=2,B=1,F=1 seed3:A=0,C=2,B=1,F=1 seed4:A=0,C=2,B=1,F=1 seed5:A=0,C=2,B=1,F=1 seed6:A=0,C=2,B=1,F=1
+05:13:20 mutant 294/525 jitter pulse_pipeline_jitter P04+J timing seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:13:28 mutant 295/525 jitter pulse_pipeline_jitter P05+J remove_pulse seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:13:30 mutant 296/525 jitter pulse_pipeline_jitter P06+J remove_pulse seed1:A=5,C=5,B=1,F=1 seed2:A=5,C=5,B=1,F=1 seed3:A=5,C=5,B=1,F=1 seed4:A=5,C=5,B=1,F=1 seed5:A=5,C=5,B=2,F=2 seed6:A=5,C=5,B=1,F=1
+05:13:38 mutant 297/525 jitter pulse_pipeline_jitter P07+J duplicate_pulse seed1:A=2,C=1,B=1,F=1 seed2:A=2,C=1,B=2,F=2 seed3:A=2,C=1,B=1,F=1 seed4:A=2,C=1,B=1,F=1 seed5:A=2,C=1,B=1,F=1 seed6:A=2,C=1,B=1,F=1
+05:13:39 mutant 298/525 jitter pulse_pipeline_jitter P08+J duplicate_pulse seed1:A=6,C=6,B=1,F=1 seed2:A=7,C=7,B=1,F=1 seed3:A=6,C=6,B=3,F=3 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=1,F=1 seed6:A=6,C=6,B=2,F=2
+05:13:47 mutant 299/525 jitter pulse_pipeline_jitter P09+J corrupt_dest seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=4,F=4 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=2,F=2
+05:13:56 mutant 300/525 jitter pulse_pipeline_jitter P10+J corrupt_dest seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:13:57 mutant 301/525 jitter pulse_pipeline_jitter P11+J timing seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+05:14:06 mutant 302/525 jitter pulse_pipeline_jitter P12+J swap_order seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:14:06 mutant 303/525 jitter pulse_pipeline_jitter P13+J remove_pulse seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=1,F=1
+05:14:15 mutant 304/525 jitter pulse_pipeline_jitter SJ001 and_to_or seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:14:15 mutant 305/525 jitter pulse_pipeline_jitter SJ002 or_to_and seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:14:25 mutant 306/525 jitter pulse_pipeline_jitter SJ003 eq_to_ne seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:14:25 mutant 307/525 jitter pulse_pipeline_jitter SJ004 eq_to_ne seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:14:34 mutant 308/525 jitter pulse_pipeline_jitter SJ005 eq_to_ne seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:14:34 mutant 309/525 jitter pulse_pipeline_jitter SJ006 ne_to_eq seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:14:44 mutant 310/525 jitter pulse_pipeline_jitter SJ007 minus_plus seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:14:44 mutant 311/525 jitter pulse_pipeline_jitter SJ008 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:14:53 mutant 312/525 jitter pulse_pipeline_jitter SJ009 delay_extra seed1:A=3,C=1,B=1,F=1 seed2:A=3,C=1,B=1,F=1 seed3:A=3,C=1,B=1,F=1 seed4:A=3,C=1,B=1,F=1 seed5:A=3,C=1,B=1,F=1 seed6:A=3,C=1,B=1,F=1
+05:14:54 mutant 313/525 jitter pulse_pipeline_jitter SJ010 stuck_zero seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:15:02 mutant 314/525 jitter pulse_pipeline_jitter SJ011 delay_extra seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:15:03 mutant 315/525 jitter pulse_pipeline_jitter SJ012 stuck_zero seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:15:12 mutant 316/525 jitter pulse_pipeline_jitter SJ013 delay_extra seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:15:13 mutant 317/525 jitter pulse_pipeline_jitter SJ014 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:15:22 mutant 318/525 jitter pulse_pipeline_jitter SJ015 delay_extra seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:15:23 mutant 319/525 jitter pulse_pipeline_jitter SJ016 stuck_zero seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:15:31 mutant 320/525 jitter pulse_pipeline_jitter SJ017 delay_extra seed1:A=3,C=1,B=1,F=1 seed2:A=3,C=1,B=1,F=1 seed3:A=3,C=1,B=1,F=1 seed4:A=3,C=1,B=1,F=1 seed5:A=3,C=1,B=1,F=1 seed6:A=3,C=1,B=1,F=1
+05:15:31 mutant 321/525 jitter pulse_pipeline_jitter XJ001 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:15:40 mutant 322/525 jitter pulse_pipeline_jitter XJ002 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:15:41 mutant 323/525 jitter pulse_pipeline_jitter XJ003 duplicate_hold seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:15:51 mutant 324/525 jitter pulse_pipeline_jitter XJ004 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:15:51 mutant 325/525 jitter pulse_pipeline_jitter XJ005 duplicate_hold seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:16:00 mutant 326/525 jitter pulse_pipeline_jitter XJ006 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:16:09 mutant 327/525 jitter pulse_pipeline_jitter XJ007 duplicate_hold seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:16:10 mutant 328/525 jitter pulse_pipeline_jitter XJ008 invert seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:16:19 mutant 329/525 jitter pulse_pipeline_jitter XJ009 duplicate_hold seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:16:19 mutant 330/525 jitter pulse_pipeline_jitter XJ010 invert seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:16:29 mutant 331/525 jitter pulse_pipeline_jitter XJ011 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:16:29 mutant 332/525 jitter pulse_pipeline_jitter XJ012 negate_condition seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:16:39 mutant 333/525 jitter pulse_pipeline_jitter XJ013 drop_conjunct seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:16:39 mutant 334/525 jitter pulse_pipeline_jitter XJ014 boundary_const seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:16:48 mutant 335/525 jitter pulse_pipeline_jitter XJ015 boundary_const seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=3,F=3 seed6:A=2,C=2,B=1,F=1
+05:16:50 mutant 336/525 jitter pulse_pipeline_jitter XJ016 boundary_const seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:16:58 mutant 337/525 jitter pulse_pipeline_jitter XJ017 boundary_const seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:16:59 mutant 338/525 jitter_added pulse_fifo_jitter F01+J timing seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:17:07 mutant 339/525 jitter_added pulse_fifo_jitter F02+J remove_pulse seed1:A=4,C=4,B=2,F=2 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=2,F=2 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=2,F=2
+05:17:07 mutant 340/525 jitter_added pulse_fifo_jitter F03+J remove_pulse seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:17:15 mutant 341/525 jitter_added pulse_fifo_jitter F04+J duplicate_pulse seed1:A=4,C=4,B=2,F=2 seed2:A=4,C=4,B=2,F=2 seed3:A=4,C=4,B=2,F=2 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=2,F=2
+05:17:16 mutant 342/525 jitter_added pulse_fifo_jitter F05+J duplicate_pulse seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=4,F=4 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:17:24 mutant 343/525 jitter_added pulse_fifo_jitter F06+J swap_order seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:17:27 mutant 344/525 jitter_added pulse_fifo_jitter F07+J swap_order seed1:A=6,C=6,B=0,F=12 seed2:A=6,C=6,B=0,F=7 seed3:A=6,C=6,B=0,F=11 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=5,F=5 seed6:A=6,C=6,B=5,F=5
+05:17:33 mutant 345/525 jitter_added pulse_fifo_jitter F08+J corrupt_dest seed1:A=6,C=6,B=3,F=3 seed2:A=9,C=9,B=2,F=2 seed3:A=6,C=6,B=4,F=4 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=3,F=3 seed6:A=6,C=6,B=3,F=3
+05:17:36 mutant 346/525 jitter_added pulse_fifo_jitter F09+J remove_pulse seed1:A=3,C=3,B=3,F=3 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=3,F=3 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=3,F=3
+05:17:43 mutant 347/525 jitter_added pulse_fifo_jitter F10+J corrupt_dest seed1:A=6,C=6,B=3,F=3 seed2:A=9,C=9,B=2,F=2 seed3:A=6,C=6,B=4,F=4 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=3,F=3 seed6:A=6,C=6,B=3,F=3
+05:17:46 mutant 348/525 jitter_added pulse_fifo_jitter F11+J timing seed1:A=3,C=3,B=3,F=3 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=3,F=3 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=2,F=2
+05:17:52 mutant 349/525 jitter_added pulse_fifo_jitter JS-fifo-01 no_clamp seed1:A=6,C=6,B=3,F=3 seed2:A=6,C=6,B=2,F=2 seed3:A=6,C=6,B=3,F=3 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=2,F=2 seed6:A=6,C=6,B=2,F=2
+05:17:55 mutant 350/525 jitter_added pulse_fifo_jitter JS-fifo-02 overtaking seed1:A=3,C=3,B=2,F=2 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=2,F=2 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=2,F=2
+05:18:01 mutant 351/525 jitter_added pulse_fifo_jitter JS-fifo-03 merge_with_waiting seed1:A=5,C=5,B=4,F=4 seed2:A=5,C=5,B=2,F=2 seed3:A=5,C=5,B=7,F=7 seed4:A=5,C=5,B=1,F=1 seed5:A=5,C=5,B=2,F=2 seed6:A=5,C=5,B=2,F=2
+05:18:04 mutant 352/525 jitter_added pulse_fifo_jitter JS-fifo-04 lost_zero_delay seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:18:11 mutant 353/525 jitter_added pulse_fifo_jitter JS-fifo-05 ignores_order seed1:A=6,C=6,B=0,F=12 seed2:A=7,C=7,B=2,F=2 seed3:A=7,C=7,B=4,F=4 seed4:A=9,C=9,B=1,F=1 seed5:A=6,C=6,B=2,F=2 seed6:A=7,C=7,B=2,F=2
+05:18:13 mutant 354/525 jitter_added pulse_fifo_jitter JS-fifo-06 wrong_payload_slot seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:18:20 mutant 355/525 jitter_added pulse_fifo_jitter JS-fifo-07 lost_shift seed1:A=3,C=3,B=2,F=2 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=2,F=2 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=2,F=2
+05:18:23 mutant 356/525 jitter_added pulse_fifo_jitter JS-fifo-08 stale_payload seed1:A=3,C=3,B=2,F=2 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=2,F=2 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=2,F=2
+05:18:29 mutant 357/525 jitter_added pulse_fifo_jitter JS-fifo-09 duplicate_slot seed1:A=5,C=5,B=3,F=3 seed2:A=5,C=5,B=4,F=4 seed3:A=5,C=5,B=4,F=4 seed4:A=5,C=5,B=1,F=1 seed5:A=5,C=5,B=2,F=2 seed6:A=5,C=5,B=2,F=2
+05:18:33 mutant 358/525 jitter_added pulse_arbiter_jitter A01+J arbitration seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:18:39 mutant 359/525 jitter_added pulse_arbiter_jitter A02+J arbitration seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:18:44 mutant 360/525 jitter_added pulse_arbiter_jitter A03+J arbitration seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:18:48 mutant 361/525 jitter_added pulse_arbiter_jitter A04+J timing seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+05:18:54 mutant 362/525 jitter_added pulse_arbiter_jitter A05+J timing seed1:A=4,C=4,B=3,F=3 seed2:A=4,C=4,B=5,F=5 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=2,F=2 seed6:A=4,C=4,B=1,F=1
+05:18:58 mutant 363/525 jitter_added pulse_arbiter_jitter A06+J remove_pulse seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:19:12 mutant 364/525 jitter_added pulse_arbiter_jitter A07+J duplicate_pulse seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:19:12 mutant 365/525 jitter_added pulse_arbiter_jitter A08+J remove_pulse seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:19:18 mutant 366/525 jitter_added pulse_arbiter_jitter A09+J corrupt_dest seed1:A=5,C=5,B=2,F=2 seed2:A=5,C=5,B=7,F=7 seed3:A=5,C=5,B=4,F=4 seed4:A=5,C=5,B=4,F=4 seed5:A=5,C=5,B=3,F=3 seed6:A=5,C=5,B=1,F=1
+05:19:22 mutant 367/525 jitter_added pulse_arbiter_jitter A10+J duplicate_pulse seed1:A=5,C=5,B=1,F=1 seed2:A=5,C=5,B=1,F=1 seed3:A=5,C=5,B=5,F=5 seed4:A=5,C=5,B=1,F=1 seed5:A=5,C=5,B=5,F=5 seed6:A=5,C=5,B=2,F=2
+05:19:36 mutant 368/525 jitter_added pulse_arbiter_jitter A11+J arbitration seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:19:36 mutant 369/525 jitter_added pulse_arbiter_jitter JS-arbiter-01 no_clamp seed1:A=6,C=6,B=1,F=1 seed2:A=6,C=6,B=1,F=1 seed3:A=6,C=6,B=1,F=1 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=1,F=1 seed6:A=6,C=6,B=1,F=1
+05:19:51 mutant 370/525 jitter_added pulse_arbiter_jitter JS-arbiter-02 overtaking seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:19:51 mutant 371/525 jitter_added pulse_arbiter_jitter JS-arbiter-03 merge_with_waiting seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:19:57 mutant 372/525 jitter_added pulse_arbiter_jitter JS-arbiter-04 lost_zero_delay seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:20:09 mutant 373/525 jitter_added pulse_arbiter_jitter JS-arbiter-05 ignores_order seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:20:09 mutant 374/525 jitter_added pulse_arbiter_jitter JS-arbiter-06 wrong_payload_slot seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:20:17 mutant 375/525 jitter_added pulse_arbiter_jitter JS-arbiter-07 lost_shift seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:20:19 mutant 376/525 jitter_added pulse_arbiter_jitter JS-arbiter-08 stale_payload seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:20:27 mutant 377/525 jitter_added pulse_arbiter_jitter JS-arbiter-09 duplicate_slot seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:20:28 mutant 378/525 interface_faults pulse_pipeline I-pipeline-01 lost_first:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:20:37 mutant 379/525 interface_faults pulse_pipeline I-pipeline-02 lost_periodic:out_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:20:45 mutant 380/525 interface_faults pulse_pipeline I-pipeline-03 lost_rare:out_p seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:20:45 mutant 381/525 interface_faults pulse_pipeline I-pipeline-04 duplicate_echo:out_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:20:54 mutant 382/525 interface_faults pulse_pipeline I-pipeline-05 late_periodic:out_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:20:54 mutant 383/525 interface_faults pulse_pipeline I-pipeline-06 bit_swap:out_id seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:21:04 mutant 384/525 interface_faults pulse_pipeline I-pipeline-07 stale_data:out_id seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:21:04 mutant 385/525 interface_faults pulse_pipeline I-pipeline-08 corrupt_rare:out_id seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=3,F=3 seed6:A=3,C=3,B=1,F=1
+05:21:13 mutant 386/525 interface_faults pulse_pipeline I-pipeline-09 bit_swap:out_dst seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:21:13 mutant 387/525 interface_faults pulse_pipeline I-pipeline-10 stale_data:out_dst seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:21:23 mutant 388/525 interface_faults pulse_pipeline I-pipeline-11 corrupt_rare:out_dst seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=3,F=3 seed6:A=3,C=3,B=1,F=1
+05:21:23 mutant 389/525 interface_faults pulse_pipeline I-pipeline-12 lost_first:rej_p seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+05:21:33 mutant 390/525 interface_faults pulse_pipeline I-pipeline-13 lost_periodic:rej_p seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+05:21:36 mutant 391/525 interface_faults pulse_pipeline I-pipeline-14 lost_rare:rej_p seed1:A=5,C=5,B=0,F=30 seed2:A=5,C=5,B=0,F=36 seed3:A=5,C=5,B=0,F=43 seed4:A=5,C=5,B=1,F=1 seed5:A=5,C=5,B=0,F=29 seed6:A=5,C=5,B=0,F=27
+05:21:43 mutant 392/525 interface_faults pulse_pipeline I-pipeline-15 duplicate_echo:rej_p seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+05:21:46 mutant 393/525 interface_faults pulse_pipeline I-pipeline-16 late_periodic:rej_p seed1:A=9,C=4,B=1,F=1 seed2:A=8,C=4,B=1,F=1 seed3:A=6,C=4,B=1,F=1 seed4:A=6,C=4,B=1,F=1 seed5:A=7,C=4,B=1,F=1 seed6:A=9,C=4,B=1,F=1
+05:21:52 mutant 394/525 interface_faults pulse_pipeline I-pipeline-17 lost_back_to_back:rej_p seed1:A=5,C=5,B=1,F=1 seed2:A=5,C=5,B=1,F=1 seed3:A=5,C=5,B=1,F=1 seed4:A=5,C=5,B=1,F=1 seed5:A=5,C=5,B=2,F=2 seed6:A=5,C=5,B=1,F=1
+05:21:55 mutant 395/525 interface_faults pulse_fifo I-fifo-01 lost_first:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:22:01 mutant 396/525 interface_faults pulse_fifo I-fifo-02 lost_periodic:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:22:06 mutant 397/525 interface_faults pulse_fifo I-fifo-03 lost_rare:out_p seed1:A=3,C=3,B=8,F=8 seed2:A=3,C=3,B=0,F=6 seed3:A=3,C=3,B=0,F=16 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=0,F=8
+05:22:11 mutant 398/525 interface_faults pulse_fifo I-fifo-04 duplicate_echo:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:22:15 mutant 399/525 interface_faults pulse_fifo I-fifo-05 late_periodic:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:22:19 mutant 400/525 interface_faults pulse_fifo I-fifo-06 lost_back_to_back:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:22:24 mutant 401/525 interface_faults pulse_fifo I-fifo-07 bit_swap:out_data seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:22:28 mutant 402/525 interface_faults pulse_fifo I-fifo-08 stale_data:out_data seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:22:33 mutant 403/525 interface_faults pulse_fifo I-fifo-09 corrupt_rare:out_data seed1:A=3,C=3,B=3,F=3 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=4,F=4 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=2,F=2
+05:22:37 mutant 404/525 interface_faults pulse_fifo I-fifo-10 lost_first:ovf_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:22:41 mutant 405/525 interface_faults pulse_fifo I-fifo-11 lost_periodic:ovf_p seed1:A=7,C=7,B=10,F=10 seed2:A=7,C=7,B=4,F=4 seed3:A=9,C=9,B=4,F=4 seed4:A=10,C=10,B=1,F=1 seed5:A=9,C=9,B=7,F=7 seed6:A=11,C=11,B=2,F=2
+05:22:51 mutant 406/525 interface_faults pulse_fifo I-fifo-12 lost_rare:ovf_p seed1:A=0,C=0,B=0,F=19 seed2:A=0,C=0,B=0,F=31 seed3:A=0,C=0,B=0,F=20 seed4:A=0,C=0,B=0,F=64 seed5:A=0,C=0,B=0,F=30 seed6:A=0,C=0,B=0,F=9
+05:22:51 mutant 407/525 interface_faults pulse_fifo I-fifo-13 duplicate_echo:ovf_p seed1:A=7,C=7,B=3,F=3 seed2:A=7,C=7,B=4,F=4 seed3:A=6,C=6,B=4,F=4 seed4:A=10,C=10,B=1,F=1 seed5:A=6,C=6,B=2,F=2 seed6:A=9,C=9,B=3,F=3
+05:22:58 mutant 408/525 interface_faults pulse_fifo I-fifo-14 late_periodic:ovf_p seed1:A=8,C=2,B=1,F=1 seed2:A=7,C=2,B=1,F=1 seed3:A=7,C=2,B=1,F=1 seed4:A=19,C=2,B=1,F=1 seed5:A=6,C=2,B=1,F=1 seed6:A=32,C=2,B=1,F=1
+05:23:00 mutant 409/525 interface_faults pulse_fifo I-fifo-15 lost_back_to_back:ovf_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:23:06 mutant 410/525 interface_faults pulse_fifo I-fifo-16 lost_first:unf_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:23:08 mutant 411/525 interface_faults pulse_fifo I-fifo-17 lost_periodic:unf_p seed1:A=6,C=6,B=3,F=3 seed2:A=6,C=6,B=2,F=2 seed3:A=8,C=8,B=3,F=3 seed4:A=7,C=7,B=4,F=4 seed5:A=8,C=8,B=2,F=2 seed6:A=7,C=7,B=5,F=5
+05:23:21 mutant 412/525 interface_faults pulse_fifo I-fifo-18 lost_rare:unf_p seed1:A=0,C=0,B=0,F=12 seed2:A=0,C=0,B=0,F=12 seed3:A=0,C=0,B=0,F=12 seed4:A=0,C=0,B=0,F=14 seed5:A=0,C=0,B=0,F=16 seed6:A=0,C=0,B=0,F=10
+05:23:21 mutant 413/525 interface_faults pulse_fifo I-fifo-19 duplicate_echo:unf_p seed1:A=6,C=6,B=3,F=3 seed2:A=6,C=6,B=2,F=2 seed3:A=6,C=6,B=3,F=3 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=2,F=2 seed6:A=7,C=7,B=5,F=5
+05:23:25 mutant 414/525 interface_faults pulse_fifo I-fifo-20 late_periodic:unf_p seed1:A=6,C=2,B=1,F=1 seed2:A=6,C=2,B=1,F=1 seed3:A=6,C=2,B=1,F=1 seed4:A=7,C=2,B=1,F=1 seed5:A=8,C=2,B=1,F=1 seed6:A=7,C=2,B=1,F=1
+05:23:29 mutant 415/525 interface_faults pulse_fifo I-fifo-21 lost_back_to_back:unf_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:23:36 mutant 416/525 interface_faults pulse_fifo I-fifo-22 level_lag:count seed1:A=0,C=5,B=5,F=5 seed2:A=0,C=5,B=2,F=2 seed3:A=0,C=5,B=6,F=6 seed4:A=0,C=5,B=1,F=1 seed5:A=0,C=5,B=2,F=2 seed6:A=0,C=5,B=2,F=2
+05:23:37 mutant 417/525 interface_faults pulse_fifo I-fifo-23 level_saturation:count seed1:A=4,C=1,B=1,F=1 seed2:A=4,C=1,B=1,F=1 seed3:A=4,C=1,B=1,F=1 seed4:A=4,C=1,B=1,F=1 seed5:A=4,C=1,B=1,F=1 seed6:A=4,C=1,B=1,F=1
+05:23:44 mutant 418/525 interface_faults pulse_arbiter I-arbiter-01 lost_first:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:23:46 mutant 419/525 interface_faults pulse_arbiter I-arbiter-02 lost_periodic:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:23:53 mutant 420/525 interface_faults pulse_arbiter I-arbiter-03 lost_rare:gnt_p seed1:A=3,C=3,B=3,F=3 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:23:55 mutant 421/525 interface_faults pulse_arbiter I-arbiter-04 duplicate_echo:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:24:04 mutant 422/525 interface_faults pulse_arbiter I-arbiter-05 late_periodic:gnt_p seed1:A=0,C=1,B=1,F=1 seed2:A=0,C=1,B=1,F=1 seed3:A=0,C=1,B=1,F=1 seed4:A=0,C=1,B=1,F=1 seed5:A=0,C=1,B=1,F=1 seed6:A=0,C=1,B=1,F=1
+05:24:04 mutant 423/525 interface_faults pulse_arbiter I-arbiter-06 misrouted_channel:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:24:12 mutant 424/525 interface_faults pulse_arbiter I-arbiter-07 stuck_channel:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:24:13 mutant 425/525 interface_faults pulse_arbiter I-arbiter-08 lost_first:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:24:21 mutant 426/525 interface_faults pulse_arbiter I-arbiter-09 lost_periodic:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:24:24 mutant 427/525 interface_faults pulse_arbiter I-arbiter-10 lost_rare:drop_p seed1:A=3,C=3,B=8,F=8 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=0,F=30
+05:24:31 mutant 428/525 interface_faults pulse_arbiter I-arbiter-11 duplicate_echo:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:24:34 mutant 429/525 interface_faults pulse_arbiter I-arbiter-12 late_periodic:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:24:42 mutant 430/525 interface_faults pulse_arbiter I-arbiter-13 lost_back_to_back:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:24:43 mutant 431/525 interface_faults pulse_arbiter I-arbiter-14 misrouted_channel:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:24:52 mutant 432/525 interface_faults pulse_arbiter I-arbiter-15 stuck_channel:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:24:53 mutant 433/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-01 lost_first:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:25:01 mutant 434/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-02 lost_periodic:out_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:25:11 mutant 435/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-03 lost_rare:out_p seed1:A=0,C=0,B=0,F=0 seed2:A=0,C=0,B=0,F=0 seed3:A=0,C=0,B=0,F=0 seed4:A=0,C=0,B=0,F=0 seed5:A=0,C=0,B=0,F=0 seed6:A=0,C=0,B=0,F=0
+05:25:11 mutant 436/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-04 duplicate_echo:out_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:25:21 mutant 437/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-05 late_periodic:out_p seed1:A=3,C=2,B=1,F=1 seed2:A=3,C=2,B=1,F=1 seed3:A=3,C=2,B=1,F=1 seed4:A=3,C=2,B=1,F=1 seed5:A=3,C=2,B=1,F=1 seed6:A=3,C=2,B=1,F=1
+05:25:21 mutant 438/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-06 bit_swap:out_id seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:25:31 mutant 439/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-07 stale_data:out_id seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:25:31 mutant 440/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-08 corrupt_rare:out_id seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=3,F=3 seed6:A=3,C=3,B=1,F=1
+05:25:41 mutant 441/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-09 bit_swap:out_dst seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:25:41 mutant 442/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-10 stale_data:out_dst seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:25:51 mutant 443/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-11 corrupt_rare:out_dst seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=3,F=3 seed6:A=3,C=3,B=1,F=1
+05:25:51 mutant 444/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-12 lost_first:rej_p seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+05:26:01 mutant 445/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-13 lost_periodic:rej_p seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+05:26:04 mutant 446/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-14 lost_rare:rej_p seed1:A=5,C=5,B=0,F=30 seed2:A=5,C=5,B=0,F=36 seed3:A=5,C=5,B=0,F=43 seed4:A=5,C=5,B=1,F=1 seed5:A=5,C=5,B=0,F=29 seed6:A=5,C=5,B=0,F=27
+05:26:10 mutant 447/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-15 duplicate_echo:rej_p seed1:A=4,C=4,B=1,F=1 seed2:A=4,C=4,B=1,F=1 seed3:A=4,C=4,B=1,F=1 seed4:A=4,C=4,B=1,F=1 seed5:A=4,C=4,B=1,F=1 seed6:A=4,C=4,B=1,F=1
+05:26:14 mutant 448/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-16 late_periodic:rej_p seed1:A=9,C=4,B=1,F=1 seed2:A=8,C=4,B=1,F=1 seed3:A=6,C=4,B=1,F=1 seed4:A=6,C=4,B=1,F=1 seed5:A=7,C=4,B=1,F=1 seed6:A=9,C=4,B=1,F=1
+05:26:19 mutant 449/525 interface_faults pulse_pipeline_jitter I-pipeline_jitter-17 lost_back_to_back:rej_p seed1:A=5,C=5,B=1,F=1 seed2:A=5,C=5,B=1,F=1 seed3:A=5,C=5,B=1,F=1 seed4:A=5,C=5,B=1,F=1 seed5:A=5,C=5,B=2,F=2 seed6:A=5,C=5,B=1,F=1
+05:26:25 mutant 450/525 interface_faults pulse_fifo64 I-fifo64-01 lost_first:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:26:30 mutant 451/525 interface_faults pulse_fifo64 I-fifo64-02 lost_periodic:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:26:36 mutant 452/525 interface_faults pulse_fifo64 I-fifo64-03 lost_rare:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:26:42 mutant 453/525 interface_faults pulse_fifo64 I-fifo64-04 duplicate_echo:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:26:48 mutant 454/525 interface_faults pulse_fifo64 I-fifo64-05 late_periodic:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:26:54 mutant 455/525 interface_faults pulse_fifo64 I-fifo64-06 lost_back_to_back:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:26:59 mutant 456/525 interface_faults pulse_fifo64 I-fifo64-07 bit_swap:out_data seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:27:05 mutant 457/525 interface_faults pulse_fifo64 I-fifo64-08 stale_data:out_data seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:27:10 mutant 458/525 interface_faults pulse_fifo64 I-fifo64-09 corrupt_rare:out_data seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:27:17 mutant 459/525 interface_faults pulse_fifo64 I-fifo64-10 lost_first:ovf_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:27:22 mutant 460/525 interface_faults pulse_fifo64 I-fifo64-11 lost_periodic:ovf_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:27:39 mutant 461/525 interface_faults pulse_fifo64 I-fifo64-12 lost_rare:ovf_p seed1:A=0,C=0,B=9,F=9 seed2:A=0,C=0,B=6,F=6 seed3:A=0,C=0,B=6,F=6 seed4:A=0,C=0,B=10,F=10 seed5:A=0,C=0,B=18,F=18 seed6:A=0,C=0,B=2,F=2
+05:27:39 mutant 462/525 interface_faults pulse_fifo64 I-fifo64-13 duplicate_echo:ovf_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:27:46 mutant 463/525 interface_faults pulse_fifo64 I-fifo64-14 late_periodic:ovf_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:27:50 mutant 464/525 interface_faults pulse_fifo64 I-fifo64-15 lost_back_to_back:ovf_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:27:57 mutant 465/525 interface_faults pulse_fifo64 I-fifo64-16 lost_first:unf_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:28:02 mutant 466/525 interface_faults pulse_fifo64 I-fifo64-17 lost_periodic:unf_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:28:09 mutant 467/525 interface_faults pulse_fifo64 I-fifo64-18 lost_rare:unf_p seed1:A=2,C=2,B=7,F=7 seed2:A=2,C=2,B=2,F=2 seed3:A=2,C=2,B=5,F=5 seed4:A=2,C=2,B=5,F=5 seed5:A=2,C=2,B=2,F=2 seed6:A=2,C=2,B=5,F=5
+05:28:13 mutant 468/525 interface_faults pulse_fifo64 I-fifo64-19 duplicate_echo:unf_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:28:20 mutant 469/525 interface_faults pulse_fifo64 I-fifo64-20 late_periodic:unf_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:28:24 mutant 470/525 interface_faults pulse_fifo64 I-fifo64-21 lost_back_to_back:unf_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:28:41 mutant 471/525 interface_faults pulse_fifo64 I-fifo64-22 level_lag:count seed1:A=0,C=1,B=1,F=1 seed2:A=0,C=1,B=1,F=1 seed3:A=0,C=1,B=1,F=1 seed4:A=0,C=1,B=1,F=1 seed5:A=0,C=1,B=1,F=1 seed6:A=0,C=1,B=1,F=1
+05:28:45 mutant 472/525 interface_faults pulse_fifo64 I-fifo64-23 level_saturation:count seed1:A=0,C=1,B=1,F=1 seed2:A=0,C=1,B=1,F=1 seed3:A=0,C=1,B=1,F=1 seed4:A=0,C=1,B=1,F=1 seed5:A=0,C=1,B=1,F=1 seed6:A=0,C=1,B=1,F=1
+05:28:55 mutant 473/525 interface_faults pulse_arbiter16 I-arbiter16-01 lost_first:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:28:59 mutant 474/525 interface_faults pulse_arbiter16 I-arbiter16-02 lost_periodic:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:29:10 mutant 475/525 interface_faults pulse_arbiter16 I-arbiter16-03 lost_rare:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:29:14 mutant 476/525 interface_faults pulse_arbiter16 I-arbiter16-04 duplicate_echo:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:29:26 mutant 477/525 interface_faults pulse_arbiter16 I-arbiter16-05 late_periodic:gnt_p seed1:A=5,C=1,B=1,F=1 seed2:A=23,C=1,B=1,F=1 seed3:A=79,C=1,B=1,F=1 seed4:A=9,C=1,B=1,F=1 seed5:A=84,C=1,B=1,F=1 seed6:A=58,C=1,B=1,F=1
+05:29:28 mutant 478/525 interface_faults pulse_arbiter16 I-arbiter16-06 misrouted_channel:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:29:41 mutant 479/525 interface_faults pulse_arbiter16 I-arbiter16-07 stuck_channel:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:29:44 mutant 480/525 interface_faults pulse_arbiter16 I-arbiter16-08 lost_first:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:29:56 mutant 481/525 interface_faults pulse_arbiter16 I-arbiter16-09 lost_periodic:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:29:59 mutant 482/525 interface_faults pulse_arbiter16 I-arbiter16-10 lost_rare:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:30:11 mutant 483/525 interface_faults pulse_arbiter16 I-arbiter16-11 duplicate_echo:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:30:14 mutant 484/525 interface_faults pulse_arbiter16 I-arbiter16-12 late_periodic:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:30:26 mutant 485/525 interface_faults pulse_arbiter16 I-arbiter16-13 lost_back_to_back:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:30:29 mutant 486/525 interface_faults pulse_arbiter16 I-arbiter16-14 misrouted_channel:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:30:41 mutant 487/525 interface_faults pulse_arbiter16 I-arbiter16-15 stuck_channel:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:30:41 mutant 488/525 interface_faults pulse_fifo_jitter I-fifo_jitter-01 lost_first:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:30:45 mutant 489/525 interface_faults pulse_fifo_jitter I-fifo_jitter-02 lost_periodic:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:30:52 mutant 490/525 interface_faults pulse_fifo_jitter I-fifo_jitter-03 lost_rare:out_p seed1:A=3,C=3,B=8,F=8 seed2:A=3,C=3,B=0,F=6 seed3:A=3,C=3,B=0,F=16 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=0,F=8
+05:30:55 mutant 491/525 interface_faults pulse_fifo_jitter I-fifo_jitter-04 duplicate_echo:out_p seed1:A=3,C=3,B=2,F=2 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=2,F=2 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=2,F=2
+05:31:01 mutant 492/525 interface_faults pulse_fifo_jitter I-fifo_jitter-05 late_periodic:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:31:03 mutant 493/525 interface_faults pulse_fifo_jitter I-fifo_jitter-06 lost_back_to_back:out_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:31:09 mutant 494/525 interface_faults pulse_fifo_jitter I-fifo_jitter-07 bit_swap:out_data seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:31:11 mutant 495/525 interface_faults pulse_fifo_jitter I-fifo_jitter-08 stale_data:out_data seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:31:18 mutant 496/525 interface_faults pulse_fifo_jitter I-fifo_jitter-09 corrupt_rare:out_data seed1:A=3,C=3,B=3,F=3 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=4,F=4 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=2,F=2 seed6:A=3,C=3,B=2,F=2
+05:31:19 mutant 497/525 interface_faults pulse_fifo_jitter I-fifo_jitter-10 lost_first:ovf_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:31:26 mutant 498/525 interface_faults pulse_fifo_jitter I-fifo_jitter-11 lost_periodic:ovf_p seed1:A=7,C=7,B=10,F=10 seed2:A=7,C=7,B=4,F=4 seed3:A=9,C=9,B=4,F=4 seed4:A=10,C=10,B=1,F=1 seed5:A=9,C=9,B=7,F=7 seed6:A=11,C=11,B=2,F=2
+05:31:32 mutant 499/525 interface_faults pulse_fifo_jitter I-fifo_jitter-12 lost_rare:ovf_p seed1:A=0,C=0,B=0,F=19 seed2:A=0,C=0,B=0,F=31 seed3:A=0,C=0,B=0,F=20 seed4:A=0,C=0,B=0,F=64 seed5:A=0,C=0,B=0,F=30 seed6:A=0,C=0,B=0,F=9
+05:31:33 mutant 500/525 interface_faults pulse_fifo_jitter I-fifo_jitter-13 duplicate_echo:ovf_p seed1:A=7,C=7,B=3,F=3 seed2:A=7,C=7,B=4,F=4 seed3:A=6,C=6,B=4,F=4 seed4:A=10,C=10,B=1,F=1 seed5:A=6,C=6,B=2,F=2 seed6:A=9,C=9,B=3,F=3
+05:31:40 mutant 501/525 interface_faults pulse_fifo_jitter I-fifo_jitter-14 late_periodic:ovf_p seed1:A=8,C=2,B=1,F=1 seed2:A=7,C=2,B=1,F=1 seed3:A=7,C=2,B=1,F=1 seed4:A=19,C=2,B=1,F=1 seed5:A=6,C=2,B=1,F=1 seed6:A=32,C=2,B=1,F=1
+05:31:41 mutant 502/525 interface_faults pulse_fifo_jitter I-fifo_jitter-15 lost_back_to_back:ovf_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:31:48 mutant 503/525 interface_faults pulse_fifo_jitter I-fifo_jitter-16 lost_first:unf_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:31:48 mutant 504/525 interface_faults pulse_fifo_jitter I-fifo_jitter-17 lost_periodic:unf_p seed1:A=6,C=6,B=3,F=3 seed2:A=6,C=6,B=2,F=2 seed3:A=8,C=8,B=3,F=3 seed4:A=7,C=7,B=4,F=4 seed5:A=8,C=8,B=2,F=2 seed6:A=7,C=7,B=5,F=5
+05:32:02 mutant 505/525 interface_faults pulse_fifo_jitter I-fifo_jitter-18 lost_rare:unf_p seed1:A=0,C=0,B=0,F=12 seed2:A=0,C=0,B=0,F=12 seed3:A=0,C=0,B=0,F=12 seed4:A=0,C=0,B=0,F=14 seed5:A=0,C=0,B=0,F=16 seed6:A=0,C=0,B=0,F=10
+05:32:02 mutant 506/525 interface_faults pulse_fifo_jitter I-fifo_jitter-19 duplicate_echo:unf_p seed1:A=6,C=6,B=3,F=3 seed2:A=6,C=6,B=2,F=2 seed3:A=6,C=6,B=3,F=3 seed4:A=6,C=6,B=1,F=1 seed5:A=6,C=6,B=2,F=2 seed6:A=7,C=7,B=5,F=5
+05:32:04 mutant 507/525 interface_faults pulse_fifo_jitter I-fifo_jitter-20 late_periodic:unf_p seed1:A=6,C=2,B=1,F=1 seed2:A=6,C=2,B=1,F=1 seed3:A=6,C=2,B=1,F=1 seed4:A=7,C=2,B=1,F=1 seed5:A=8,C=2,B=1,F=1 seed6:A=7,C=2,B=1,F=1
+05:32:10 mutant 508/525 interface_faults pulse_fifo_jitter I-fifo_jitter-21 lost_back_to_back:unf_p seed1:A=2,C=2,B=1,F=1 seed2:A=2,C=2,B=1,F=1 seed3:A=2,C=2,B=1,F=1 seed4:A=2,C=2,B=1,F=1 seed5:A=2,C=2,B=1,F=1 seed6:A=2,C=2,B=1,F=1
+05:32:15 mutant 509/525 interface_faults pulse_fifo_jitter I-fifo_jitter-22 level_lag:count seed1:A=0,C=5,B=5,F=5 seed2:A=0,C=5,B=2,F=2 seed3:A=0,C=5,B=6,F=6 seed4:A=0,C=5,B=1,F=1 seed5:A=0,C=5,B=2,F=2 seed6:A=0,C=5,B=2,F=2
+05:32:18 mutant 510/525 interface_faults pulse_fifo_jitter I-fifo_jitter-23 level_saturation:count seed1:A=4,C=1,B=1,F=1 seed2:A=4,C=1,B=1,F=1 seed3:A=4,C=1,B=1,F=1 seed4:A=4,C=1,B=1,F=1 seed5:A=4,C=1,B=1,F=1 seed6:A=4,C=1,B=1,F=1
+05:32:24 mutant 511/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-01 lost_first:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:32:27 mutant 512/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-02 lost_periodic:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:32:33 mutant 513/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-03 lost_rare:gnt_p seed1:A=3,C=3,B=3,F=3 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:32:36 mutant 514/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-04 duplicate_echo:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:32:43 mutant 515/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-05 late_periodic:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:32:46 mutant 516/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-06 misrouted_channel:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:32:52 mutant 517/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-07 stuck_channel:gnt_p seed1:A=1,C=1,B=1,F=1 seed2:A=1,C=1,B=1,F=1 seed3:A=1,C=1,B=1,F=1 seed4:A=1,C=1,B=1,F=1 seed5:A=1,C=1,B=1,F=1 seed6:A=1,C=1,B=1,F=1
+05:32:56 mutant 518/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-08 lost_first:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:33:02 mutant 519/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-09 lost_periodic:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:33:06 mutant 520/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-10 lost_rare:drop_p seed1:A=3,C=3,B=8,F=8 seed2:A=3,C=3,B=2,F=2 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=0,F=30
+05:33:11 mutant 521/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-11 duplicate_echo:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:33:16 mutant 522/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-12 late_periodic:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:33:21 mutant 523/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-13 lost_back_to_back:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:33:26 mutant 524/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-14 misrouted_channel:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1
+05:33:30 mutant 525/525 interface_faults pulse_arbiter_jitter I-arbiter_jitter-15 stuck_channel:drop_p seed1:A=3,C=3,B=1,F=1 seed2:A=3,C=3,B=1,F=1 seed3:A=3,C=3,B=1,F=1 seed4:A=3,C=3,B=1,F=1 seed5:A=3,C=3,B=1,F=1 seed6:A=3,C=3,B=1,F=1

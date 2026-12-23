@@ -19,15 +19,22 @@ MAX_BATCH = 8
 PATIENCE = 24
 
 
+class _CoverageOnly:
+    """Stands in for the event scheduler: scoring candidates needs bins, not expected events."""
+    def schedule(self, *args, **kwargs):
+        pass
+
+
 def _first_hits(design, stim):
     """{bin: number of leading ticks needed to hit it}. One model pass per stimulus, ever."""
     model = MODELS[design]()
-    hits, size = {}, 0
+    model.sched = _CoverageOnly()
+    step, cov, hits, size = model.step, model.cov, {}, 0
     for t, inp in enumerate(stim):
-        model.step(t, inp)
-        if len(model.cov) != size:
-            hits.update(dict.fromkeys(model.cov.difference(hits), t + 1))
-            size = len(model.cov)
+        step(t, inp)
+        if len(cov) != size:
+            hits.update(dict.fromkeys(cov.difference(hits), t + 1))
+            size = len(cov)
     return hits
 
 
@@ -72,3 +79,19 @@ def optimized_suite(design, seed, candidates=CANDIDATES, patience=PATIENCE, max_
         suite.append({"name": cand[0], "seed": cand[1], "stim": short,
                       "selected_at": time.perf_counter() - t0})
     return suite
+
+
+def full_budget_suite(design, seed, budget, short=None):
+    """Regression mode: the optimized suite first, then fresh phased tests until `budget` ticks.
+
+    The short suite answers "is everything covered?" quickly. Rare and data-dependent defects
+    need more traffic than that, so this mode spends the same simulated ticks as the baseline."""
+    suite = list(short if short is not None else optimized_suite(design, seed))
+    used, i = sum(len(t["stim"]) for t in suite), 0
+    while True:
+        s = seed * 1_000_000 + 500_000 + i          # a seed range the optimizer never draws from
+        stim = phased_test(design, s)
+        if used + len(stim) > budget:
+            return suite
+        suite.append({"name": "fill", "seed": s, "stim": stim})
+        used, i = used + len(stim), i + 1

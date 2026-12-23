@@ -51,5 +51,7 @@ the golden RTL (must pass).
   preserved. The testbench drives the delay; checkers never see it. Proven with the `*_jitter_props.svh` files.
 * **Optimizer** (`generator/optimizer.py`): ranks candidates by new bins per tick, trims each test after its
   last new bin, keeps useful candidates for later rounds. Scored on the reference model only.
+* **Full-budget mode** (`optimizer.full_budget_suite`): the optimized suite, then phased tests from unused
+  seeds until the baseline's tick count is reached. For rare and data-dependent defects.
 * **Interface faults** (`mutation/faults.py`): a wrapper corrupts one output (lost, duplicated, late,
   misrouted, stale or swapped data, lagging or saturating level).

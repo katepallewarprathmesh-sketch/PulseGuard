@@ -2,17 +2,17 @@
      -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/home/user/.cache/venv/lib/python3.13/site-packages/cocotb/simulator.cpython-313-x86_64-linux-gnu.so'
      -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.13.8 interpreter at /home/user/.cache/venv/bin/python
      -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
-     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1797971286
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1798000508
      0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /home/user/.cache/venv/lib/python3.13/site-packages/cocotb
      0.00ns INFO     cocotb.initialize                  Running on Verilator version 5.055 devel
      0.00ns INFO     cocotb.regression                  Running tests
      0.00ns INFO     cocotb.regression                  running verification.cocotb.tb.run_job (1/1)
-  2062.00ns INFO     cocotb.regression                  verification.cocotb.tb.run_job passed
-  2062.00ns INFO     cocotb.regression                  ****************************************************************************************
+ 23380.00ns INFO     cocotb.regression                  verification.cocotb.tb.run_job passed
+ 23380.00ns INFO     cocotb.regression                  ****************************************************************************************
                                                         ** TEST                            STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
                                                         ****************************************************************************************
-                                                        ** verification.cocotb.tb.run_job   PASS        2062.00           0.04      52015.69  **
+                                                        ** verification.cocotb.tb.run_job   PASS       23380.00           0.32      72317.56  **
                                                         ****************************************************************************************
-                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                 2062.00           0.04      50943.61  **
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                23380.00           0.32      72129.75  **
                                                         ****************************************************************************************
 - Verilog $finish

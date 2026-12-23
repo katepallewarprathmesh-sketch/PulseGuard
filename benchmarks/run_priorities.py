@@ -3,11 +3,13 @@
   A  functional scoreboard, random tests (baseline)
   C  cycle-exact scoreboard (window-aware where timing jitters), same random tests
   B  PulseGuard: pulse monitor, cost-aware optimized tests
+  F  PulseGuard full budget: B's tests, then more generated tests up to the baseline's tick count
 
 --part measure  serial timing: coverage closure and full-suite runtime
 --part mutants  every existing defect set plus interface faults and FIFO/arbiter jitter (sharded)
 --part merge    shards -> reports/priorities.json and CSV files in reports/data/
-Reported seeds start at 1; the optimizer was tuned on seeds 101-120 only.
+Reported seeds start at 1; the optimizer was tuned on seeds 101-120 only. F was designed after the
+misses of seeds 1-3 were known, so seeds 4-6 are reported separately as held out.
 """
 import argparse
 import csv
@@ -24,7 +26,7 @@ from benchmarks.run import BUILD, REPORTS, ROOT, environment
 from benchmarks.run_extensions import mutant_plan as earlier_plan
 from benchmarks.sim import Sim, sources_of
 from covtools.coverage_engine import curve, tests_to_reach
-from generator.optimizer import optimized_suite
+from generator.optimizer import full_budget_suite, optimized_suite
 from generator.prioritizer import guided_suite
 from generator.scenario_generator import ADDED, ALL_DESIGNS, JITTERED, family
 from mutation.faults import fault_mutants
@@ -70,6 +72,10 @@ def suites_for(design, seed):
             "previous": (previous, "pulse"), "optimized": (optimized, "pulse")}
 
 
+def full_for(design, seed, base, short):
+    return full_budget_suite(design, seed, sum(len(t["stim"]) for t in base), short)
+
+
 def closure(design, sim, seed, reps):
     """Time to the common coverage goal = generation spent + time inside the simulator."""
     suites = suites_for(design, seed)
@@ -93,7 +99,9 @@ def closure(design, sim, seed, reps):
 def runtime(design, sim, reps):
     """Full-suite regression on the correct design (seed 1), suites already generated."""
     rows = []
-    for m, (suite, checker) in suites_for(design, 1).items():
+    suites = suites_for(design, 1)
+    suites["full"] = (full_for(design, 1, suites["baseline"][0], suites["optimized"][0]), "pulse")
+    for m, (suite, checker) in suites.items():
         res = []
         for _ in range(reps):
             r = sim.run({m: suite}, [checker])
@@ -176,7 +184,14 @@ def _job(item):
         a = sim.run({"r": suites["baseline"][0]}, ["functional", exact])["suites"]["r"]["first_failure"]
         b = sim.run({"g": suites["optimized"][0]}, ["pulse"])["suites"]["g"]["first_failure"]
         first = lambda f: f["test"] if f else 0                # 0 = not detected
-        row["runs"][str(s)] = {"A": first(a["functional"]), "C": first(a[exact]), "B": first(b["pulse"])}
+        found = first(b["pulse"])
+        short = suites["optimized"][0]
+        full = found
+        if not found:                 # F starts with B's tests, so only the fill is left to run
+            fill = full_for(d, s, suites["baseline"][0], short)[len(short):]
+            later = first(sim.run({"f": fill}, ["pulse"])["suites"]["f"]["first_failure"]["pulse"])
+            full = len(short) + later if later else 0
+        row["runs"][str(s)] = {"A": first(a["functional"]), "C": first(a[exact]), "B": found, "F": full}
     return row
 
 
@@ -234,12 +249,14 @@ def export(res):
     write_csv("detection", [
         {"group": m["group"], "design": m["design"], "id": m["id"], "operator": m["op"],
          "equivalence": m["equivalence"], "seed": s, "functional_first_test": r["A"],
-         "cycle_exact_first_test": r["C"], "pulseguard_first_test": r["B"], "source_sha1": m["source_sha1"]}
+         "cycle_exact_first_test": r["C"], "pulseguard_first_test": r["B"], "pulseguard_full_first_test": r["F"], "source_sha1": m["source_sha1"]}
         for m in res["mutants"] for s, r in m["runs"].items()])
     tests = []
     for d in ALL_DESIGNS:
         for s in res["mutation_seeds"]:
-            for method, (suite, _) in suites_for(d, s).items():
+            suites = suites_for(d, s)
+            suites["full"] = (full_for(d, s, suites["baseline"][0], suites["optimized"][0]), "pulse")
+            for method, (suite, _) in suites.items():
                 if method == "cycle_exact":            # same tests as the baseline
                     continue
                 tests += [{"design": d, "seed": s, "method": method, "order": i, "test": t["name"],
@@ -252,7 +269,7 @@ def export(res):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seeds", type=int, default=10, help="timing seeds")
-    ap.add_argument("--mutation-seeds", type=int, default=3)
+    ap.add_argument("--mutation-seeds", type=int, default=6)
     ap.add_argument("--reps", type=int, default=3)
     ap.add_argument("--part", choices=["all", "measure", "mutants", "merge"], default="all")
     ap.add_argument("--shard", type=parse_shard, default=(1, 1))
