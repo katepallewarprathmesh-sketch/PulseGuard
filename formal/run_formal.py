@@ -49,7 +49,8 @@ def run(design, mode, rtl=None):
     text = cfg.read_text()
     files = [Path(f) for f in text.split("[files]\n")[1].split()]
     key = [text.split("[files]")[0], *[f.name for f in files], *[f.read_bytes() for f in files],
-           tool_version("yosys", "-V"), tool_version("sby", "--version")]
+           tool_version("yosys", "-V"), tool_version("sby", "--version"),
+           Path(__file__).read_bytes()]     # a changed pass/fail rule must not reuse old verdicts
     return cached("formal", key, lambda: _execute(design, mode, cfg, work / f"{design}_{mode}"))
 
 
